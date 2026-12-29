@@ -1,0 +1,740 @@
+fileFormatVersion: 2
+guid: a8cff5f899753f320b3c2132e933ffa4
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 817360446308533719
+    second: fireball-tall_61x61_0
+  - first:
+      213: 395916713071800685
+    second: fireball-tall_61x61_1
+  - first:
+      213: 174908213653498638
+    second: fireball-tall_61x61_2
+  - first:
+      213: 659625825348384386
+    second: fireball-tall_61x61_3
+  - first:
+      213: 1095220286794360704
+    second: fireball-tall_61x61_4
+  - first:
+      213: 1083455129160643212
+    second: fireball-tall_61x61_5
+  - first:
+      213: 216469701836644248
+    second: fireball-tall_61x61_6
+  - first:
+      213: 870025612727801602
+    second: fireball-tall_61x61_7
+  - first:
+      213: 1013947737240872269
+    second: fireball-tall_61x61_8
+  - first:
+      213: 624732475776388785
+    second: fireball-tall_61x61_9
+  - first:
+      213: 800808801616199528
+    second: fireball-tall_61x61_10
+  - first:
+      213: 243483069028508692
+    second: fireball-tall_61x61_11
+  - first:
+      213: 711175407211064193
+    second: fireball-tall_61x61_12
+  - first:
+      213: 868654365881715037
+    second: fireball-tall_61x61_13
+  - first:
+      213: 676347051973277997
+    second: fireball-tall_61x61_14
+  - first:
+      213: 743836128914225268
+    second: fireball-tall_61x61_15
+  - first:
+      213: 389299411041112207
+    second: fireball-tall_61x61_16
+  - first:
+      213: 960937556077802910
+    second: fireball-tall_61x61_17
+  - first:
+      213: 486616981466247401
+    second: fireball-tall_61x61_18
+  - first:
+      213: 236609212866932880
+    second: fireball-tall_61x61_19
+  - first:
+      213: 678586326970388925
+    second: fireball-tall_61x61_20
+  - first:
+      213: 949651539859669044
+    second: fireball-tall_61x61_21
+  - first:
+      213: 872323015888396760
+    second: fireball-tall_61x61_22
+  - first:
+      213: 498454261435073224
+    second: fireball-tall_61x61_23
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 4096
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 0
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 0
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 16
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 3
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 4096
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 3
+    buildTarget: Standalone
+    maxTextureSize: 4096
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 3
+    buildTarget: WebGL
+    maxTextureSize: 4096
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 3
+    buildTarget: Android
+    maxTextureSize: 4096
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: fireball-tall_61x61_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 451
+        width: 61
+        height: 61
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5ad35b698521cba4e5db0b216ba31527
+      internalID: 817360446308533719
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fireball-tall_61x61_1
+      rect:
+        serializedVersion: 2
+        x: 61
+        y: 451
+        width: 61
+        height: 61
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4278b3a28a1b9785cd2ed519d3a8a2ca
+      internalID: 395916713071800685
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fireball-tall_61x61_2
+      rect:
+        serializedVersion: 2
+        x: 122
+        y: 451
+        width: 61
+        height: 61
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 17da1a796fbabbedbc9d9dbf9a7eff5e
+      internalID: 174908213653498638
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fireball-tall_61x61_3
+      rect:
+        serializedVersion: 2
+        x: 183
+        y: 451
+        width: 61
+        height: 61
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4ac054ab897569c7f9becafe0090778a
+      internalID: 659625825348384386
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fireball-tall_61x61_4
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 390
+        width: 61
+        height: 61
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 03928480141277bd6c861d39f1c70bfb
+      internalID: 1095220286794360704
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fireball-tall_61x61_5
+      rect:
+        serializedVersion: 2
+        x: 61
+        y: 390
+        width: 61
+        height: 61
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c2b017504cacc87195fd1fa080b79bc8
+      internalID: 1083455129160643212
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fireball-tall_61x61_6
+      rect:
+        serializedVersion: 2
+        x: 122
+        y: 390
+        width: 61
+        height: 61
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b72e7a31ea3777bd32c37ffac5743653
+      internalID: 216469701836644248
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fireball-tall_61x61_7
+      rect:
+        serializedVersion: 2
+        x: 183
+        y: 390
+        width: 61
+        height: 61
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4168cbc5aafc13fa2b604aee140a8916
+      internalID: 870025612727801602
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fireball-tall_61x61_8
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 329
+        width: 61
+        height: 61
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d208c27bb08b09c57af05dc4a7d9d1aa
+      internalID: 1013947737240872269
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fireball-tall_61x61_9
+      rect:
+        serializedVersion: 2
+        x: 61
+        y: 329
+        width: 61
+        height: 61
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3783c971c7ee3d55f77dd58632b125e4
+      internalID: 624732475776388785
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fireball-tall_61x61_10
+      rect:
+        serializedVersion: 2
+        x: 122
+        y: 329
+        width: 61
+        height: 61
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5574936c25c1388791639d42eddbe8c9
+      internalID: 800808801616199528
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fireball-tall_61x61_11
+      rect:
+        serializedVersion: 2
+        x: 183
+        y: 329
+        width: 61
+        height: 61
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 50eaf460588dc41c735ec193f96773fe
+      internalID: 243483069028508692
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fireball-tall_61x61_12
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 268
+        width: 61
+        height: 61
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 68e03ba02e20a7d260c67ee779b08aac
+      internalID: 711175407211064193
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fireball-tall_61x61_13
+      rect:
+        serializedVersion: 2
+        x: 61
+        y: 268
+        width: 61
+        height: 61
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d801a617d2692a96d298a6a8b565b1b7
+      internalID: 868654365881715037
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fireball-tall_61x61_14
+      rect:
+        serializedVersion: 2
+        x: 122
+        y: 268
+        width: 61
+        height: 61
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0f1647222302b8bc8ceb39d02b5fd125
+      internalID: 676347051973277997
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fireball-tall_61x61_15
+      rect:
+        serializedVersion: 2
+        x: 183
+        y: 268
+        width: 61
+        height: 61
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ded379866e22801739f36f1bd3e229bb
+      internalID: 743836128914225268
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fireball-tall_61x61_16
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 207
+        width: 61
+        height: 61
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bbce8808d6c5eca75c0b84a8ab80e678
+      internalID: 389299411041112207
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fireball-tall_61x61_17
+      rect:
+        serializedVersion: 2
+        x: 61
+        y: 207
+        width: 61
+        height: 61
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8bfd36bf7aca9a7550ed45ebae73add3
+      internalID: 960937556077802910
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fireball-tall_61x61_18
+      rect:
+        serializedVersion: 2
+        x: 122
+        y: 207
+        width: 61
+        height: 61
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dd6ba7888531e876fd9ded9bbd0aae31
+      internalID: 486616981466247401
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fireball-tall_61x61_19
+      rect:
+        serializedVersion: 2
+        x: 183
+        y: 207
+        width: 61
+        height: 61
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 730f0a71cd0719262f2dd44a2e1bbad2
+      internalID: 236609212866932880
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fireball-tall_61x61_20
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 146
+        width: 61
+        height: 61
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ee6918361c0587e2a6c8ef12c035545e
+      internalID: 678586326970388925
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fireball-tall_61x61_21
+      rect:
+        serializedVersion: 2
+        x: 61
+        y: 146
+        width: 61
+        height: 61
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 18d665b49032367f1d16c45a723d9abe
+      internalID: 949651539859669044
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fireball-tall_61x61_22
+      rect:
+        serializedVersion: 2
+        x: 122
+        y: 146
+        width: 61
+        height: 61
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5d08465d87acbac5aae4a566c511f5f8
+      internalID: 872323015888396760
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fireball-tall_61x61_23
+      rect:
+        serializedVersion: 2
+        x: 183
+        y: 146
+        width: 61
+        height: 61
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b4e59c1204c2d2413a0e0e6902d4373e
+      internalID: 498454261435073224
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    nameFileIdTable:
+      fireball-tall_61x61_0: 817360446308533719
+      fireball-tall_61x61_1: 395916713071800685
+      fireball-tall_61x61_10: 800808801616199528
+      fireball-tall_61x61_11: 243483069028508692
+      fireball-tall_61x61_12: 711175407211064193
+      fireball-tall_61x61_13: 868654365881715037
+      fireball-tall_61x61_14: 676347051973277997
+      fireball-tall_61x61_15: 743836128914225268
+      fireball-tall_61x61_16: 389299411041112207
+      fireball-tall_61x61_17: 960937556077802910
+      fireball-tall_61x61_18: 486616981466247401
+      fireball-tall_61x61_19: 236609212866932880
+      fireball-tall_61x61_2: 174908213653498638
+      fireball-tall_61x61_20: 678586326970388925
+      fireball-tall_61x61_21: 949651539859669044
+      fireball-tall_61x61_22: 872323015888396760
+      fireball-tall_61x61_23: 498454261435073224
+      fireball-tall_61x61_3: 659625825348384386
+      fireball-tall_61x61_4: 1095220286794360704
+      fireball-tall_61x61_5: 1083455129160643212
+      fireball-tall_61x61_6: 216469701836644248
+      fireball-tall_61x61_7: 870025612727801602
+      fireball-tall_61x61_8: 1013947737240872269
+      fireball-tall_61x61_9: 624732475776388785
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

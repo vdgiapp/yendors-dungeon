@@ -1,0 +1,5415 @@
+fileFormatVersion: 2
+guid: 9589459c191d1651d32eec4e9411a7ce
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 755948742921113795
+    second: tiles_caves_crystal_ground
+  - first:
+      213: 705988734446997791
+    second: tiles_caves_crystal_floor_deco
+  - first:
+      213: 901110757434259487
+    second: tiles_caves_crystal_grass
+  - first:
+      213: 894438327613497920
+    second: tiles_caves_crystal_embers
+  - first:
+      213: 206791541349137315
+    second: tiles_caves_crystal_floor_sp
+  - first:
+      213: 955881993274415688
+    second: tiles_caves_crystal_floor_alt_1
+  - first:
+      213: 131418847128271915
+    second: tiles_caves_crystal_floor_deco_alt
+  - first:
+      213: 250621502130789449
+    second: tiles_caves_crystal_grass_alt
+  - first:
+      213: 1081735849494967539
+    second: tiles_caves_crystal_embers_alt
+  - first:
+      213: 345378457955697550
+    second: tiles_caves_crystal_floor_sp_alt
+  - first:
+      213: 91454450513585829
+    second: tiles_caves_crystal_floor_alt_2
+  - first:
+      213: 1125242357972160787
+    second: tiles_caves_crystal_entrance
+  - first:
+      213: 648128380219896185
+    second: tiles_caves_crystal_exit
+  - first:
+      213: 496407341770217962
+    second: tiles_caves_crystal_well
+  - first:
+      213: 964765017727772063
+    second: tiles_caves_crystal_empty_well
+  - first:
+      213: 1152578286834392088
+    second: tiles_caves_crystal_pedestal
+  - first:
+      213: 964580088396893220
+    second: tiles_caves_crystal_entrance_sp
+  - first:
+      213: 662828280900840146
+    second: tiles_caves_crystal_chasm
+  - first:
+      213: 264410256432164787
+    second: tiles_caves_crystal_chasm_floor
+  - first:
+      213: 937712710745878568
+    second: tiles_caves_crystal_chasm_floor_sp
+  - first:
+      213: 218426650309424180
+    second: tiles_caves_crystal_chasm_wall
+  - first:
+      213: 670727385167403897
+    second: tiles_caves_crystal_chasm_water
+  - first:
+      213: 669558472653367863
+    second: tiles_caves_crystal_33
+  - first:
+      213: 761239469048501251
+    second: tiles_caves_crystal_34
+  - first:
+      213: 887129463655621558
+    second: tiles_caves_crystal_35
+  - first:
+      213: 198447835224172296
+    second: tiles_caves_crystal_36
+  - first:
+      213: 333092024728883920
+    second: tiles_caves_crystal_37
+  - first:
+      213: 672411759262673303
+    second: tiles_caves_crystal_38
+  - first:
+      213: 857266038681787507
+    second: tiles_caves_crystal_39
+  - first:
+      213: 1151775460455296896
+    second: tiles_caves_crystal_40
+  - first:
+      213: 835891105814779213
+    second: tiles_caves_crystal_41
+  - first:
+      213: 965689423026291669
+    second: tiles_caves_crystal_42
+  - first:
+      213: 624197348371214699
+    second: tiles_caves_crystal_43
+  - first:
+      213: 221838680407101786
+    second: tiles_caves_crystal_44
+  - first:
+      213: 887797674628820423
+    second: tiles_caves_crystal_45
+  - first:
+      213: 458947673714485631
+    second: tiles_caves_crystal_46
+  - first:
+      213: 298553988639132864
+    second: tiles_caves_crystal_47
+  - first:
+      213: 963784020417933921
+    second: tiles_caves_crystal_flat_walls
+  - first:
+      213: 687549070911700799
+    second: tiles_caves_crystal_flat_wall_deco
+  - first:
+      213: 377893702045607109
+    second: tiles_caves_crystal_flat_bookshelf
+  - first:
+      213: 733954843250058679
+    second: tiles_caves_crystal_flat_wall_alt
+  - first:
+      213: 760145005560241416
+    second: tiles_caves_crystal_flat_wall_deco_alt
+  - first:
+      213: 803073422089562053
+    second: tiles_caves_crystal_flat_bookshelf_alt
+  - first:
+      213: 565349292286743181
+    second: tiles_caves_crystal_flat_door
+  - first:
+      213: 963893192766351012
+    second: tiles_caves_crystal_flat_door_open
+  - first:
+      213: 1062801993810934595
+    second: tiles_caves_crystal_flat_door_locked
+  - first:
+      213: 484838525717385982
+    second: tiles_caves_crystal_flat_door_crystal
+  - first:
+      213: 615797054296108986
+    second: tiles_caves_crystal_unlocked_exit
+  - first:
+      213: 800792231333266772
+    second: tiles_caves_crystal_locked_exit
+  - first:
+      213: 1022536196678993417
+    second: tiles_caves_crystal_flat_other
+  - first:
+      213: 1026841110077007263
+    second: tiles_caves_crystal_flat_barricade
+  - first:
+      213: 378655442482472097
+    second: tiles_caves_crystal_flat_high_grass
+  - first:
+      213: 756569075371392265
+    second: tiles_caves_crystal_flat_furrowed_grass
+  - first:
+      213: 894359436812440243
+    second: tiles_caves_crystal_flat_high_grass_alt
+  - first:
+      213: 715458545615686376
+    second: tiles_caves_crystal_flat_furrowed_alt
+  - first:
+      213: 832197341039759691
+    second: tiles_caves_crystal_flat_statue
+  - first:
+      213: 266375610209305438
+    second: tiles_caves_crystal_flat_statue_sp
+  - first:
+      213: 397910419174356504
+    second: tiles_caves_crystal_flat_region_deco
+  - first:
+      213: 76096311027710122
+    second: tiles_caves_crystal_flat_region_deco_alt
+  - first:
+      213: 1147583896724187579
+    second: tiles_caves_crystal_flat_mine_crystal
+  - first:
+      213: 434821124330507572
+    second: tiles_caves_crystal_flat_mine_crystal_alt
+  - first:
+      213: 294440621022450202
+    second: tiles_caves_crystal_flat_mine_crystal_alt_2
+  - first:
+      213: 17891066400545441
+    second: tiles_caves_crystal_raised_walls
+  - first:
+      213: 994982706392926840
+    second: tiles_caves_crystal_81
+  - first:
+      213: 914532156069329683
+    second: tiles_caves_crystal_82
+  - first:
+      213: 1099815712530249825
+    second: tiles_caves_crystal_83
+  - first:
+      213: 976949184991228457
+    second: tiles_caves_crystal_raised_wall_deco
+  - first:
+      213: 198991621754614280
+    second: tiles_caves_crystal_85
+  - first:
+      213: 1041876382964008393
+    second: tiles_caves_crystal_86
+  - first:
+      213: 1016074743942489081
+    second: tiles_caves_crystal_87
+  - first:
+      213: 187863357923102327
+    second: tiles_caves_crystal_raised_wall_door
+  - first:
+      213: 1102025551871665906
+    second: tiles_caves_crystal_89
+  - first:
+      213: 386192190778436736
+    second: tiles_caves_crystal_90
+  - first:
+      213: 452048565676528501
+    second: tiles_caves_crystal_91
+  - first:
+      213: 677080834323842023
+    second: tiles_caves_crystal_raised_wall_bookshelf
+  - first:
+      213: 869782174813953606
+    second: tiles_caves_crystal_93
+  - first:
+      213: 316624452914577930
+    second: tiles_caves_crystal_94
+  - first:
+      213: 670953736189448596
+    second: tiles_caves_crystal_95
+  - first:
+      213: 754047796210342448
+    second: tiles_caves_crystal_raised_wall_alt
+  - first:
+      213: 19657012811770051
+    second: tiles_caves_crystal_97
+  - first:
+      213: 821108958845335307
+    second: tiles_caves_crystal_98
+  - first:
+      213: 729535892226549182
+    second: tiles_caves_crystal_99
+  - first:
+      213: 251802923893656099
+    second: tiles_caves_crystal_raised_wall_deco_alt
+  - first:
+      213: 957496584880123987
+    second: tiles_caves_crystal_101
+  - first:
+      213: 481586448660519902
+    second: tiles_caves_crystal_102
+  - first:
+      213: 383553141932174679
+    second: tiles_caves_crystal_103
+  - first:
+      213: 760427153495202772
+    second: tiles_caves_crystal_104
+  - first:
+      213: 592301825223201713
+    second: tiles_caves_crystal_105
+  - first:
+      213: 14958432139524558
+    second: tiles_caves_crystal_106
+  - first:
+      213: 274749227214206021
+    second: tiles_caves_crystal_107
+  - first:
+      213: 782520054468609462
+    second: tiles_caves_crystal_raised_wall_bookshelf_alt
+  - first:
+      213: 44067854321928311
+    second: tiles_caves_crystal_109
+  - first:
+      213: 702075964182599246
+    second: tiles_caves_crystal_110
+  - first:
+      213: 666408504276232909
+    second: tiles_caves_crystal_111
+  - first:
+      213: 973458834676168189
+    second: tiles_caves_crystal_raised_doors
+  - first:
+      213: 385886197235663309
+    second: tiles_caves_crystal_raised_door_open
+  - first:
+      213: 259580863598907599
+    second: tiles_caves_crystal_raised_door_locked
+  - first:
+      213: 157181656406592622
+    second: tiles_caves_crystal_raised_door_crystal
+  - first:
+      213: 998526613297410195
+    second: tiles_caves_crystal_raised_door_sideways
+  - first:
+      213: 235042897359853176
+    second: tiles_caves_crystal_raised_other
+  - first:
+      213: 420678450813500002
+    second: tiles_caves_crystal_raised_barricade
+  - first:
+      213: 883982100579387921
+    second: tiles_caves_crystal_raised_high_grass
+  - first:
+      213: 606301221772825420
+    second: tiles_caves_crystal_raised_furrowed_grass
+  - first:
+      213: 126939653676719205
+    second: tiles_caves_crystal_raised_high_grass_alt
+  - first:
+      213: 42197816143689051
+    second: tiles_caves_crystal_raised_furrowed_alt
+  - first:
+      213: 691700403403722721
+    second: tiles_caves_crystal_raised_statue
+  - first:
+      213: 662076707162818063
+    second: tiles_caves_crystal_raised_statue_sp
+  - first:
+      213: 414932196551000573
+    second: tiles_caves_crystal_raised_region_deco
+  - first:
+      213: 436278464171883292
+    second: tiles_caves_crystal_raised_region_deco_alt
+  - first:
+      213: 521328497967927760
+    second: tiles_caves_crystal_raised_mine_crystal_blue_1
+  - first:
+      213: 843724603604153935
+    second: tiles_caves_crystal_raised_mine_crystal_blue_2
+  - first:
+      213: 399929718889014879
+    second: tiles_caves_crystal_raised_mine_crystal_green_1
+  - first:
+      213: 329532411950974839
+    second: tiles_caves_crystal_raised_mine_crystal_green_2
+  - first:
+      213: 770883815518198065
+    second: tiles_caves_crystal_raised_mine_crystal_red_1
+  - first:
+      213: 417319532240136282
+    second: tiles_caves_crystal_raised_mine_crystal_red_2
+  - first:
+      213: 505240011676417771
+    second: tiles_caves_crystal_walls_internal
+  - first:
+      213: 525496849397113381
+    second: tiles_caves_crystal_145
+  - first:
+      213: 431189596026881297
+    second: tiles_caves_crystal_146
+  - first:
+      213: 581905043660296968
+    second: tiles_caves_crystal_147
+  - first:
+      213: 1117739888685783133
+    second: tiles_caves_crystal_148
+  - first:
+      213: 256278765110452533
+    second: tiles_caves_crystal_149
+  - first:
+      213: 388195415251207151
+    second: tiles_caves_crystal_150
+  - first:
+      213: 35457644197796957
+    second: tiles_caves_crystal_151
+  - first:
+      213: 107432329056016046
+    second: tiles_caves_crystal_152
+  - first:
+      213: 206717008504379430
+    second: tiles_caves_crystal_153
+  - first:
+      213: 82348377255978014
+    second: tiles_caves_crystal_154
+  - first:
+      213: 1116933383128398597
+    second: tiles_caves_crystal_155
+  - first:
+      213: 112322791458769475
+    second: tiles_caves_crystal_156
+  - first:
+      213: 1109395202143613699
+    second: tiles_caves_crystal_157
+  - first:
+      213: 706874322767312390
+    second: tiles_caves_crystal_158
+  - first:
+      213: 454773864562084333
+    second: tiles_caves_crystal_159
+  - first:
+      213: 329508756927751534
+    second: tiles_caves_crystal_wall_internal_deco
+  - first:
+      213: 143143717017540370
+    second: tiles_caves_crystal_161
+  - first:
+      213: 965980435113447057
+    second: tiles_caves_crystal_162
+  - first:
+      213: 299008717555389997
+    second: tiles_caves_crystal_163
+  - first:
+      213: 1032366198589893569
+    second: tiles_caves_crystal_164
+  - first:
+      213: 576502739981869581
+    second: tiles_caves_crystal_165
+  - first:
+      213: 272322448278410004
+    second: tiles_caves_crystal_166
+  - first:
+      213: 715030235864859111
+    second: tiles_caves_crystal_167
+  - first:
+      213: 69715398457495266
+    second: tiles_caves_crystal_168
+  - first:
+      213: 353575989567240608
+    second: tiles_caves_crystal_169
+  - first:
+      213: 156893848270740053
+    second: tiles_caves_crystal_170
+  - first:
+      213: 329151546946214821
+    second: tiles_caves_crystal_171
+  - first:
+      213: 504297815664287306
+    second: tiles_caves_crystal_172
+  - first:
+      213: 897888169177069463
+    second: tiles_caves_crystal_173
+  - first:
+      213: 278019270344957838
+    second: tiles_caves_crystal_174
+  - first:
+      213: 75384263834271283
+    second: tiles_caves_crystal_175
+  - first:
+      213: 986470181497770891
+    second: tiles_caves_crystal_wall_internal_wooden
+  - first:
+      213: 1032862784811403448
+    second: tiles_caves_crystal_177
+  - first:
+      213: 878893986634327784
+    second: tiles_caves_crystal_178
+  - first:
+      213: 128326277220401346
+    second: tiles_caves_crystal_179
+  - first:
+      213: 17950724394964388
+    second: tiles_caves_crystal_180
+  - first:
+      213: 806385700170630551
+    second: tiles_caves_crystal_181
+  - first:
+      213: 599659020728912486
+    second: tiles_caves_crystal_182
+  - first:
+      213: 538894730946706277
+    second: tiles_caves_crystal_183
+  - first:
+      213: 704862630688469463
+    second: tiles_caves_crystal_184
+  - first:
+      213: 846757483860052638
+    second: tiles_caves_crystal_185
+  - first:
+      213: 435610931186757929
+    second: tiles_caves_crystal_186
+  - first:
+      213: 431965994298554017
+    second: tiles_caves_crystal_187
+  - first:
+      213: 1024848256158898319
+    second: tiles_caves_crystal_188
+  - first:
+      213: 391271682475779884
+    second: tiles_caves_crystal_189
+  - first:
+      213: 556458644300756619
+    second: tiles_caves_crystal_190
+  - first:
+      213: 613374742648865996
+    second: tiles_caves_crystal_191
+  - first:
+      213: 641270015962214025
+    second: tiles_caves_crystal_walls_overhang
+  - first:
+      213: 786391893457273554
+    second: tiles_caves_crystal_193
+  - first:
+      213: 191625692546273030
+    second: tiles_caves_crystal_194
+  - first:
+      213: 782265006622123307
+    second: tiles_caves_crystal_195
+  - first:
+      213: 529242738431969322
+    second: tiles_caves_crystal_wall_overhang_deco
+  - first:
+      213: 636570821187762805
+    second: tiles_caves_crystal_197
+  - first:
+      213: 1128224594839764682
+    second: tiles_caves_crystal_198
+  - first:
+      213: 538341559406520800
+    second: tiles_caves_crystal_199
+  - first:
+      213: 50186009854928113
+    second: tiles_caves_crystal_wall_overhang_wooden
+  - first:
+      213: 724116521608879477
+    second: tiles_caves_crystal_201
+  - first:
+      213: 761209360317053225
+    second: tiles_caves_crystal_202
+  - first:
+      213: 460098484409632964
+    second: tiles_caves_crystal_203
+  - first:
+      213: 903351249810209723
+    second: tiles_caves_crystal_door_sideways_overhang
+  - first:
+      213: 856635392096256630
+    second: tiles_caves_crystal_209
+  - first:
+      213: 604057705759379557
+    second: tiles_caves_crystal_210
+  - first:
+      213: 185245317997828515
+    second: tiles_caves_crystal_211
+  - first:
+      213: 124155259978902097
+    second: tiles_caves_crystal_door_sideways_overhang_closed
+  - first:
+      213: 979260098737622371
+    second: tiles_caves_crystal_213
+  - first:
+      213: 675629626782719434
+    second: tiles_caves_crystal_214
+  - first:
+      213: 573253398576159690
+    second: tiles_caves_crystal_215
+  - first:
+      213: 786483564013524371
+    second: tiles_caves_crystal_door_sideways_overhang_locked
+  - first:
+      213: 98478347602185236
+    second: tiles_caves_crystal_217
+  - first:
+      213: 586000853214459827
+    second: tiles_caves_crystal_218
+  - first:
+      213: 102529250264014001
+    second: tiles_caves_crystal_219
+  - first:
+      213: 479918124531605120
+    second: tiles_caves_crystal_door_sideways_overhang_crystal
+  - first:
+      213: 1133000940568924769
+    second: tiles_caves_crystal_221
+  - first:
+      213: 171424702101948287
+    second: tiles_caves_crystal_222
+  - first:
+      213: 70246435591140410
+    second: tiles_caves_crystal_223
+  - first:
+      213: 866498050991990685
+    second: tiles_caves_crystal_door_overhang
+  - first:
+      213: 130790472408608470
+    second: tiles_caves_crystal_door_overhang_open
+  - first:
+      213: 352279744367904956
+    second: tiles_caves_crystal_door_overhang_crystal
+  - first:
+      213: 987054846401597981
+    second: tiles_caves_crystal_door_sideways
+  - first:
+      213: 751655332248208030
+    second: tiles_caves_crystal_door_sideways_locked
+  - first:
+      213: 29290889984968731
+    second: tiles_caves_crystal_door_sideways_crystal
+  - first:
+      213: 128168457695016003
+    second: tiles_caves_crystal_exit_underhang
+  - first:
+      213: 287958459703526515
+    second: tiles_caves_crystal_other_overhang
+  - first:
+      213: 884075563596012147
+    second: tiles_caves_crystal_barricade_overhang
+  - first:
+      213: 1130351497589791208
+    second: tiles_caves_crystal_high_grass_overhang
+  - first:
+      213: 467565305941390174
+    second: tiles_caves_crystal_furrowed_overhang
+  - first:
+      213: 159717686854976626
+    second: tiles_caves_crystal_high_grass_overhang_alt
+  - first:
+      213: 623585592002998202
+    second: tiles_caves_crystal_furrowed_overhang_alt
+  - first:
+      213: 284490419395758386
+    second: tiles_caves_crystal_statue_overhang
+  - first:
+      213: 998564973977300105
+    second: tiles_caves_crystal_statue_sp_overhang
+  - first:
+      213: 1074024656703200213
+    second: tiles_caves_crystal_region_deco_overhang
+  - first:
+      213: 397481768927861051
+    second: tiles_caves_crystal_region_deco_alt_overhang
+  - first:
+      213: 687880450569032833
+    second: tiles_caves_crystal_mine_crystal_overhang_blue
+  - first:
+      213: 1016175360040888775
+    second: tiles_caves_crystal_mine_crystal_overhang_green
+  - first:
+      213: 1076261552414784703
+    second: tiles_caves_crystal_mine_crystal_overhang_red
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 4096
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 0
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 0
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 16
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 3
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 4096
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 3
+    buildTarget: Standalone
+    maxTextureSize: 4096
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 3
+    buildTarget: WebGL
+    maxTextureSize: 4096
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 3
+    buildTarget: Android
+    maxTextureSize: 4096
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: tiles_caves_crystal_ground
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 240
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 776026b5bc111e307fd172cb7e177ff2
+      internalID: 755948742921113795
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tiles_caves_crystal_floor_deco
+      rect:
+        serializedVersion: 2
+        x: 16
+        y: 240
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6aad3bb888d279704fd51e12e57c838d
+      internalID: 705988734446997791
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tiles_caves_crystal_grass
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 240
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 743566b74a716e5d0be57690dd77f1b5
+      internalID: 901110757434259487
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tiles_caves_crystal_embers
+      rect:
+        serializedVersion: 2
+        x: 48
+        y: 240
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 26b897af72cfaf8f63b8349542e51023
+      internalID: 894438327613497920
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tiles_caves_crystal_floor_sp
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 240
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 18c8c8c9a38fe1d05fb9d76469c16ba6
+      internalID: 206791541349137315
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tiles_caves_crystal_floor_alt_1
+      rect:
+        serializedVersion: 2
+        x: 96
+        y: 240
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7c0c6b6c3933e99447c8ee82adfb08cc
+      internalID: 955881993274415688
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tiles_caves_crystal_floor_deco_alt
+      rect:
+        serializedVersion: 2
+        x: 112
+        y: 240
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0b6c3f620e76ee99474ab704b18a20ad
+      internalID: 131418847128271915
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tiles_caves_crystal_grass_alt
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 240
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cb907991e6e4e0b838c9ff8590d55b31
+      internalID: 250621502130789449
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tiles_caves_crystal_embers_alt
+      rect:
+        serializedVersion: 2
+        x: 144
+        y: 240
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5c78bb69506bbf2277007ed495206878
+      internalID: 1081735849494967539
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tiles_caves_crystal_floor_sp_alt
+      rect:
+        serializedVersion: 2
+        x: 160
+        y: 240
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 801cfa8f31fb2f210cca255f01c2d837
+      internalID: 345378457955697550
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tiles_caves_crystal_floor_alt_2
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 240
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8c31bca947efb8d86e2a440f011cf7ac
+      internalID: 91454450513585829
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tiles_caves_crystal_entrance
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 224
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b4a8282bbacfe319a4cac26ab9069653
+      internalID: 1125242357972160787
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tiles_caves_crystal_exit
+      rect:
+        serializedVersion: 2
+        x: 16
+        y: 224
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ae9d4c448ebd63eee07847fb1858ab0b
+      internalID: 648128380219896185
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tiles_caves_crystal_well
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 224
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fa1e1b27776242b192cbe8a07998edf1
+      internalID: 496407341770217962
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tiles_caves_crystal_empty_well
+      rect:
+        serializedVersion: 2
+        x: 48
+        y: 224
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: da8a5d7ffc7be6b8ca3a3fe0ed69857e
+      internalID: 964765017727772063
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tiles_caves_crystal_pedestal
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 224
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: faa23ebcbe66e82d0f78e474a5f7d80a
+      internalID: 1152578286834392088
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tiles_caves_crystal_entrance_sp
+      rect:
+        serializedVersion: 2
+        x: 96
+        y: 224
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fddeb20f125af9798a022ebf30d41d88
+      internalID: 964580088396893220
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tiles_caves_crystal_chasm
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 224
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 01f7ac46a28efbd825f46f4dd8d77ad3
+      internalID: 662828280900840146
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tiles_caves_crystal_chasm_floor
+      rect:
+        serializedVersion: 2
+        x: 144
+        y: 224
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f690828cd0a798fdbe125ba51492cf38
+      internalID: 264410256432164787
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tiles_caves_crystal_chasm_floor_sp
+      rect:
+        serializedVersion: 2
+        x: 160
+        y: 224
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8b6d5705b470d8222a3ad59548f6b073
+      internalID: 937712710745878568
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tiles_caves_crystal_chasm_wall
+      rect:
+        serializedVersion: 2
+        x: 176
+        y: 224
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ff32e1ca34d09ffb03bffaafafa61d10
+      internalID: 218426650309424180
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tiles_caves_crystal_chasm_water
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 224
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ff274b4143c60549e02281c93dd66407
+      internalID: 670727385167403897
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tiles_caves_crystal_33
+      rect:
+        serializedVersion: 2
+        x: 16
+        y: 208
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 971f98e0ba90dbdffc684b09b44f93cd
+      internalID: 669558472653367863
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tiles_caves_crystal_34
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 208
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 88f74bd7d97aba56ea3c75f29aed5c49
+      internalID: 761239469048501251
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tiles_caves_crystal_35
+      rect:
+        serializedVersion: 2
+        x: 48
+        y: 208
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 08a7e52242f33f314c9761c81bc21b0a
+      internalID: 887129463655621558
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tiles_caves_crystal_36
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 208
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: db73d372529a51569268c3cbd86fde84
+      internalID: 198447835224172296
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tiles_caves_crystal_37
+      rect:
+        serializedVersion: 2
+        x: 80
+        y: 208
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f2d3ad1c27a2a6989a39a927ada3132f
+      internalID: 333092024728883920
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tiles_caves_crystal_38
+      rect:
+        serializedVersion: 2
+        x: 96
+        y: 208
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5e109e6fefc60150e23ed357678debe0
+      internalID: 672411759262673303
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tiles_caves_crystal_39
+      rect:
+        serializedVersion: 2
+        x: 112
+        y: 208
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6eee7419b22332d3c66a825e9d33c8d9
+      internalID: 857266038681787507
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tiles_caves_crystal_40
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 208
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b0e5e6b8b599ffcfb7f9373ac9d8035f
+      internalID: 1151775460455296896
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tiles_caves_crystal_41
+      rect:
+        serializedVersion: 2
+        x: 144
+        y: 208
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 62c5f755d7fa23d55b6c47a4d31bbbe6
+      internalID: 835891105814779213
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tiles_caves_crystal_42
+      rect:
+        serializedVersion: 2
+        x: 160
+        y: 208
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 50a468b0686fa1b4c35959af5b209e74
+      internalID: 965689423026291669
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tiles_caves_crystal_43
+      rect:
+        serializedVersion: 2
+        x: 176
+        y: 208
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c3adcb33e2fd754db9866724ff8cdde2
+      internalID: 624197348371214699
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tiles_caves_crystal_44
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 208
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d83efd755243c86093aab99313a60adc
+      internalID: 221838680407101786
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tiles_caves_crystal_45
+      rect:
+        serializedVersion: 2
+        x: 208
+        y: 208
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4d62e4d3ba6f6e024f22e7325b043fd8
+      internalID: 887797674628820423
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tiles_caves_crystal_46
+      rect:
+        serializedVersion: 2
+        x: 224
+        y: 208
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 995e1f94530562933fbfc570acc32411
+      internalID: 458947673714485631
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tiles_caves_crystal_47
+      rect:
+        serializedVersion: 2
+        x: 240
+        y: 208
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 80980b1ae626a27f0ab6918f66a2d659
+      internalID: 298553988639132864
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tiles_caves_crystal_flat_walls
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 192
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d3ad1ac414dac605dab968bb1777b190
+      internalID: 963784020417933921
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tiles_caves_crystal_flat_wall_deco
+      rect:
+        serializedVersion: 2
+        x: 16
+        y: 192
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6d9b37e14f0c411eb119c6ed2562c3c6
+      internalID: 687549070911700799
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tiles_caves_crystal_flat_bookshelf
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 192
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f38661122f632c419662d5875ea2a373
+      internalID: 377893702045607109
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tiles_caves_crystal_flat_wall_alt
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 192
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 19f41de74b25a10ec5a1265c43abec72
+      internalID: 733954843250058679
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tiles_caves_crystal_flat_wall_deco_alt
+      rect:
+        serializedVersion: 2
+        x: 80
+        y: 192
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 408e4a4a2bb0857aa5fda938d9b64519
+      internalID: 760145005560241416
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tiles_caves_crystal_flat_bookshelf_alt
+      rect:
+        serializedVersion: 2
+        x: 96
+        y: 192
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ce2a74296d02572305f11adc7d63e8b5
+      internalID: 803073422089562053
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tiles_caves_crystal_flat_door
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 192
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9ce07efecd4bb90a21e50a359f80e96b
+      internalID: 565349292286743181
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tiles_caves_crystal_flat_door_open
+      rect:
+        serializedVersion: 2
+        x: 144
+        y: 192
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1afe9a54b4ffd34282e3dbb6166a0ca3
+      internalID: 963893192766351012
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tiles_caves_crystal_flat_door_locked
+      rect:
+        serializedVersion: 2
+        x: 160
+        y: 192
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6f7bc27906c2178e8cd470df02e28dd9
+      internalID: 1062801993810934595
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tiles_caves_crystal_flat_door_crystal
+      rect:
+        serializedVersion: 2
+        x: 176
+        y: 192
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e9f43fc23103ae58d1d36a099772112e
+      internalID: 484838525717385982
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tiles_caves_crystal_unlocked_exit
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 192
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8f52cd9f416546ef5d3182552e1fc698
+      internalID: 615797054296108986
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tiles_caves_crystal_locked_exit
+      rect:
+        serializedVersion: 2
+        x: 208
+        y: 192
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6286cb6b808731fc3e6a0aba4b591753
+      internalID: 800792231333266772
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tiles_caves_crystal_flat_other
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 176
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a90cec5cf60bcc9466bfbed4a4fbf81b
+      internalID: 1022536196678993417
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tiles_caves_crystal_flat_barricade
+      rect:
+        serializedVersion: 2
+        x: 16
+        y: 176
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e4c8ca9b3a0c4b255c43b76fab1797ba
+      internalID: 1026841110077007263
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tiles_caves_crystal_flat_high_grass
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 176
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 13ab203cf7e86086fde32e9cef53bb63
+      internalID: 378655442482472097
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tiles_caves_crystal_flat_furrowed_grass
+      rect:
+        serializedVersion: 2
+        x: 48
+        y: 176
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ed525369877ce0598515f322695f63c0
+      internalID: 756569075371392265
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tiles_caves_crystal_flat_high_grass_alt
+      rect:
+        serializedVersion: 2
+        x: 80
+        y: 176
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fdc32738ddd4a1442372d680e2f0a974
+      internalID: 894359436812440243
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tiles_caves_crystal_flat_furrowed_alt
+      rect:
+        serializedVersion: 2
+        x: 96
+        y: 176
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d81f88795912a029c8b23b65b90856a3
+      internalID: 715458545615686376
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tiles_caves_crystal_flat_statue
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 176
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4cc44215270b85075b085d4b9fab2fee
+      internalID: 832197341039759691
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tiles_caves_crystal_flat_statue_sp
+      rect:
+        serializedVersion: 2
+        x: 144
+        y: 176
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bad49c14b1d8dd10e4344b25c4531e3d
+      internalID: 266375610209305438
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tiles_caves_crystal_flat_region_deco
+      rect:
+        serializedVersion: 2
+        x: 160
+        y: 176
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e659ec0d31d5cfeb61561e933fda4450
+      internalID: 397910419174356504
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tiles_caves_crystal_flat_region_deco_alt
+      rect:
+        serializedVersion: 2
+        x: 176
+        y: 176
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a5c833beb3358035a31a3836416393e8
+      internalID: 76096311027710122
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tiles_caves_crystal_flat_mine_crystal
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 176
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: edc2dbd4a28d04a549950b27dce61161
+      internalID: 1147583896724187579
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tiles_caves_crystal_flat_mine_crystal_alt
+      rect:
+        serializedVersion: 2
+        x: 208
+        y: 176
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 609e300686caa0ecdaed3a0bd6e2a381
+      internalID: 434821124330507572
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tiles_caves_crystal_flat_mine_crystal_alt_2
+      rect:
+        serializedVersion: 2
+        x: 224
+        y: 176
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 526a7c41e71204736bdcc9125289453f
+      internalID: 294440621022450202
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tiles_caves_crystal_raised_walls
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 160
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e5d6da3349112fcaa8bab250c7730799
+      internalID: 17891066400545441
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tiles_caves_crystal_81
+      rect:
+        serializedVersion: 2
+        x: 16
+        y: 160
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1428192e6dc699195f0b112643d10a75
+      internalID: 994982706392926840
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tiles_caves_crystal_82
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 160
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3f6f7630b28b8c2af87eba90a57d47aa
+      internalID: 914532156069329683
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tiles_caves_crystal_83
+      rect:
+        serializedVersion: 2
+        x: 48
+        y: 160
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7d4862b95a0ed37f419b8e26bfaf1680
+      internalID: 1099815712530249825
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tiles_caves_crystal_raised_wall_deco
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 160
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a730f3f8061b90b11b5faaf582d4ac78
+      internalID: 976949184991228457
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tiles_caves_crystal_85
+      rect:
+        serializedVersion: 2
+        x: 80
+        y: 160
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5de078a2905d3796376a937523feb216
+      internalID: 198991621754614280
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tiles_caves_crystal_86
+      rect:
+        serializedVersion: 2
+        x: 96
+        y: 160
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e501cfa8df77a7ee4498fc0b50a4a1ba
+      internalID: 1041876382964008393
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tiles_caves_crystal_87
+      rect:
+        serializedVersion: 2
+        x: 112
+        y: 160
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d76b4a5ec4f5cf8a9b03eb62ad3ba993
+      internalID: 1016074743942489081
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tiles_caves_crystal_raised_wall_door
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 160
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2fb881046890e2ed38a725121a76cd20
+      internalID: 187863357923102327
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tiles_caves_crystal_89
+      rect:
+        serializedVersion: 2
+        x: 144
+        y: 160
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 34443afe5165671b3e781b771457e164
+      internalID: 1102025551871665906
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tiles_caves_crystal_90
+      rect:
+        serializedVersion: 2
+        x: 160
+        y: 160
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eba948ef65ae35fa69c7ac6234f95183
+      internalID: 386192190778436736
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tiles_caves_crystal_91
+      rect:
+        serializedVersion: 2
+        x: 176
+        y: 160
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 82d546901b1d94685b23edf68ab47882
+      internalID: 452048565676528501
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tiles_caves_crystal_raised_wall_bookshelf
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 160
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6fa85fc64409f60af6115ba1d6380367
+      internalID: 677080834323842023
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tiles_caves_crystal_93
+      rect:
+        serializedVersion: 2
+        x: 208
+        y: 160
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9794dd0f3b0ab1f7666383f701e84fa6
+      internalID: 869782174813953606
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tiles_caves_crystal_94
+      rect:
+        serializedVersion: 2
+        x: 224
+        y: 160
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f1c5c85258ef1f0e8c6474ba3b9c1373
+      internalID: 316624452914577930
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tiles_caves_crystal_95
+      rect:
+        serializedVersion: 2
+        x: 240
+        y: 160
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 362a9d01832979b2e4a398aef1e68199
+      internalID: 670953736189448596
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tiles_caves_crystal_raised_wall_alt
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 144
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cbfef23ccb387c70cb4be251501f982a
+      internalID: 754047796210342448
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tiles_caves_crystal_97
+      rect:
+        serializedVersion: 2
+        x: 16
+        y: 144
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 73892927bff1991afb06a64832a22055
+      internalID: 19657012811770051
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tiles_caves_crystal_98
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 144
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9470119fa6df32506789d18bdfe28178
+      internalID: 821108958845335307
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tiles_caves_crystal_99
+      rect:
+        serializedVersion: 2
+        x: 48
+        y: 144
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e27b7b5f20526517a6b7cfbe4ef45369
+      internalID: 729535892226549182
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tiles_caves_crystal_raised_wall_deco_alt
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 144
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 91644b40b2bc854110ba32f6e30ec00d
+      internalID: 251802923893656099
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tiles_caves_crystal_101
+      rect:
+        serializedVersion: 2
+        x: 80
+        y: 144
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 19f7c841a3f02012f002f2811e69846d
+      internalID: 957496584880123987
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tiles_caves_crystal_102
+      rect:
+        serializedVersion: 2
+        x: 96
+        y: 144
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 589df2765588d5c59afbb0b73d3cc658
+      internalID: 481586448660519902
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tiles_caves_crystal_103
+      rect:
+        serializedVersion: 2
+        x: 112
+        y: 144
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 82a2417d8255b2297f58d2ae5f7865bc
+      internalID: 383553141932174679
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tiles_caves_crystal_104
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 144
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cbf70a3b62bd610e10ac147216473006
+      internalID: 760427153495202772
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tiles_caves_crystal_105
+      rect:
+        serializedVersion: 2
+        x: 144
+        y: 144
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5e06765ee49f6d4d77414881df1cfef8
+      internalID: 592301825223201713
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tiles_caves_crystal_106
+      rect:
+        serializedVersion: 2
+        x: 160
+        y: 144
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f97adab049dfd47b480b4a1232dcb8ef
+      internalID: 14958432139524558
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tiles_caves_crystal_107
+      rect:
+        serializedVersion: 2
+        x: 176
+        y: 144
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a862fbb847362b107856ad7b8bf84376
+      internalID: 274749227214206021
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tiles_caves_crystal_raised_wall_bookshelf_alt
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 144
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 62dc7b4aa9081444397de436cb05a27f
+      internalID: 782520054468609462
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tiles_caves_crystal_109
+      rect:
+        serializedVersion: 2
+        x: 208
+        y: 144
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 69408ca33f752bc01d901df252b3f033
+      internalID: 44067854321928311
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tiles_caves_crystal_110
+      rect:
+        serializedVersion: 2
+        x: 224
+        y: 144
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 20b26908d874b0e3c775eba2c03ac905
+      internalID: 702075964182599246
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tiles_caves_crystal_111
+      rect:
+        serializedVersion: 2
+        x: 240
+        y: 144
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 205006c8d08c3b740be8a7abd8723905
+      internalID: 666408504276232909
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tiles_caves_crystal_raised_doors
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 128
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: af21dc6445d72a4e9ae2e172edb23723
+      internalID: 973458834676168189
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tiles_caves_crystal_raised_door_open
+      rect:
+        serializedVersion: 2
+        x: 16
+        y: 128
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ea7aefa1de9e9251f420edf4a78ff806
+      internalID: 385886197235663309
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tiles_caves_crystal_raised_door_locked
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 128
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 30e0d9a294e4b458465c5ad28132c025
+      internalID: 259580863598907599
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tiles_caves_crystal_raised_door_crystal
+      rect:
+        serializedVersion: 2
+        x: 48
+        y: 128
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c54ec629e18cf0e3fc0b161b2b441d75
+      internalID: 157181656406592622
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tiles_caves_crystal_raised_door_sideways
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 128
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: beb32e3ccd0bbfecc2f3908c64125472
+      internalID: 998526613297410195
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tiles_caves_crystal_raised_other
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 128
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 74bb771840d06218f41d6f65817ac855
+      internalID: 235042897359853176
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tiles_caves_crystal_raised_barricade
+      rect:
+        serializedVersion: 2
+        x: 144
+        y: 128
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1115384a4664995b66d18f3bde4c1026
+      internalID: 420678450813500002
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tiles_caves_crystal_raised_high_grass
+      rect:
+        serializedVersion: 2
+        x: 160
+        y: 128
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9a27b941caccbca4923d57dcb1af1880
+      internalID: 883982100579387921
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tiles_caves_crystal_raised_furrowed_grass
+      rect:
+        serializedVersion: 2
+        x: 176
+        y: 128
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5c8912b47cb7c32643b5e6b7f38fae76
+      internalID: 606301221772825420
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tiles_caves_crystal_raised_high_grass_alt
+      rect:
+        serializedVersion: 2
+        x: 208
+        y: 128
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 27b8cf2176200da32df582686ca10018
+      internalID: 126939653676719205
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tiles_caves_crystal_raised_furrowed_alt
+      rect:
+        serializedVersion: 2
+        x: 224
+        y: 128
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: da325a028228a7d969059832ce3e5b50
+      internalID: 42197816143689051
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tiles_caves_crystal_raised_statue
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 112
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eb87927c2427ee2ff2b58b8da41af98a
+      internalID: 691700403403722721
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tiles_caves_crystal_raised_statue_sp
+      rect:
+        serializedVersion: 2
+        x: 16
+        y: 112
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b5d70cfde23342362123f4bb3c3ce126
+      internalID: 662076707162818063
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tiles_caves_crystal_raised_region_deco
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 112
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 49f7da496c5d5bef506071f0a280f119
+      internalID: 414932196551000573
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tiles_caves_crystal_raised_region_deco_alt
+      rect:
+        serializedVersion: 2
+        x: 48
+        y: 112
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7ed038fcf97be00a7fab9b05f38e7132
+      internalID: 436278464171883292
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tiles_caves_crystal_raised_mine_crystal_blue_1
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 112
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 153f5e532fe7d92a5b4fe0e003b64203
+      internalID: 521328497967927760
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tiles_caves_crystal_raised_mine_crystal_blue_2
+      rect:
+        serializedVersion: 2
+        x: 80
+        y: 112
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b17bd009ca4f07d25b0c0245241059f9
+      internalID: 843724603604153935
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tiles_caves_crystal_raised_mine_crystal_green_1
+      rect:
+        serializedVersion: 2
+        x: 96
+        y: 112
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f0cf336b1cd38c3735c2879aea750ca2
+      internalID: 399929718889014879
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tiles_caves_crystal_raised_mine_crystal_green_2
+      rect:
+        serializedVersion: 2
+        x: 112
+        y: 112
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c8750f00e561779ea9ebceccde47b5d6
+      internalID: 329532411950974839
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tiles_caves_crystal_raised_mine_crystal_red_1
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 112
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7053120b7fa001690f033bea7f61c597
+      internalID: 770883815518198065
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tiles_caves_crystal_raised_mine_crystal_red_2
+      rect:
+        serializedVersion: 2
+        x: 144
+        y: 112
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ea7ac753e15ae0cdf55ccb92ae262cb9
+      internalID: 417319532240136282
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tiles_caves_crystal_walls_internal
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 96
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4b07919b63b826812e55579e5fb9ca0f
+      internalID: 505240011676417771
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tiles_caves_crystal_145
+      rect:
+        serializedVersion: 2
+        x: 16
+        y: 96
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 437a90cf12ead2e476a67c0184a9189b
+      internalID: 525496849397113381
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tiles_caves_crystal_146
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 96
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9d202d42c52bfc6ea47c85fc48bca615
+      internalID: 431189596026881297
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tiles_caves_crystal_147
+      rect:
+        serializedVersion: 2
+        x: 48
+        y: 96
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 579c7a665912a88cbd297e8dfdae38d7
+      internalID: 581905043660296968
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tiles_caves_crystal_148
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 96
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: da6145683ba7456cfaa8a3de2b58a969
+      internalID: 1117739888685783133
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tiles_caves_crystal_149
+      rect:
+        serializedVersion: 2
+        x: 80
+        y: 96
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 34f80cafb5902e76ab52a8820d2ed60f
+      internalID: 256278765110452533
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tiles_caves_crystal_150
+      rect:
+        serializedVersion: 2
+        x: 96
+        y: 96
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cfe12438885fee6626b9a71806e48108
+      internalID: 388195415251207151
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tiles_caves_crystal_151
+      rect:
+        serializedVersion: 2
+        x: 112
+        y: 96
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e88d20fb685f963c469b88c8464fb7df
+      internalID: 35457644197796957
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tiles_caves_crystal_152
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 96
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3029c8b1dc2560bd6402f417d5bccbd4
+      internalID: 107432329056016046
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tiles_caves_crystal_153
+      rect:
+        serializedVersion: 2
+        x: 144
+        y: 96
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fd41136d24985987f9bddfbaa8e45f82
+      internalID: 206717008504379430
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tiles_caves_crystal_154
+      rect:
+        serializedVersion: 2
+        x: 160
+        y: 96
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 98b75e625ad9cb29fb38e45e2cb66740
+      internalID: 82348377255978014
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tiles_caves_crystal_155
+      rect:
+        serializedVersion: 2
+        x: 176
+        y: 96
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 424e5148fb58698f4cf2a0ddccfaf552
+      internalID: 1116933383128398597
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tiles_caves_crystal_156
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 96
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 288cfae1525158c7f0394acf26b8a851
+      internalID: 112322791458769475
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tiles_caves_crystal_157
+      rect:
+        serializedVersion: 2
+        x: 208
+        y: 96
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: beb3bf0fd7a58c35a342d75e4a94e744
+      internalID: 1109395202143613699
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tiles_caves_crystal_158
+      rect:
+        serializedVersion: 2
+        x: 224
+        y: 96
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 387d52bd998c01f415e73d12bc939c6c
+      internalID: 706874322767312390
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tiles_caves_crystal_159
+      rect:
+        serializedVersion: 2
+        x: 240
+        y: 96
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c5a897b182e85e1289d181720e707820
+      internalID: 454773864562084333
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tiles_caves_crystal_wall_internal_deco
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 80
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1aedfc81d628ad462c74bb77b4fe2a01
+      internalID: 329508756927751534
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tiles_caves_crystal_161
+      rect:
+        serializedVersion: 2
+        x: 16
+        y: 80
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8b7e0a038940c0a91b5c78b93845f8a5
+      internalID: 143143717017540370
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tiles_caves_crystal_162
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 80
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f45e3c0417a6ecf7a29a810af94856c5
+      internalID: 965980435113447057
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tiles_caves_crystal_163
+      rect:
+        serializedVersion: 2
+        x: 48
+        y: 80
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 925a738148e6345177dfb2bec62185d7
+      internalID: 299008717555389997
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tiles_caves_crystal_164
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 80
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0d68343b35e1bc03d923d80c6ed75ab8
+      internalID: 1032366198589893569
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tiles_caves_crystal_165
+      rect:
+        serializedVersion: 2
+        x: 80
+        y: 80
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 68a81fb945c65418c425d5ad8f4721b7
+      internalID: 576502739981869581
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tiles_caves_crystal_166
+      rect:
+        serializedVersion: 2
+        x: 96
+        y: 80
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0d42c2f899df493e30253dae677b4b4d
+      internalID: 272322448278410004
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tiles_caves_crystal_167
+      rect:
+        serializedVersion: 2
+        x: 112
+        y: 80
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1b61544a05b01a11f36aa6ae07a8f8c5
+      internalID: 715030235864859111
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tiles_caves_crystal_168
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 80
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4dd2d345ed6749775685142e2eff143b
+      internalID: 69715398457495266
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tiles_caves_crystal_169
+      rect:
+        serializedVersion: 2
+        x: 144
+        y: 80
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f7b6938a6a6097fe7d1daca8841688e3
+      internalID: 353575989567240608
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tiles_caves_crystal_170
+      rect:
+        serializedVersion: 2
+        x: 160
+        y: 80
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e6451b5fcf838e74e911e48d3b754681
+      internalID: 156893848270740053
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tiles_caves_crystal_171
+      rect:
+        serializedVersion: 2
+        x: 176
+        y: 80
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4933c9c4e2416aefa9ef56ff6fe306bd
+      internalID: 329151546946214821
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tiles_caves_crystal_172
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 80
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: afd1a725626889141d37ab2e77531d2c
+      internalID: 504297815664287306
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tiles_caves_crystal_173
+      rect:
+        serializedVersion: 2
+        x: 208
+        y: 80
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5f3c26dbbc94433b68822f5ed5aa7f71
+      internalID: 897888169177069463
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tiles_caves_crystal_174
+      rect:
+        serializedVersion: 2
+        x: 224
+        y: 80
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 154092f2695b68346002f158f3debddf
+      internalID: 278019270344957838
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tiles_caves_crystal_175
+      rect:
+        serializedVersion: 2
+        x: 240
+        y: 80
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2f7dfc7dd03c977793845d02d2afc279
+      internalID: 75384263834271283
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tiles_caves_crystal_wall_internal_wooden
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 64
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c9658af13e472292e2db5347e71a6ad3
+      internalID: 986470181497770891
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tiles_caves_crystal_177
+      rect:
+        serializedVersion: 2
+        x: 16
+        y: 64
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 965196ec3de68c17af5d60d0c8baeac4
+      internalID: 1032862784811403448
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tiles_caves_crystal_178
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 64
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 969b53ffa701f6cf70ee091135032f55
+      internalID: 878893986634327784
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tiles_caves_crystal_179
+      rect:
+        serializedVersion: 2
+        x: 48
+        y: 64
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 449ae6becf9665a956341f146a6cba58
+      internalID: 128326277220401346
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tiles_caves_crystal_180
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 64
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8a56c78d23898fa0f0d69a16c95dec3f
+      internalID: 17950724394964388
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tiles_caves_crystal_181
+      rect:
+        serializedVersion: 2
+        x: 80
+        y: 64
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0ea25c3d9c60fa27d68c77b906d8577e
+      internalID: 806385700170630551
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tiles_caves_crystal_182
+      rect:
+        serializedVersion: 2
+        x: 96
+        y: 64
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ce611e8db083d9510bc9917ff033cb2f
+      internalID: 599659020728912486
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tiles_caves_crystal_183
+      rect:
+        serializedVersion: 2
+        x: 112
+        y: 64
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d932c0205999db608dc3a19e0aa49eeb
+      internalID: 538894730946706277
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tiles_caves_crystal_184
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 64
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 420701c560e734aa6d4daa2a3dec889b
+      internalID: 704862630688469463
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tiles_caves_crystal_185
+      rect:
+        serializedVersion: 2
+        x: 144
+        y: 64
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3d1fc80745cdbcc25795da86f4bc07d9
+      internalID: 846757483860052638
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tiles_caves_crystal_186
+      rect:
+        serializedVersion: 2
+        x: 160
+        y: 64
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ecbbdcbcf411aa74b8fd23bd13d746b8
+      internalID: 435610931186757929
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tiles_caves_crystal_187
+      rect:
+        serializedVersion: 2
+        x: 176
+        y: 64
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 058d0851b02443d0a5cf41fdb8ecce3d
+      internalID: 431965994298554017
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tiles_caves_crystal_188
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 64
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e51ef3d6e93eb040dd89b71b9937fde7
+      internalID: 1024848256158898319
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tiles_caves_crystal_189
+      rect:
+        serializedVersion: 2
+        x: 208
+        y: 64
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 14e23d31207d413a06622d66bdaab841
+      internalID: 391271682475779884
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tiles_caves_crystal_190
+      rect:
+        serializedVersion: 2
+        x: 224
+        y: 64
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cfda6e77265ee672a5790eb12d39c32f
+      internalID: 556458644300756619
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tiles_caves_crystal_191
+      rect:
+        serializedVersion: 2
+        x: 240
+        y: 64
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 974f8b2b6f20140767248cbc19451cc9
+      internalID: 613374742648865996
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tiles_caves_crystal_walls_overhang
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 48
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3d67cf081bc50437cac6a704d6f296f9
+      internalID: 641270015962214025
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tiles_caves_crystal_193
+      rect:
+        serializedVersion: 2
+        x: 16
+        y: 48
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2b5dc17f9feea5751ae109dd12a28a03
+      internalID: 786391893457273554
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tiles_caves_crystal_194
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 48
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cdac1f59951e681b4db4e2abf712a5a1
+      internalID: 191625692546273030
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tiles_caves_crystal_195
+      rect:
+        serializedVersion: 2
+        x: 48
+        y: 48
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cc29ca8e3b4fbd2b0540a3b958fc3fd2
+      internalID: 782265006622123307
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tiles_caves_crystal_wall_overhang_deco
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 48
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: caa9231ddd85b85bf45aaceca30de717
+      internalID: 529242738431969322
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tiles_caves_crystal_197
+      rect:
+        serializedVersion: 2
+        x: 80
+        y: 48
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1db1c046ae19b0f9e3dd006f51241c50
+      internalID: 636570821187762805
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tiles_caves_crystal_198
+      rect:
+        serializedVersion: 2
+        x: 96
+        y: 48
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1f6445c5c94f085cc8944e4cad8ee021
+      internalID: 1128224594839764682
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tiles_caves_crystal_199
+      rect:
+        serializedVersion: 2
+        x: 112
+        y: 48
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a38646b1c04733d97ea25b0dc913075c
+      internalID: 538341559406520800
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tiles_caves_crystal_wall_overhang_wooden
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 48
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9a2e3bbefcc2ec7dd32d24f3aa6d6848
+      internalID: 50186009854928113
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tiles_caves_crystal_201
+      rect:
+        serializedVersion: 2
+        x: 144
+        y: 48
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e7da381cd9cebc558f050fd88050193b
+      internalID: 724116521608879477
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tiles_caves_crystal_202
+      rect:
+        serializedVersion: 2
+        x: 160
+        y: 48
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a74c50208d3e095eae6670c0b35db9ca
+      internalID: 761209360317053225
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tiles_caves_crystal_203
+      rect:
+        serializedVersion: 2
+        x: 176
+        y: 48
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 45f14307c10627547cc579130be352ee
+      internalID: 460098484409632964
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tiles_caves_crystal_door_sideways_overhang
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 32
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5e533e84a941f6d35e9f8b0fab43e7fc
+      internalID: 903351249810209723
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tiles_caves_crystal_209
+      rect:
+        serializedVersion: 2
+        x: 16
+        y: 32
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8b549cb47ebdba6b826ecee6d11b48c9
+      internalID: 856635392096256630
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tiles_caves_crystal_210
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 32
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fa3bbd41e8a21d471e13352bb78327a8
+      internalID: 604057705759379557
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tiles_caves_crystal_211
+      rect:
+        serializedVersion: 2
+        x: 48
+        y: 32
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6c8a7818c38c7106b73921fa434f5729
+      internalID: 185245317997828515
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tiles_caves_crystal_door_sideways_overhang_closed
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 32
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9608afd7b7155142e1e447b590a07793
+      internalID: 124155259978902097
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tiles_caves_crystal_213
+      rect:
+        serializedVersion: 2
+        x: 80
+        y: 32
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cab696232f4bade9acbb848330ce7c28
+      internalID: 979260098737622371
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tiles_caves_crystal_214
+      rect:
+        serializedVersion: 2
+        x: 96
+        y: 32
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 891f63745c44edfc9bd2a7773a142d4e
+      internalID: 675629626782719434
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tiles_caves_crystal_215
+      rect:
+        serializedVersion: 2
+        x: 112
+        y: 32
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d5a3617058ea71f83bbf83d9a0738021
+      internalID: 573253398576159690
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tiles_caves_crystal_door_sideways_overhang_locked
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 32
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 27a156d078a55c09e574d471ed12c61d
+      internalID: 786483564013524371
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tiles_caves_crystal_217
+      rect:
+        serializedVersion: 2
+        x: 144
+        y: 32
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9eab12e794a3973b67a083b6cf53f47a
+      internalID: 98478347602185236
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tiles_caves_crystal_218
+      rect:
+        serializedVersion: 2
+        x: 160
+        y: 32
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 090eecedd943abc773846fb0809fc2d7
+      internalID: 586000853214459827
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tiles_caves_crystal_219
+      rect:
+        serializedVersion: 2
+        x: 176
+        y: 32
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 916f8208cb375cec289a92a2abb858c2
+      internalID: 102529250264014001
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tiles_caves_crystal_door_sideways_overhang_crystal
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 32
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: da15f9d8f3942b8877d8bd7e57ca344a
+      internalID: 479918124531605120
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tiles_caves_crystal_221
+      rect:
+        serializedVersion: 2
+        x: 208
+        y: 32
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2dcfd7c2fe140b109f74292e308d5ac1
+      internalID: 1133000940568924769
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tiles_caves_crystal_222
+      rect:
+        serializedVersion: 2
+        x: 224
+        y: 32
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 958ccc7dec1c581b10fa437a4fc96493
+      internalID: 171424702101948287
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tiles_caves_crystal_223
+      rect:
+        serializedVersion: 2
+        x: 240
+        y: 32
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5c7e685efb62ea47ede8dc235856ac7c
+      internalID: 70246435591140410
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tiles_caves_crystal_door_overhang
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 16
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 337e2835ba5db6f782fa8e591eca4275
+      internalID: 866498050991990685
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tiles_caves_crystal_door_overhang_open
+      rect:
+        serializedVersion: 2
+        x: 16
+        y: 16
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f8c367b4791f575d4d18bc31d3cec187
+      internalID: 130790472408608470
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tiles_caves_crystal_door_overhang_crystal
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 16
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d4f603bf43ed5a29fcb160c0b3268f92
+      internalID: 352279744367904956
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tiles_caves_crystal_door_sideways
+      rect:
+        serializedVersion: 2
+        x: 48
+        y: 16
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0b54bc622801240112f85af534727b82
+      internalID: 987054846401597981
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tiles_caves_crystal_door_sideways_locked
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 16
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fd4b8471e18fd899ad04a7861638365c
+      internalID: 751655332248208030
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tiles_caves_crystal_door_sideways_crystal
+      rect:
+        serializedVersion: 2
+        x: 80
+        y: 16
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 454254626395e96377ba6b9ba38c2b7c
+      internalID: 29290889984968731
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tiles_caves_crystal_exit_underhang
+      rect:
+        serializedVersion: 2
+        x: 96
+        y: 16
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 47fc31b8d86f34cb98620a19135a7468
+      internalID: 128168457695016003
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tiles_caves_crystal_other_overhang
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 16
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 71e2bbf66f1729c34d75447e64fdf709
+      internalID: 287958459703526515
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tiles_caves_crystal_barricade_overhang
+      rect:
+        serializedVersion: 2
+        x: 144
+        y: 16
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d95f6ff2b10eb317870acbcbf46561e0
+      internalID: 884075563596012147
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tiles_caves_crystal_high_grass_overhang
+      rect:
+        serializedVersion: 2
+        x: 160
+        y: 16
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0c1612dd7a132771420db860bd13e8c3
+      internalID: 1130351497589791208
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tiles_caves_crystal_furrowed_overhang
+      rect:
+        serializedVersion: 2
+        x: 176
+        y: 16
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ed01e05ced31035d9762754b39c4dd8b
+      internalID: 467565305941390174
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tiles_caves_crystal_high_grass_overhang_alt
+      rect:
+        serializedVersion: 2
+        x: 208
+        y: 16
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 299e8d5605fbc7d29df9cb4dd5c8e765
+      internalID: 159717686854976626
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tiles_caves_crystal_furrowed_overhang_alt
+      rect:
+        serializedVersion: 2
+        x: 224
+        y: 16
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8dcd4903d7cfdd913a0bdb9d1f525e92
+      internalID: 623585592002998202
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tiles_caves_crystal_statue_overhang
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 663fcb7a4a2d57bf6fa8d85fa475c6fd
+      internalID: 284490419395758386
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tiles_caves_crystal_statue_sp_overhang
+      rect:
+        serializedVersion: 2
+        x: 16
+        y: 0
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6fd54ec7d492e2490bdcc74473399fed
+      internalID: 998564973977300105
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tiles_caves_crystal_region_deco_overhang
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 0
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 29b5e95aecbb69eae68a613a80b7539e
+      internalID: 1074024656703200213
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tiles_caves_crystal_region_deco_alt_overhang
+      rect:
+        serializedVersion: 2
+        x: 48
+        y: 0
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 233ffeee60eba9a58b22f2c2e2d6d276
+      internalID: 397481768927861051
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tiles_caves_crystal_mine_crystal_overhang_blue
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 0
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d2c3dc770631d0b2657b1fe63663750d
+      internalID: 687880450569032833
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tiles_caves_crystal_mine_crystal_overhang_green
+      rect:
+        serializedVersion: 2
+        x: 80
+        y: 0
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2465c1687e75ce7af5b5e9a100e2fcbd
+      internalID: 1016175360040888775
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tiles_caves_crystal_mine_crystal_overhang_red
+      rect:
+        serializedVersion: 2
+        x: 96
+        y: 0
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 90529e2ac9d71b6d4ca7113b804166ab
+      internalID: 1076261552414784703
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    nameFileIdTable:
+      tiles_caves_crystal_101: 957496584880123987
+      tiles_caves_crystal_102: 481586448660519902
+      tiles_caves_crystal_103: 383553141932174679
+      tiles_caves_crystal_104: 760427153495202772
+      tiles_caves_crystal_105: 592301825223201713
+      tiles_caves_crystal_106: 14958432139524558
+      tiles_caves_crystal_107: 274749227214206021
+      tiles_caves_crystal_109: 44067854321928311
+      tiles_caves_crystal_110: 702075964182599246
+      tiles_caves_crystal_111: 666408504276232909
+      tiles_caves_crystal_145: 525496849397113381
+      tiles_caves_crystal_146: 431189596026881297
+      tiles_caves_crystal_147: 581905043660296968
+      tiles_caves_crystal_148: 1117739888685783133
+      tiles_caves_crystal_149: 256278765110452533
+      tiles_caves_crystal_150: 388195415251207151
+      tiles_caves_crystal_151: 35457644197796957
+      tiles_caves_crystal_152: 107432329056016046
+      tiles_caves_crystal_153: 206717008504379430
+      tiles_caves_crystal_154: 82348377255978014
+      tiles_caves_crystal_155: 1116933383128398597
+      tiles_caves_crystal_156: 112322791458769475
+      tiles_caves_crystal_157: 1109395202143613699
+      tiles_caves_crystal_158: 706874322767312390
+      tiles_caves_crystal_159: 454773864562084333
+      tiles_caves_crystal_161: 143143717017540370
+      tiles_caves_crystal_162: 965980435113447057
+      tiles_caves_crystal_163: 299008717555389997
+      tiles_caves_crystal_164: 1032366198589893569
+      tiles_caves_crystal_165: 576502739981869581
+      tiles_caves_crystal_166: 272322448278410004
+      tiles_caves_crystal_167: 715030235864859111
+      tiles_caves_crystal_168: 69715398457495266
+      tiles_caves_crystal_169: 353575989567240608
+      tiles_caves_crystal_170: 156893848270740053
+      tiles_caves_crystal_171: 329151546946214821
+      tiles_caves_crystal_172: 504297815664287306
+      tiles_caves_crystal_173: 897888169177069463
+      tiles_caves_crystal_174: 278019270344957838
+      tiles_caves_crystal_175: 75384263834271283
+      tiles_caves_crystal_177: 1032862784811403448
+      tiles_caves_crystal_178: 878893986634327784
+      tiles_caves_crystal_179: 128326277220401346
+      tiles_caves_crystal_180: 17950724394964388
+      tiles_caves_crystal_181: 806385700170630551
+      tiles_caves_crystal_182: 599659020728912486
+      tiles_caves_crystal_183: 538894730946706277
+      tiles_caves_crystal_184: 704862630688469463
+      tiles_caves_crystal_185: 846757483860052638
+      tiles_caves_crystal_186: 435610931186757929
+      tiles_caves_crystal_187: 431965994298554017
+      tiles_caves_crystal_188: 1024848256158898319
+      tiles_caves_crystal_189: 391271682475779884
+      tiles_caves_crystal_190: 556458644300756619
+      tiles_caves_crystal_191: 613374742648865996
+      tiles_caves_crystal_193: 786391893457273554
+      tiles_caves_crystal_194: 191625692546273030
+      tiles_caves_crystal_195: 782265006622123307
+      tiles_caves_crystal_197: 636570821187762805
+      tiles_caves_crystal_198: 1128224594839764682
+      tiles_caves_crystal_199: 538341559406520800
+      tiles_caves_crystal_201: 724116521608879477
+      tiles_caves_crystal_202: 761209360317053225
+      tiles_caves_crystal_203: 460098484409632964
+      tiles_caves_crystal_209: 856635392096256630
+      tiles_caves_crystal_210: 604057705759379557
+      tiles_caves_crystal_211: 185245317997828515
+      tiles_caves_crystal_213: 979260098737622371
+      tiles_caves_crystal_214: 675629626782719434
+      tiles_caves_crystal_215: 573253398576159690
+      tiles_caves_crystal_217: 98478347602185236
+      tiles_caves_crystal_218: 586000853214459827
+      tiles_caves_crystal_219: 102529250264014001
+      tiles_caves_crystal_221: 1133000940568924769
+      tiles_caves_crystal_222: 171424702101948287
+      tiles_caves_crystal_223: 70246435591140410
+      tiles_caves_crystal_33: 669558472653367863
+      tiles_caves_crystal_34: 761239469048501251
+      tiles_caves_crystal_35: 887129463655621558
+      tiles_caves_crystal_36: 198447835224172296
+      tiles_caves_crystal_37: 333092024728883920
+      tiles_caves_crystal_38: 672411759262673303
+      tiles_caves_crystal_39: 857266038681787507
+      tiles_caves_crystal_40: 1151775460455296896
+      tiles_caves_crystal_41: 835891105814779213
+      tiles_caves_crystal_42: 965689423026291669
+      tiles_caves_crystal_43: 624197348371214699
+      tiles_caves_crystal_44: 221838680407101786
+      tiles_caves_crystal_45: 887797674628820423
+      tiles_caves_crystal_46: 458947673714485631
+      tiles_caves_crystal_47: 298553988639132864
+      tiles_caves_crystal_81: 994982706392926840
+      tiles_caves_crystal_82: 914532156069329683
+      tiles_caves_crystal_83: 1099815712530249825
+      tiles_caves_crystal_85: 198991621754614280
+      tiles_caves_crystal_86: 1041876382964008393
+      tiles_caves_crystal_87: 1016074743942489081
+      tiles_caves_crystal_89: 1102025551871665906
+      tiles_caves_crystal_90: 386192190778436736
+      tiles_caves_crystal_91: 452048565676528501
+      tiles_caves_crystal_93: 869782174813953606
+      tiles_caves_crystal_94: 316624452914577930
+      tiles_caves_crystal_95: 670953736189448596
+      tiles_caves_crystal_97: 19657012811770051
+      tiles_caves_crystal_98: 821108958845335307
+      tiles_caves_crystal_99: 729535892226549182
+      tiles_caves_crystal_barricade_overhang: 884075563596012147
+      tiles_caves_crystal_chasm: 662828280900840146
+      tiles_caves_crystal_chasm_floor: 264410256432164787
+      tiles_caves_crystal_chasm_floor_sp: 937712710745878568
+      tiles_caves_crystal_chasm_wall: 218426650309424180
+      tiles_caves_crystal_chasm_water: 670727385167403897
+      tiles_caves_crystal_door_overhang: 866498050991990685
+      tiles_caves_crystal_door_overhang_crystal: 352279744367904956
+      tiles_caves_crystal_door_overhang_open: 130790472408608470
+      tiles_caves_crystal_door_sideways: 987054846401597981
+      tiles_caves_crystal_door_sideways_crystal: 29290889984968731
+      tiles_caves_crystal_door_sideways_locked: 751655332248208030
+      tiles_caves_crystal_door_sideways_overhang: 903351249810209723
+      tiles_caves_crystal_door_sideways_overhang_closed: 124155259978902097
+      tiles_caves_crystal_door_sideways_overhang_crystal: 479918124531605120
+      tiles_caves_crystal_door_sideways_overhang_locked: 786483564013524371
+      tiles_caves_crystal_embers: 894438327613497920
+      tiles_caves_crystal_embers_alt: 1081735849494967539
+      tiles_caves_crystal_empty_well: 964765017727772063
+      tiles_caves_crystal_entrance: 1125242357972160787
+      tiles_caves_crystal_entrance_sp: 964580088396893220
+      tiles_caves_crystal_exit: 648128380219896185
+      tiles_caves_crystal_exit_underhang: 128168457695016003
+      tiles_caves_crystal_flat_barricade: 1026841110077007263
+      tiles_caves_crystal_flat_bookshelf: 377893702045607109
+      tiles_caves_crystal_flat_bookshelf_alt: 803073422089562053
+      tiles_caves_crystal_flat_door: 565349292286743181
+      tiles_caves_crystal_flat_door_crystal: 484838525717385982
+      tiles_caves_crystal_flat_door_locked: 1062801993810934595
+      tiles_caves_crystal_flat_door_open: 963893192766351012
+      tiles_caves_crystal_flat_furrowed_alt: 715458545615686376
+      tiles_caves_crystal_flat_furrowed_grass: 756569075371392265
+      tiles_caves_crystal_flat_high_grass: 378655442482472097
+      tiles_caves_crystal_flat_high_grass_alt: 894359436812440243
+      tiles_caves_crystal_flat_mine_crystal: 1147583896724187579
+      tiles_caves_crystal_flat_mine_crystal_alt: 434821124330507572
+      tiles_caves_crystal_flat_mine_crystal_alt_2: 294440621022450202
+      tiles_caves_crystal_flat_other: 1022536196678993417
+      tiles_caves_crystal_flat_region_deco: 397910419174356504
+      tiles_caves_crystal_flat_region_deco_alt: 76096311027710122
+      tiles_caves_crystal_flat_statue: 832197341039759691
+      tiles_caves_crystal_flat_statue_sp: 266375610209305438
+      tiles_caves_crystal_flat_wall_alt: 733954843250058679
+      tiles_caves_crystal_flat_wall_deco: 687549070911700799
+      tiles_caves_crystal_flat_wall_deco_alt: 760145005560241416
+      tiles_caves_crystal_flat_walls: 963784020417933921
+      tiles_caves_crystal_floor_alt_1: 955881993274415688
+      tiles_caves_crystal_floor_alt_2: 91454450513585829
+      tiles_caves_crystal_floor_deco: 705988734446997791
+      tiles_caves_crystal_floor_deco_alt: 131418847128271915
+      tiles_caves_crystal_floor_sp: 206791541349137315
+      tiles_caves_crystal_floor_sp_alt: 345378457955697550
+      tiles_caves_crystal_furrowed_overhang: 467565305941390174
+      tiles_caves_crystal_furrowed_overhang_alt: 623585592002998202
+      tiles_caves_crystal_grass: 901110757434259487
+      tiles_caves_crystal_grass_alt: 250621502130789449
+      tiles_caves_crystal_ground: 755948742921113795
+      tiles_caves_crystal_high_grass_overhang: 1130351497589791208
+      tiles_caves_crystal_high_grass_overhang_alt: 159717686854976626
+      tiles_caves_crystal_locked_exit: 800792231333266772
+      tiles_caves_crystal_mine_crystal_overhang_blue: 687880450569032833
+      tiles_caves_crystal_mine_crystal_overhang_green: 1016175360040888775
+      tiles_caves_crystal_mine_crystal_overhang_red: 1076261552414784703
+      tiles_caves_crystal_other_overhang: 287958459703526515
+      tiles_caves_crystal_pedestal: 1152578286834392088
+      tiles_caves_crystal_raised_barricade: 420678450813500002
+      tiles_caves_crystal_raised_door_crystal: 157181656406592622
+      tiles_caves_crystal_raised_door_locked: 259580863598907599
+      tiles_caves_crystal_raised_door_open: 385886197235663309
+      tiles_caves_crystal_raised_door_sideways: 998526613297410195
+      tiles_caves_crystal_raised_doors: 973458834676168189
+      tiles_caves_crystal_raised_furrowed_alt: 42197816143689051
+      tiles_caves_crystal_raised_furrowed_grass: 606301221772825420
+      tiles_caves_crystal_raised_high_grass: 883982100579387921
+      tiles_caves_crystal_raised_high_grass_alt: 126939653676719205
+      tiles_caves_crystal_raised_mine_crystal_blue_1: 521328497967927760
+      tiles_caves_crystal_raised_mine_crystal_blue_2: 843724603604153935
+      tiles_caves_crystal_raised_mine_crystal_green_1: 399929718889014879
+      tiles_caves_crystal_raised_mine_crystal_green_2: 329532411950974839
+      tiles_caves_crystal_raised_mine_crystal_red_1: 770883815518198065
+      tiles_caves_crystal_raised_mine_crystal_red_2: 417319532240136282
+      tiles_caves_crystal_raised_other: 235042897359853176
+      tiles_caves_crystal_raised_region_deco: 414932196551000573
+      tiles_caves_crystal_raised_region_deco_alt: 436278464171883292
+      tiles_caves_crystal_raised_statue: 691700403403722721
+      tiles_caves_crystal_raised_statue_sp: 662076707162818063
+      tiles_caves_crystal_raised_wall_alt: 754047796210342448
+      tiles_caves_crystal_raised_wall_bookshelf: 677080834323842023
+      tiles_caves_crystal_raised_wall_bookshelf_alt: 782520054468609462
+      tiles_caves_crystal_raised_wall_deco: 976949184991228457
+      tiles_caves_crystal_raised_wall_deco_alt: 251802923893656099
+      tiles_caves_crystal_raised_wall_door: 187863357923102327
+      tiles_caves_crystal_raised_walls: 17891066400545441
+      tiles_caves_crystal_region_deco_alt_overhang: 397481768927861051
+      tiles_caves_crystal_region_deco_overhang: 1074024656703200213
+      tiles_caves_crystal_statue_overhang: 284490419395758386
+      tiles_caves_crystal_statue_sp_overhang: 998564973977300105
+      tiles_caves_crystal_unlocked_exit: 615797054296108986
+      tiles_caves_crystal_wall_internal_deco: 329508756927751534
+      tiles_caves_crystal_wall_internal_wooden: 986470181497770891
+      tiles_caves_crystal_wall_overhang_deco: 529242738431969322
+      tiles_caves_crystal_wall_overhang_wooden: 50186009854928113
+      tiles_caves_crystal_walls_internal: 505240011676417771
+      tiles_caves_crystal_walls_overhang: 641270015962214025
+      tiles_caves_crystal_well: 496407341770217962
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

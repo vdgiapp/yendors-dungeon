@@ -1,0 +1,39 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!74 &7400000
+AnimationClip:
+  m_Name: King_die
+  serializedVersion: 6
+  m_SampleRate: 8
+  m_PPtrCurves:
+  - curve:
+    - time: 0.0
+      value: {fileID: 711007817248073390, guid: 35515be34e25dc66f3be758aecb37965, type: 3}
+    - time: 0.125
+      value: {fileID: 747984807430585084, guid: 35515be34e25dc66f3be758aecb37965, type: 3}
+    - time: 0.25
+      value: {fileID: 220464834394632906, guid: 35515be34e25dc66f3be758aecb37965, type: 3}
+    - time: 0.375
+      value: {fileID: 632027230006301452, guid: 35515be34e25dc66f3be758aecb37965, type: 3}
+    attribute: m_Sprite
+    path: 
+    classID: 212
+    script: {fileID: 0}
+  m_ClipBindingConstant:
+    genericBindings:
+    - serializedVersion: 2
+      path: 0
+      attribute: 0
+      script: {fileID: 0}
+      typeID: 212
+      customType: 23
+      isPPtrCurve: 1
+    pptrCurveMapping:
+    - {fileID: 711007817248073390, guid: 35515be34e25dc66f3be758aecb37965, type: 3}
+    - {fileID: 747984807430585084, guid: 35515be34e25dc66f3be758aecb37965, type: 3}
+    - {fileID: 220464834394632906, guid: 35515be34e25dc66f3be758aecb37965, type: 3}
+    - {fileID: 632027230006301452, guid: 35515be34e25dc66f3be758aecb37965, type: 3}
+  m_AnimationClipSettings:
+    serializedVersion: 2
+    m_StopTime: 0.5
+    m_LoopTime: 0

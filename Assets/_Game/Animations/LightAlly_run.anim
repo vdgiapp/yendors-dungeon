@@ -1,0 +1,45 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!74 &7400000
+AnimationClip:
+  m_Name: LightAlly_run
+  serializedVersion: 6
+  m_SampleRate: 20
+  m_PPtrCurves:
+  - curve:
+    - time: 0.0
+      value: {fileID: 461183062018786209, guid: 383703c8a221de336daef43b2d194908, type: 3}
+    - time: 0.05
+      value: {fileID: 655809580173205497, guid: 383703c8a221de336daef43b2d194908, type: 3}
+    - time: 0.1
+      value: {fileID: 293154800994169477, guid: 383703c8a221de336daef43b2d194908, type: 3}
+    - time: 0.15
+      value: {fileID: 432935092858726588, guid: 383703c8a221de336daef43b2d194908, type: 3}
+    - time: 0.2
+      value: {fileID: 905329701151052612, guid: 383703c8a221de336daef43b2d194908, type: 3}
+    - time: 0.25
+      value: {fileID: 200985740153788328, guid: 383703c8a221de336daef43b2d194908, type: 3}
+    attribute: m_Sprite
+    path: 
+    classID: 212
+    script: {fileID: 0}
+  m_ClipBindingConstant:
+    genericBindings:
+    - serializedVersion: 2
+      path: 0
+      attribute: 0
+      script: {fileID: 0}
+      typeID: 212
+      customType: 23
+      isPPtrCurve: 1
+    pptrCurveMapping:
+    - {fileID: 461183062018786209, guid: 383703c8a221de336daef43b2d194908, type: 3}
+    - {fileID: 655809580173205497, guid: 383703c8a221de336daef43b2d194908, type: 3}
+    - {fileID: 293154800994169477, guid: 383703c8a221de336daef43b2d194908, type: 3}
+    - {fileID: 432935092858726588, guid: 383703c8a221de336daef43b2d194908, type: 3}
+    - {fileID: 905329701151052612, guid: 383703c8a221de336daef43b2d194908, type: 3}
+    - {fileID: 200985740153788328, guid: 383703c8a221de336daef43b2d194908, type: 3}
+  m_AnimationClipSettings:
+    serializedVersion: 2
+    m_StopTime: 0.3
+    m_LoopTime: 1

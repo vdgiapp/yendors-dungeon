@@ -1,0 +1,45 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!74 &7400000
+AnimationClip:
+  m_Name: duelist_t4_run
+  serializedVersion: 6
+  m_SampleRate: 20
+  m_PPtrCurves:
+  - curve:
+    - time: 0.0
+      value: {fileID: 867464414338332612, guid: 398422e7a47e262a7e0c6e00c45cab57, type: 3}
+    - time: 0.05
+      value: {fileID: 1017577554144162001, guid: 398422e7a47e262a7e0c6e00c45cab57, type: 3}
+    - time: 0.1
+      value: {fileID: 1127611407738369431, guid: 398422e7a47e262a7e0c6e00c45cab57, type: 3}
+    - time: 0.15
+      value: {fileID: 355445857571751255, guid: 398422e7a47e262a7e0c6e00c45cab57, type: 3}
+    - time: 0.2
+      value: {fileID: 619701354441035137, guid: 398422e7a47e262a7e0c6e00c45cab57, type: 3}
+    - time: 0.25
+      value: {fileID: 253393585654771688, guid: 398422e7a47e262a7e0c6e00c45cab57, type: 3}
+    attribute: m_Sprite
+    path: 
+    classID: 212
+    script: {fileID: 0}
+  m_ClipBindingConstant:
+    genericBindings:
+    - serializedVersion: 2
+      path: 0
+      attribute: 0
+      script: {fileID: 0}
+      typeID: 212
+      customType: 23
+      isPPtrCurve: 1
+    pptrCurveMapping:
+    - {fileID: 867464414338332612, guid: 398422e7a47e262a7e0c6e00c45cab57, type: 3}
+    - {fileID: 1017577554144162001, guid: 398422e7a47e262a7e0c6e00c45cab57, type: 3}
+    - {fileID: 1127611407738369431, guid: 398422e7a47e262a7e0c6e00c45cab57, type: 3}
+    - {fileID: 355445857571751255, guid: 398422e7a47e262a7e0c6e00c45cab57, type: 3}
+    - {fileID: 619701354441035137, guid: 398422e7a47e262a7e0c6e00c45cab57, type: 3}
+    - {fileID: 253393585654771688, guid: 398422e7a47e262a7e0c6e00c45cab57, type: 3}
+  m_AnimationClipSettings:
+    serializedVersion: 2
+    m_StopTime: 0.3
+    m_LoopTime: 1

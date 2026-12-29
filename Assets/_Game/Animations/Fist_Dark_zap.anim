@@ -1,0 +1,36 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!74 &7400000
+AnimationClip:
+  m_Name: Fist_Dark_zap
+  serializedVersion: 6
+  m_SampleRate: 8
+  m_PPtrCurves:
+  - curve:
+    - time: 0.0
+      value: {fileID: 716591882674122502, guid: 3230c694189049c09c641f9f4208d01c, type: 3}
+    - time: 0.125
+      value: {fileID: 710876674328057666, guid: 3230c694189049c09c641f9f4208d01c, type: 3}
+    - time: 0.25
+      value: {fileID: 146061856203657539, guid: 3230c694189049c09c641f9f4208d01c, type: 3}
+    attribute: m_Sprite
+    path: 
+    classID: 212
+    script: {fileID: 0}
+  m_ClipBindingConstant:
+    genericBindings:
+    - serializedVersion: 2
+      path: 0
+      attribute: 0
+      script: {fileID: 0}
+      typeID: 212
+      customType: 23
+      isPPtrCurve: 1
+    pptrCurveMapping:
+    - {fileID: 716591882674122502, guid: 3230c694189049c09c641f9f4208d01c, type: 3}
+    - {fileID: 710876674328057666, guid: 3230c694189049c09c641f9f4208d01c, type: 3}
+    - {fileID: 146061856203657539, guid: 3230c694189049c09c641f9f4208d01c, type: 3}
+  m_AnimationClipSettings:
+    serializedVersion: 2
+    m_StopTime: 0.375
+    m_LoopTime: 0

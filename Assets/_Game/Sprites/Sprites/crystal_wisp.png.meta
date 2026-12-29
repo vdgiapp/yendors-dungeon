@@ -1,0 +1,1115 @@
+fileFormatVersion: 2
+guid: 789af93eeaf08a4c04291e67f8a6356e
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 837452901564314920
+    second: crystal_wisp_12x14_0
+  - first:
+      213: 843792958390096342
+    second: crystal_wisp_12x14_1
+  - first:
+      213: 1082313547413251242
+    second: crystal_wisp_12x14_2
+  - first:
+      213: 179687362984288681
+    second: crystal_wisp_12x14_3
+  - first:
+      213: 307583732017695673
+    second: crystal_wisp_12x14_4
+  - first:
+      213: 454051705765240111
+    second: crystal_wisp_12x14_5
+  - first:
+      213: 79705453647306466
+    second: crystal_wisp_12x14_6
+  - first:
+      213: 26320938472099020
+    second: crystal_wisp_12x14_7
+  - first:
+      213: 978072406619105851
+    second: crystal_wisp_12x14_8
+  - first:
+      213: 366713780966470156
+    second: crystal_wisp_12x14_9
+  - first:
+      213: 323407275583328401
+    second: crystal_wisp_12x14_10
+  - first:
+      213: 661004860533907760
+    second: crystal_wisp_12x14_11
+  - first:
+      213: 917896685621147176
+    second: crystal_wisp_12x14_12
+  - first:
+      213: 582178621180287723
+    second: crystal_wisp_12x14_13
+  - first:
+      213: 155415469712323821
+    second: crystal_wisp_12x14_14
+  - first:
+      213: 921225619987782951
+    second: crystal_wisp_12x14_15
+  - first:
+      213: 1008329230748930383
+    second: crystal_wisp_12x14_16
+  - first:
+      213: 778929632530204378
+    second: crystal_wisp_12x14_17
+  - first:
+      213: 721746468473646522
+    second: crystal_wisp_12x14_18
+  - first:
+      213: 837382635246137042
+    second: crystal_wisp_12x14_19
+  - first:
+      213: 462356261482401396
+    second: crystal_wisp_12x14_20
+  - first:
+      213: 173291378935449731
+    second: crystal_wisp_12x14_21
+  - first:
+      213: 608140596222570821
+    second: crystal_wisp_12x14_22
+  - first:
+      213: 226854217206323958
+    second: crystal_wisp_12x14_23
+  - first:
+      213: 56990108351883911
+    second: crystal_wisp_12x14_24
+  - first:
+      213: 685718904447300041
+    second: crystal_wisp_12x14_25
+  - first:
+      213: 631935469985757683
+    second: crystal_wisp_12x14_26
+  - first:
+      213: 809691326334759327
+    second: crystal_wisp_12x14_27
+  - first:
+      213: 474135598933747576
+    second: crystal_wisp_12x14_28
+  - first:
+      213: 54981494018050637
+    second: crystal_wisp_12x14_29
+  - first:
+      213: 876790483918250768
+    second: crystal_wisp_12x14_30
+  - first:
+      213: 230349548260689706
+    second: crystal_wisp_12x14_31
+  - first:
+      213: 736227849922245502
+    second: crystal_wisp_12x14_32
+  - first:
+      213: 664396661087101687
+    second: crystal_wisp_12x14_33
+  - first:
+      213: 188607598215894278
+    second: crystal_wisp_12x14_34
+  - first:
+      213: 157654619445745238
+    second: crystal_wisp_12x14_35
+  - first:
+      213: 196802838957415462
+    second: crystal_wisp_12x14_36
+  - first:
+      213: 23931760150875780
+    second: crystal_wisp_12x14_37
+  - first:
+      213: 447761090973203351
+    second: crystal_wisp_12x14_38
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 4096
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 0
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 0
+  alignment: 7
+  spritePivot: {x: 0.5, y: 0}
+  spritePixelsToUnits: 16
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 3
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 4096
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 3
+    buildTarget: Standalone
+    maxTextureSize: 4096
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 3
+    buildTarget: WebGL
+    maxTextureSize: 4096
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 3
+    buildTarget: Android
+    maxTextureSize: 4096
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: crystal_wisp_12x14_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 2
+        width: 12
+        height: 14
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cfc4295a0cf1a4ba0c7c612452cd633d
+      internalID: 837452901564314920
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: crystal_wisp_12x14_1
+      rect:
+        serializedVersion: 2
+        x: 12
+        y: 2
+        width: 12
+        height: 14
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ac9e2046873d7dc1f132ae41f9d89abe
+      internalID: 843792958390096342
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: crystal_wisp_12x14_2
+      rect:
+        serializedVersion: 2
+        x: 24
+        y: 2
+        width: 12
+        height: 14
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7ade9788377068df179d6889a5e030ad
+      internalID: 1082313547413251242
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: crystal_wisp_12x14_3
+      rect:
+        serializedVersion: 2
+        x: 36
+        y: 2
+        width: 12
+        height: 14
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5f10dd0999b1a739760f2975ca02e8d6
+      internalID: 179687362984288681
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: crystal_wisp_12x14_4
+      rect:
+        serializedVersion: 2
+        x: 48
+        y: 2
+        width: 12
+        height: 14
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eb44c84ff2130bc5a127c9c764de7ebb
+      internalID: 307583732017695673
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: crystal_wisp_12x14_5
+      rect:
+        serializedVersion: 2
+        x: 60
+        y: 2
+        width: 12
+        height: 14
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1b8eefe38a3d497f30bbfa107e91489d
+      internalID: 454051705765240111
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: crystal_wisp_12x14_6
+      rect:
+        serializedVersion: 2
+        x: 72
+        y: 2
+        width: 12
+        height: 14
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6cc42c18c65f0327c0fb53fc0844af2e
+      internalID: 79705453647306466
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: crystal_wisp_12x14_7
+      rect:
+        serializedVersion: 2
+        x: 84
+        y: 2
+        width: 12
+        height: 14
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8a49617fd86389fdbee7439cf5e0e2de
+      internalID: 26320938472099020
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: crystal_wisp_12x14_8
+      rect:
+        serializedVersion: 2
+        x: 96
+        y: 2
+        width: 12
+        height: 14
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 320f6a07c5658d364126014c95f65d87
+      internalID: 978072406619105851
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: crystal_wisp_12x14_9
+      rect:
+        serializedVersion: 2
+        x: 108
+        y: 2
+        width: 12
+        height: 14
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 770ad48a58114cd9494244067b5fdcb6
+      internalID: 366713780966470156
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: crystal_wisp_12x14_10
+      rect:
+        serializedVersion: 2
+        x: 120
+        y: 2
+        width: 12
+        height: 14
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d78e9dc7cb2be13f2f60d9a0daf2f6eb
+      internalID: 323407275583328401
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: crystal_wisp_12x14_11
+      rect:
+        serializedVersion: 2
+        x: 132
+        y: 2
+        width: 12
+        height: 14
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 13aa3f30561e717249a591394428e5fb
+      internalID: 661004860533907760
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: crystal_wisp_12x14_12
+      rect:
+        serializedVersion: 2
+        x: 144
+        y: 2
+        width: 12
+        height: 14
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d097387ab0d8abec325363747debad48
+      internalID: 917896685621147176
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: crystal_wisp_12x14_13
+      rect:
+        serializedVersion: 2
+        x: 156
+        y: 2
+        width: 12
+        height: 14
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3ef52765b2b4d983b26b07012c807a58
+      internalID: 582178621180287723
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: crystal_wisp_12x14_14
+      rect:
+        serializedVersion: 2
+        x: 168
+        y: 2
+        width: 12
+        height: 14
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9c9fa63504482bcb56e8688027677aea
+      internalID: 155415469712323821
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: crystal_wisp_12x14_15
+      rect:
+        serializedVersion: 2
+        x: 180
+        y: 2
+        width: 12
+        height: 14
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 085af640ef058b6cf44aea3237b01277
+      internalID: 921225619987782951
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: crystal_wisp_12x14_16
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 2
+        width: 12
+        height: 14
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f78c5319d94b1a1b1cbde85cc7932e7e
+      internalID: 1008329230748930383
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: crystal_wisp_12x14_17
+      rect:
+        serializedVersion: 2
+        x: 204
+        y: 2
+        width: 12
+        height: 14
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0c07cf8429c2e6cbdbd154995ece6d2b
+      internalID: 778929632530204378
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: crystal_wisp_12x14_18
+      rect:
+        serializedVersion: 2
+        x: 216
+        y: 2
+        width: 12
+        height: 14
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6985b2ccbcee60d412c2931a32c77d6a
+      internalID: 721746468473646522
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: crystal_wisp_12x14_19
+      rect:
+        serializedVersion: 2
+        x: 228
+        y: 2
+        width: 12
+        height: 14
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bdda12fe1dc1195a63c654b2a57d6414
+      internalID: 837382635246137042
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: crystal_wisp_12x14_20
+      rect:
+        serializedVersion: 2
+        x: 240
+        y: 2
+        width: 12
+        height: 14
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 384700a8d9f996b7102c923afeb1b4b6
+      internalID: 462356261482401396
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: crystal_wisp_12x14_21
+      rect:
+        serializedVersion: 2
+        x: 252
+        y: 2
+        width: 12
+        height: 14
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 47e559b0cdb39079890c0a740a507f13
+      internalID: 173291378935449731
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: crystal_wisp_12x14_22
+      rect:
+        serializedVersion: 2
+        x: 264
+        y: 2
+        width: 12
+        height: 14
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 576fb92548445a236fec2c2474246cf4
+      internalID: 608140596222570821
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: crystal_wisp_12x14_23
+      rect:
+        serializedVersion: 2
+        x: 276
+        y: 2
+        width: 12
+        height: 14
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: da02563029be669a26c0c618ec6a953a
+      internalID: 226854217206323958
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: crystal_wisp_12x14_24
+      rect:
+        serializedVersion: 2
+        x: 288
+        y: 2
+        width: 12
+        height: 14
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d50f1a22bc4ced4dc0a9f18ce8581628
+      internalID: 56990108351883911
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: crystal_wisp_12x14_25
+      rect:
+        serializedVersion: 2
+        x: 300
+        y: 2
+        width: 12
+        height: 14
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6eb2bb8864b934a9294ca4aa3c2fedcb
+      internalID: 685718904447300041
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: crystal_wisp_12x14_26
+      rect:
+        serializedVersion: 2
+        x: 312
+        y: 2
+        width: 12
+        height: 14
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 05fecd97aaf23ce96f5e6e43efb88e31
+      internalID: 631935469985757683
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: crystal_wisp_12x14_27
+      rect:
+        serializedVersion: 2
+        x: 324
+        y: 2
+        width: 12
+        height: 14
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7325a5a1fc7d8fdecf3e0da79413dd74
+      internalID: 809691326334759327
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: crystal_wisp_12x14_28
+      rect:
+        serializedVersion: 2
+        x: 336
+        y: 2
+        width: 12
+        height: 14
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 756889cf800da9a3d47cfb4c4c76a344
+      internalID: 474135598933747576
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: crystal_wisp_12x14_29
+      rect:
+        serializedVersion: 2
+        x: 348
+        y: 2
+        width: 12
+        height: 14
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a78a1d1e6025a3ebca8603fe0840f495
+      internalID: 54981494018050637
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: crystal_wisp_12x14_30
+      rect:
+        serializedVersion: 2
+        x: 360
+        y: 2
+        width: 12
+        height: 14
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cc97f1d3fdac16381609c374fc7b5038
+      internalID: 876790483918250768
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: crystal_wisp_12x14_31
+      rect:
+        serializedVersion: 2
+        x: 372
+        y: 2
+        width: 12
+        height: 14
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 01f7de7c477a398232a0118825b65d48
+      internalID: 230349548260689706
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: crystal_wisp_12x14_32
+      rect:
+        serializedVersion: 2
+        x: 384
+        y: 2
+        width: 12
+        height: 14
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: df8d1b7e6d546b3c2c8fa9e013d53fb8
+      internalID: 736227849922245502
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: crystal_wisp_12x14_33
+      rect:
+        serializedVersion: 2
+        x: 396
+        y: 2
+        width: 12
+        height: 14
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3b3c9ce2a90c5641a9fe9c925d419d70
+      internalID: 664396661087101687
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: crystal_wisp_12x14_34
+      rect:
+        serializedVersion: 2
+        x: 408
+        y: 2
+        width: 12
+        height: 14
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b41df808126304cd6ab305d8de020986
+      internalID: 188607598215894278
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: crystal_wisp_12x14_35
+      rect:
+        serializedVersion: 2
+        x: 420
+        y: 2
+        width: 12
+        height: 14
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 144ba9cd858e43e16e485aef89d8620e
+      internalID: 157654619445745238
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: crystal_wisp_12x14_36
+      rect:
+        serializedVersion: 2
+        x: 432
+        y: 2
+        width: 12
+        height: 14
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 95c9651b3d53c1f020e75c692cdcb866
+      internalID: 196802838957415462
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: crystal_wisp_12x14_37
+      rect:
+        serializedVersion: 2
+        x: 444
+        y: 2
+        width: 12
+        height: 14
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 92ec78865a9777f5655945c6000d1fee
+      internalID: 23931760150875780
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: crystal_wisp_12x14_38
+      rect:
+        serializedVersion: 2
+        x: 456
+        y: 2
+        width: 12
+        height: 14
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0c01d60d1d33303345a048a14f665701
+      internalID: 447761090973203351
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    nameFileIdTable:
+      crystal_wisp_12x14_0: 837452901564314920
+      crystal_wisp_12x14_1: 843792958390096342
+      crystal_wisp_12x14_10: 323407275583328401
+      crystal_wisp_12x14_11: 661004860533907760
+      crystal_wisp_12x14_12: 917896685621147176
+      crystal_wisp_12x14_13: 582178621180287723
+      crystal_wisp_12x14_14: 155415469712323821
+      crystal_wisp_12x14_15: 921225619987782951
+      crystal_wisp_12x14_16: 1008329230748930383
+      crystal_wisp_12x14_17: 778929632530204378
+      crystal_wisp_12x14_18: 721746468473646522
+      crystal_wisp_12x14_19: 837382635246137042
+      crystal_wisp_12x14_2: 1082313547413251242
+      crystal_wisp_12x14_20: 462356261482401396
+      crystal_wisp_12x14_21: 173291378935449731
+      crystal_wisp_12x14_22: 608140596222570821
+      crystal_wisp_12x14_23: 226854217206323958
+      crystal_wisp_12x14_24: 56990108351883911
+      crystal_wisp_12x14_25: 685718904447300041
+      crystal_wisp_12x14_26: 631935469985757683
+      crystal_wisp_12x14_27: 809691326334759327
+      crystal_wisp_12x14_28: 474135598933747576
+      crystal_wisp_12x14_29: 54981494018050637
+      crystal_wisp_12x14_3: 179687362984288681
+      crystal_wisp_12x14_30: 876790483918250768
+      crystal_wisp_12x14_31: 230349548260689706
+      crystal_wisp_12x14_32: 736227849922245502
+      crystal_wisp_12x14_33: 664396661087101687
+      crystal_wisp_12x14_34: 188607598215894278
+      crystal_wisp_12x14_35: 157654619445745238
+      crystal_wisp_12x14_36: 196802838957415462
+      crystal_wisp_12x14_37: 23931760150875780
+      crystal_wisp_12x14_38: 447761090973203351
+      crystal_wisp_12x14_4: 307583732017695673
+      crystal_wisp_12x14_5: 454051705765240111
+      crystal_wisp_12x14_6: 79705453647306466
+      crystal_wisp_12x14_7: 26320938472099020
+      crystal_wisp_12x14_8: 978072406619105851
+      crystal_wisp_12x14_9: 366713780966470156
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

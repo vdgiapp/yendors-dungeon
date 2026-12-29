@@ -1,0 +1,45 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!74 &7400000
+AnimationClip:
+  m_Name: rogue_t3_run
+  serializedVersion: 6
+  m_SampleRate: 20
+  m_PPtrCurves:
+  - curve:
+    - time: 0.0
+      value: {fileID: 152789459726382147, guid: cdfee4d37ef9aa919413cbb35b0d5259, type: 3}
+    - time: 0.05
+      value: {fileID: 1118725085813742269, guid: cdfee4d37ef9aa919413cbb35b0d5259, type: 3}
+    - time: 0.1
+      value: {fileID: 189715016409403643, guid: cdfee4d37ef9aa919413cbb35b0d5259, type: 3}
+    - time: 0.15
+      value: {fileID: 824428007563508219, guid: cdfee4d37ef9aa919413cbb35b0d5259, type: 3}
+    - time: 0.2
+      value: {fileID: 825997417077516863, guid: cdfee4d37ef9aa919413cbb35b0d5259, type: 3}
+    - time: 0.25
+      value: {fileID: 76892527350620641, guid: cdfee4d37ef9aa919413cbb35b0d5259, type: 3}
+    attribute: m_Sprite
+    path: 
+    classID: 212
+    script: {fileID: 0}
+  m_ClipBindingConstant:
+    genericBindings:
+    - serializedVersion: 2
+      path: 0
+      attribute: 0
+      script: {fileID: 0}
+      typeID: 212
+      customType: 23
+      isPPtrCurve: 1
+    pptrCurveMapping:
+    - {fileID: 152789459726382147, guid: cdfee4d37ef9aa919413cbb35b0d5259, type: 3}
+    - {fileID: 1118725085813742269, guid: cdfee4d37ef9aa919413cbb35b0d5259, type: 3}
+    - {fileID: 189715016409403643, guid: cdfee4d37ef9aa919413cbb35b0d5259, type: 3}
+    - {fileID: 824428007563508219, guid: cdfee4d37ef9aa919413cbb35b0d5259, type: 3}
+    - {fileID: 825997417077516863, guid: cdfee4d37ef9aa919413cbb35b0d5259, type: 3}
+    - {fileID: 76892527350620641, guid: cdfee4d37ef9aa919413cbb35b0d5259, type: 3}
+  m_AnimationClipSettings:
+    serializedVersion: 2
+    m_StopTime: 0.3
+    m_LoopTime: 1

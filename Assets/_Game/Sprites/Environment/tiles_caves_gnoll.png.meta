@@ -1,0 +1,5390 @@
+fileFormatVersion: 2
+guid: 52bd435460acd299e22bc180ea704cde
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 142871310715476290
+    second: tiles_caves_gnoll_ground
+  - first:
+      213: 987596631243717371
+    second: tiles_caves_gnoll_floor_deco
+  - first:
+      213: 924147230726499401
+    second: tiles_caves_gnoll_grass
+  - first:
+      213: 284342138252127451
+    second: tiles_caves_gnoll_embers
+  - first:
+      213: 226053826882422920
+    second: tiles_caves_gnoll_floor_sp
+  - first:
+      213: 365568820919312514
+    second: tiles_caves_gnoll_mine_floor_deco_heavy
+  - first:
+      213: 698771447052348364
+    second: tiles_caves_gnoll_floor_alt_1
+  - first:
+      213: 629139958981310698
+    second: tiles_caves_gnoll_floor_deco_alt
+  - first:
+      213: 865163730478057787
+    second: tiles_caves_gnoll_grass_alt
+  - first:
+      213: 881672094335349628
+    second: tiles_caves_gnoll_embers_alt
+  - first:
+      213: 1106750548539679050
+    second: tiles_caves_gnoll_floor_sp_alt
+  - first:
+      213: 1056177996686335968
+    second: tiles_caves_gnoll_mine_floor_deco_heavy_alt
+  - first:
+      213: 448578032796145632
+    second: tiles_caves_gnoll_floor_alt_2
+  - first:
+      213: 1030684949402177026
+    second: tiles_caves_gnoll_entrance
+  - first:
+      213: 1119895966944335181
+    second: tiles_caves_gnoll_exit
+  - first:
+      213: 782470408396810353
+    second: tiles_caves_gnoll_well
+  - first:
+      213: 729890430389320066
+    second: tiles_caves_gnoll_empty_well
+  - first:
+      213: 727493133097238351
+    second: tiles_caves_gnoll_pedestal
+  - first:
+      213: 723174633888272198
+    second: tiles_caves_gnoll_entrance_sp
+  - first:
+      213: 257082517698790926
+    second: tiles_caves_gnoll_chasm
+  - first:
+      213: 1017081869442896366
+    second: tiles_caves_gnoll_chasm_floor
+  - first:
+      213: 546581008241875367
+    second: tiles_caves_gnoll_chasm_floor_sp
+  - first:
+      213: 1072430604239748247
+    second: tiles_caves_gnoll_chasm_wall
+  - first:
+      213: 751000222676554896
+    second: tiles_caves_gnoll_chasm_water
+  - first:
+      213: 34264678842775442
+    second: tiles_caves_gnoll_33
+  - first:
+      213: 497052111126409920
+    second: tiles_caves_gnoll_34
+  - first:
+      213: 1092488226493223584
+    second: tiles_caves_gnoll_35
+  - first:
+      213: 481081916544319284
+    second: tiles_caves_gnoll_36
+  - first:
+      213: 877496319777161281
+    second: tiles_caves_gnoll_37
+  - first:
+      213: 1076392502442917878
+    second: tiles_caves_gnoll_38
+  - first:
+      213: 505198383106925946
+    second: tiles_caves_gnoll_39
+  - first:
+      213: 749706071252753783
+    second: tiles_caves_gnoll_40
+  - first:
+      213: 1114161469161334906
+    second: tiles_caves_gnoll_41
+  - first:
+      213: 929580090654170987
+    second: tiles_caves_gnoll_42
+  - first:
+      213: 626077629945141610
+    second: tiles_caves_gnoll_43
+  - first:
+      213: 931686661036461302
+    second: tiles_caves_gnoll_44
+  - first:
+      213: 353545403066039224
+    second: tiles_caves_gnoll_45
+  - first:
+      213: 655796488473349370
+    second: tiles_caves_gnoll_46
+  - first:
+      213: 702581754480134668
+    second: tiles_caves_gnoll_47
+  - first:
+      213: 403830574123692252
+    second: tiles_caves_gnoll_flat_walls
+  - first:
+      213: 916164076178041626
+    second: tiles_caves_gnoll_flat_wall_deco
+  - first:
+      213: 702558472391866504
+    second: tiles_caves_gnoll_flat_bookshelf
+  - first:
+      213: 672260156720454752
+    second: tiles_caves_gnoll_flat_wall_alt
+  - first:
+      213: 1101590104672042316
+    second: tiles_caves_gnoll_flat_wall_deco_alt
+  - first:
+      213: 953193852837084039
+    second: tiles_caves_gnoll_flat_bookshelf_alt
+  - first:
+      213: 709281116550351470
+    second: tiles_caves_gnoll_flat_door
+  - first:
+      213: 803874688148277906
+    second: tiles_caves_gnoll_flat_door_open
+  - first:
+      213: 175796212683148494
+    second: tiles_caves_gnoll_flat_door_locked
+  - first:
+      213: 404860398503599885
+    second: tiles_caves_gnoll_flat_door_crystal
+  - first:
+      213: 395672190494436218
+    second: tiles_caves_gnoll_unlocked_exit
+  - first:
+      213: 372231451270116661
+    second: tiles_caves_gnoll_locked_exit
+  - first:
+      213: 1126933004384334000
+    second: tiles_caves_gnoll_flat_other
+  - first:
+      213: 145923324310889467
+    second: tiles_caves_gnoll_flat_barricade
+  - first:
+      213: 411631473702574412
+    second: tiles_caves_gnoll_flat_high_grass
+  - first:
+      213: 690176406512766905
+    second: tiles_caves_gnoll_flat_furrowed_grass
+  - first:
+      213: 642974366950344657
+    second: tiles_caves_gnoll_flat_high_grass_alt
+  - first:
+      213: 866854856492590046
+    second: tiles_caves_gnoll_flat_furrowed_alt
+  - first:
+      213: 182700001441421247
+    second: tiles_caves_gnoll_flat_statue
+  - first:
+      213: 269872468971010607
+    second: tiles_caves_gnoll_flat_statue_sp
+  - first:
+      213: 1124635921111252962
+    second: tiles_caves_gnoll_flat_region_deco
+  - first:
+      213: 269333356951264412
+    second: tiles_caves_gnoll_flat_region_deco_alt
+  - first:
+      213: 353278598562132534
+    second: tiles_caves_gnoll_flat_mine_crystal
+  - first:
+      213: 818904111428290528
+    second: tiles_caves_gnoll_flat_mine_crystal_alt
+  - first:
+      213: 788580028917066391
+    second: tiles_caves_gnoll_flat_mine_crystal_alt_2
+  - first:
+      213: 200947110650296374
+    second: tiles_caves_gnoll_raised_walls
+  - first:
+      213: 385712386037773979
+    second: tiles_caves_gnoll_81
+  - first:
+      213: 577537016758005951
+    second: tiles_caves_gnoll_82
+  - first:
+      213: 907568331641013674
+    second: tiles_caves_gnoll_83
+  - first:
+      213: 276389165530826649
+    second: tiles_caves_gnoll_raised_wall_deco
+  - first:
+      213: 125590516909368381
+    second: tiles_caves_gnoll_85
+  - first:
+      213: 1088746892566236564
+    second: tiles_caves_gnoll_86
+  - first:
+      213: 769949099099540371
+    second: tiles_caves_gnoll_87
+  - first:
+      213: 856996585549582774
+    second: tiles_caves_gnoll_raised_wall_door
+  - first:
+      213: 538289122201824320
+    second: tiles_caves_gnoll_89
+  - first:
+      213: 526518257662759715
+    second: tiles_caves_gnoll_90
+  - first:
+      213: 784975089013366575
+    second: tiles_caves_gnoll_91
+  - first:
+      213: 309314253542492260
+    second: tiles_caves_gnoll_raised_wall_bookshelf
+  - first:
+      213: 307242685878298292
+    second: tiles_caves_gnoll_93
+  - first:
+      213: 68960055542114365
+    second: tiles_caves_gnoll_94
+  - first:
+      213: 962430770777082292
+    second: tiles_caves_gnoll_95
+  - first:
+      213: 569314964345131737
+    second: tiles_caves_gnoll_raised_wall_alt
+  - first:
+      213: 417267627206305173
+    second: tiles_caves_gnoll_97
+  - first:
+      213: 379693820361939869
+    second: tiles_caves_gnoll_98
+  - first:
+      213: 716738111803315370
+    second: tiles_caves_gnoll_99
+  - first:
+      213: 672598328293865901
+    second: tiles_caves_gnoll_raised_wall_deco_alt
+  - first:
+      213: 844718844824963659
+    second: tiles_caves_gnoll_101
+  - first:
+      213: 1009208808161085711
+    second: tiles_caves_gnoll_102
+  - first:
+      213: 590603663226801438
+    second: tiles_caves_gnoll_103
+  - first:
+      213: 1073020266393958169
+    second: tiles_caves_gnoll_104
+  - first:
+      213: 580299605843138535
+    second: tiles_caves_gnoll_105
+  - first:
+      213: 829901992535341346
+    second: tiles_caves_gnoll_106
+  - first:
+      213: 1074425581065157445
+    second: tiles_caves_gnoll_107
+  - first:
+      213: 641270078329555769
+    second: tiles_caves_gnoll_raised_wall_bookshelf_alt
+  - first:
+      213: 1111852847993330668
+    second: tiles_caves_gnoll_109
+  - first:
+      213: 715572428945034025
+    second: tiles_caves_gnoll_110
+  - first:
+      213: 1072968404755732737
+    second: tiles_caves_gnoll_111
+  - first:
+      213: 71642565606839795
+    second: tiles_caves_gnoll_raised_doors
+  - first:
+      213: 299220845492932837
+    second: tiles_caves_gnoll_raised_door_open
+  - first:
+      213: 833399031360825775
+    second: tiles_caves_gnoll_raised_door_locked
+  - first:
+      213: 778023774925757718
+    second: tiles_caves_gnoll_raised_door_crystal
+  - first:
+      213: 320260963464398706
+    second: tiles_caves_gnoll_raised_door_sideways
+  - first:
+      213: 533344654918850156
+    second: tiles_caves_gnoll_raised_other
+  - first:
+      213: 419688229270833209
+    second: tiles_caves_gnoll_raised_barricade
+  - first:
+      213: 316549352516100403
+    second: tiles_caves_gnoll_raised_high_grass
+  - first:
+      213: 1102123480291979203
+    second: tiles_caves_gnoll_raised_furrowed_grass
+  - first:
+      213: 603882284824710271
+    second: tiles_caves_gnoll_raised_high_grass_alt
+  - first:
+      213: 1017575559316959877
+    second: tiles_caves_gnoll_raised_furrowed_alt
+  - first:
+      213: 674838897915048799
+    second: tiles_caves_gnoll_raised_statue
+  - first:
+      213: 993965100393064890
+    second: tiles_caves_gnoll_raised_statue_sp
+  - first:
+      213: 164048952198532311
+    second: tiles_caves_gnoll_raised_region_deco
+  - first:
+      213: 141431767013611422
+    second: tiles_caves_gnoll_raised_region_deco_alt
+  - first:
+      213: 95515327975094891
+    second: tiles_caves_gnoll_raised_mine_crystal_blue_1
+  - first:
+      213: 749881358744199661
+    second: tiles_caves_gnoll_raised_mine_crystal_blue_2
+  - first:
+      213: 52270496734915399
+    second: tiles_caves_gnoll_raised_mine_crystal_green_1
+  - first:
+      213: 734286984234037215
+    second: tiles_caves_gnoll_walls_internal
+  - first:
+      213: 375673193529767012
+    second: tiles_caves_gnoll_145
+  - first:
+      213: 75707697663035416
+    second: tiles_caves_gnoll_146
+  - first:
+      213: 1144484592118218815
+    second: tiles_caves_gnoll_147
+  - first:
+      213: 62921667725737117
+    second: tiles_caves_gnoll_148
+  - first:
+      213: 687274372173865609
+    second: tiles_caves_gnoll_149
+  - first:
+      213: 885580376101586916
+    second: tiles_caves_gnoll_150
+  - first:
+      213: 890987350483560567
+    second: tiles_caves_gnoll_151
+  - first:
+      213: 1063329874299175505
+    second: tiles_caves_gnoll_152
+  - first:
+      213: 1135964037706266708
+    second: tiles_caves_gnoll_153
+  - first:
+      213: 894349153234618555
+    second: tiles_caves_gnoll_154
+  - first:
+      213: 37694272873553143
+    second: tiles_caves_gnoll_155
+  - first:
+      213: 1100720096497418350
+    second: tiles_caves_gnoll_156
+  - first:
+      213: 128274197515903982
+    second: tiles_caves_gnoll_157
+  - first:
+      213: 309293960393190621
+    second: tiles_caves_gnoll_158
+  - first:
+      213: 1113670437153991691
+    second: tiles_caves_gnoll_159
+  - first:
+      213: 831022022199523079
+    second: tiles_caves_gnoll_wall_internal_deco
+  - first:
+      213: 698393152980235525
+    second: tiles_caves_gnoll_161
+  - first:
+      213: 841173130582685241
+    second: tiles_caves_gnoll_162
+  - first:
+      213: 419092317884275708
+    second: tiles_caves_gnoll_163
+  - first:
+      213: 144320315419050382
+    second: tiles_caves_gnoll_164
+  - first:
+      213: 319460404960242434
+    second: tiles_caves_gnoll_165
+  - first:
+      213: 489330743907226867
+    second: tiles_caves_gnoll_166
+  - first:
+      213: 17995712118186818
+    second: tiles_caves_gnoll_167
+  - first:
+      213: 675717859035591212
+    second: tiles_caves_gnoll_168
+  - first:
+      213: 626952477392253905
+    second: tiles_caves_gnoll_169
+  - first:
+      213: 29456350321829574
+    second: tiles_caves_gnoll_170
+  - first:
+      213: 62735345388716613
+    second: tiles_caves_gnoll_171
+  - first:
+      213: 625286134374061603
+    second: tiles_caves_gnoll_172
+  - first:
+      213: 1019622029848019096
+    second: tiles_caves_gnoll_173
+  - first:
+      213: 93633768110679842
+    second: tiles_caves_gnoll_174
+  - first:
+      213: 420330781603318487
+    second: tiles_caves_gnoll_175
+  - first:
+      213: 1079595962718932404
+    second: tiles_caves_gnoll_wall_internal_wooden
+  - first:
+      213: 943410137490977205
+    second: tiles_caves_gnoll_177
+  - first:
+      213: 755691436648824349
+    second: tiles_caves_gnoll_178
+  - first:
+      213: 370761143779627185
+    second: tiles_caves_gnoll_179
+  - first:
+      213: 282076623092103933
+    second: tiles_caves_gnoll_180
+  - first:
+      213: 29789690661206456
+    second: tiles_caves_gnoll_181
+  - first:
+      213: 183376642097683077
+    second: tiles_caves_gnoll_182
+  - first:
+      213: 16730179809219937
+    second: tiles_caves_gnoll_183
+  - first:
+      213: 331032003702860502
+    second: tiles_caves_gnoll_184
+  - first:
+      213: 848010592157178540
+    second: tiles_caves_gnoll_185
+  - first:
+      213: 934722069958788923
+    second: tiles_caves_gnoll_186
+  - first:
+      213: 973868497913907570
+    second: tiles_caves_gnoll_187
+  - first:
+      213: 363352088006484439
+    second: tiles_caves_gnoll_188
+  - first:
+      213: 990959181454016691
+    second: tiles_caves_gnoll_189
+  - first:
+      213: 215872660093381773
+    second: tiles_caves_gnoll_190
+  - first:
+      213: 670621210360400194
+    second: tiles_caves_gnoll_191
+  - first:
+      213: 514620443033765690
+    second: tiles_caves_gnoll_walls_overhang
+  - first:
+      213: 806331590085352531
+    second: tiles_caves_gnoll_193
+  - first:
+      213: 223971666742702879
+    second: tiles_caves_gnoll_194
+  - first:
+      213: 1024342637378944021
+    second: tiles_caves_gnoll_195
+  - first:
+      213: 1018134891576375419
+    second: tiles_caves_gnoll_wall_overhang_deco
+  - first:
+      213: 41181207994030628
+    second: tiles_caves_gnoll_197
+  - first:
+      213: 932030090965972519
+    second: tiles_caves_gnoll_198
+  - first:
+      213: 929831099608778678
+    second: tiles_caves_gnoll_199
+  - first:
+      213: 564810612031237198
+    second: tiles_caves_gnoll_wall_overhang_wooden
+  - first:
+      213: 537654610094517131
+    second: tiles_caves_gnoll_201
+  - first:
+      213: 477152536388929412
+    second: tiles_caves_gnoll_202
+  - first:
+      213: 1029570238193752343
+    second: tiles_caves_gnoll_203
+  - first:
+      213: 964841416986812147
+    second: tiles_caves_gnoll_door_sideways_overhang
+  - first:
+      213: 586283825855006168
+    second: tiles_caves_gnoll_209
+  - first:
+      213: 506230547117952082
+    second: tiles_caves_gnoll_210
+  - first:
+      213: 141421647957319940
+    second: tiles_caves_gnoll_211
+  - first:
+      213: 57273945264568772
+    second: tiles_caves_gnoll_door_sideways_overhang_closed
+  - first:
+      213: 1140583464550130744
+    second: tiles_caves_gnoll_213
+  - first:
+      213: 625272060006476126
+    second: tiles_caves_gnoll_214
+  - first:
+      213: 878613124740038855
+    second: tiles_caves_gnoll_215
+  - first:
+      213: 962269808296041224
+    second: tiles_caves_gnoll_door_sideways_overhang_locked
+  - first:
+      213: 1098704521312103168
+    second: tiles_caves_gnoll_217
+  - first:
+      213: 731763656425447371
+    second: tiles_caves_gnoll_218
+  - first:
+      213: 9640878875083044
+    second: tiles_caves_gnoll_219
+  - first:
+      213: 460668951007227071
+    second: tiles_caves_gnoll_door_sideways_overhang_crystal
+  - first:
+      213: 757198671918393222
+    second: tiles_caves_gnoll_221
+  - first:
+      213: 886139377569941334
+    second: tiles_caves_gnoll_222
+  - first:
+      213: 258516093314211452
+    second: tiles_caves_gnoll_223
+  - first:
+      213: 462504529861473370
+    second: tiles_caves_gnoll_door_overhang
+  - first:
+      213: 109572716795346561
+    second: tiles_caves_gnoll_door_overhang_open
+  - first:
+      213: 835563365111561428
+    second: tiles_caves_gnoll_door_overhang_crystal
+  - first:
+      213: 715593664762612874
+    second: tiles_caves_gnoll_door_sideways
+  - first:
+      213: 400243813795407967
+    second: tiles_caves_gnoll_door_sideways_locked
+  - first:
+      213: 921707895562620164
+    second: tiles_caves_gnoll_door_sideways_crystal
+  - first:
+      213: 819160400913669366
+    second: tiles_caves_gnoll_exit_underhang
+  - first:
+      213: 944350924068976469
+    second: tiles_caves_gnoll_other_overhang
+  - first:
+      213: 39028854779086023
+    second: tiles_caves_gnoll_barricade_overhang
+  - first:
+      213: 822029664459899950
+    second: tiles_caves_gnoll_high_grass_overhang
+  - first:
+      213: 1066880347090284408
+    second: tiles_caves_gnoll_furrowed_overhang
+  - first:
+      213: 1094600212832328220
+    second: tiles_caves_gnoll_high_grass_overhang_alt
+  - first:
+      213: 575906129387375734
+    second: tiles_caves_gnoll_furrowed_overhang_alt
+  - first:
+      213: 780659418943429824
+    second: tiles_caves_gnoll_statue_overhang
+  - first:
+      213: 428045634667079575
+    second: tiles_caves_gnoll_statue_sp_overhang
+  - first:
+      213: 523112280510402334
+    second: tiles_caves_gnoll_region_deco_overhang
+  - first:
+      213: 247733188143789953
+    second: tiles_caves_gnoll_region_deco_alt_overhang
+  - first:
+      213: 923715082828940313
+    second: tiles_caves_gnoll_mine_crystal_overhang_blue
+  - first:
+      213: 899160444879604380
+    second: tiles_caves_gnoll_mine_crystal_overhang_green
+  - first:
+      213: 695396508399891699
+    second: tiles_caves_gnoll_mine_crystal_overhang_red
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 4096
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 0
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 0
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 16
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 3
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 4096
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 3
+    buildTarget: Standalone
+    maxTextureSize: 4096
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 3
+    buildTarget: WebGL
+    maxTextureSize: 4096
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 3
+    buildTarget: Android
+    maxTextureSize: 4096
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: tiles_caves_gnoll_ground
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 240
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 05ddc28a3205b668a41f6acf5f4250ca
+      internalID: 142871310715476290
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tiles_caves_gnoll_floor_deco
+      rect:
+        serializedVersion: 2
+        x: 16
+        y: 240
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2368ebe4a9b580703e0dba56094da12a
+      internalID: 987596631243717371
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tiles_caves_gnoll_grass
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 240
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 29c451b069a6f5c2c6d17c6c63bdab96
+      internalID: 924147230726499401
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tiles_caves_gnoll_embers
+      rect:
+        serializedVersion: 2
+        x: 48
+        y: 240
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 49beab0eaaeb18555ba71d067b3684a3
+      internalID: 284342138252127451
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tiles_caves_gnoll_floor_sp
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 240
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3c04e277902bf02dca7bbb1232f8d0f1
+      internalID: 226053826882422920
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tiles_caves_gnoll_mine_floor_deco_heavy
+      rect:
+        serializedVersion: 2
+        x: 80
+        y: 240
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 11bd0db1348bd2e0905cf57c6e2207c8
+      internalID: 365568820919312514
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tiles_caves_gnoll_floor_alt_1
+      rect:
+        serializedVersion: 2
+        x: 96
+        y: 240
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2dfb9fe002192e633133e0ac5c94c5ff
+      internalID: 698771447052348364
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tiles_caves_gnoll_floor_deco_alt
+      rect:
+        serializedVersion: 2
+        x: 112
+        y: 240
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 00f2491d8fd891236a0c0f4ddb5a518d
+      internalID: 629139958981310698
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tiles_caves_gnoll_grass_alt
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 240
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 67326801ed2c5b65dacae61d44694587
+      internalID: 865163730478057787
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tiles_caves_gnoll_embers_alt
+      rect:
+        serializedVersion: 2
+        x: 144
+        y: 240
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 62b426fb87592a404dcbd4dd731844ba
+      internalID: 881672094335349628
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tiles_caves_gnoll_floor_sp_alt
+      rect:
+        serializedVersion: 2
+        x: 160
+        y: 240
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f58f83840b799efc4007cfda9ed4e08b
+      internalID: 1106750548539679050
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tiles_caves_gnoll_mine_floor_deco_heavy_alt
+      rect:
+        serializedVersion: 2
+        x: 176
+        y: 240
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6c4c004af577a4bdbf2f74bbc7b249f4
+      internalID: 1056177996686335968
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tiles_caves_gnoll_floor_alt_2
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 240
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7b654771ff77358cb307d391e087c9b9
+      internalID: 448578032796145632
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tiles_caves_gnoll_entrance
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 224
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 91a97c8f5df7c9e5ad51bee961fa81de
+      internalID: 1030684949402177026
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tiles_caves_gnoll_exit
+      rect:
+        serializedVersion: 2
+        x: 16
+        y: 224
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a6c661bdd7ee8d31cfc9b0d052cf5a23
+      internalID: 1119895966944335181
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tiles_caves_gnoll_well
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 224
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f04d5fde1578ca4721e26023ad5691d0
+      internalID: 782470408396810353
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tiles_caves_gnoll_empty_well
+      rect:
+        serializedVersion: 2
+        x: 48
+        y: 224
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0b9be2a3c284e7554fd84a3aaa2ca576
+      internalID: 729890430389320066
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tiles_caves_gnoll_pedestal
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 224
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 068869a75be7667e228afb4de62efe14
+      internalID: 727493133097238351
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tiles_caves_gnoll_entrance_sp
+      rect:
+        serializedVersion: 2
+        x: 96
+        y: 224
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 44715d97574f730dfe9819d1c95619dd
+      internalID: 723174633888272198
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tiles_caves_gnoll_chasm
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 224
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ee9cf2ec7d5bde26bedb27bc4ec576bd
+      internalID: 257082517698790926
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tiles_caves_gnoll_chasm_floor
+      rect:
+        serializedVersion: 2
+        x: 144
+        y: 224
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eb804bfb0a77a62a41d54c262df85b1b
+      internalID: 1017081869442896366
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tiles_caves_gnoll_chasm_floor_sp
+      rect:
+        serializedVersion: 2
+        x: 160
+        y: 224
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7c1c513eaaf188fa26ed08d54584419b
+      internalID: 546581008241875367
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tiles_caves_gnoll_chasm_wall
+      rect:
+        serializedVersion: 2
+        x: 176
+        y: 224
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 97a24d30bf124577af14524c989db06c
+      internalID: 1072430604239748247
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tiles_caves_gnoll_chasm_water
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 224
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9d27a466a4997cf5da8a56837efae43f
+      internalID: 751000222676554896
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tiles_caves_gnoll_33
+      rect:
+        serializedVersion: 2
+        x: 16
+        y: 208
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2bfbf4372a3cddf8b3d190267eae8668
+      internalID: 34264678842775442
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tiles_caves_gnoll_34
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 208
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: daa762f1da525ab0d1a6ab84024f6b13
+      internalID: 497052111126409920
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tiles_caves_gnoll_35
+      rect:
+        serializedVersion: 2
+        x: 48
+        y: 208
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8363bcab2d3f0961d8a6665b996be311
+      internalID: 1092488226493223584
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tiles_caves_gnoll_36
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 208
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 53540bc4abba8bdba6df3a0f5de03dc3
+      internalID: 481081916544319284
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tiles_caves_gnoll_37
+      rect:
+        serializedVersion: 2
+        x: 80
+        y: 208
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 29927e870ddd211213111a1e1cdafc02
+      internalID: 877496319777161281
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tiles_caves_gnoll_38
+      rect:
+        serializedVersion: 2
+        x: 96
+        y: 208
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a62122c3f3b1c70d1f339c7f6fd06f97
+      internalID: 1076392502442917878
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tiles_caves_gnoll_39
+      rect:
+        serializedVersion: 2
+        x: 112
+        y: 208
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a696f52cc00f300444ef99b9273c5aa5
+      internalID: 505198383106925946
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tiles_caves_gnoll_40
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 208
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2c14831f524c355ef8c9f27e753eba59
+      internalID: 749706071252753783
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tiles_caves_gnoll_41
+      rect:
+        serializedVersion: 2
+        x: 144
+        y: 208
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7d9ab6cdae9ed97f1ad89267e6c28929
+      internalID: 1114161469161334906
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tiles_caves_gnoll_42
+      rect:
+        serializedVersion: 2
+        x: 160
+        y: 208
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 57974d11d47301b077e5b0938e18324d
+      internalID: 929580090654170987
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tiles_caves_gnoll_43
+      rect:
+        serializedVersion: 2
+        x: 176
+        y: 208
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cf722c9a06ca6d077e1429f76bd98016
+      internalID: 626077629945141610
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tiles_caves_gnoll_44
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 208
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 883ac029df43d9f7d7fd6ee4125bf5c9
+      internalID: 931686661036461302
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tiles_caves_gnoll_45
+      rect:
+        serializedVersion: 2
+        x: 208
+        y: 208
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cd691c851dfa1a04a2e592ba55aff859
+      internalID: 353545403066039224
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tiles_caves_gnoll_46
+      rect:
+        serializedVersion: 2
+        x: 224
+        y: 208
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 713ad9a806431d39b31e74f992621b0e
+      internalID: 655796488473349370
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tiles_caves_gnoll_47
+      rect:
+        serializedVersion: 2
+        x: 240
+        y: 208
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 635d3691822c09b9a0f65e0d5f298e67
+      internalID: 702581754480134668
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tiles_caves_gnoll_flat_walls
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 192
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a2d188abe6ab008a48bd2fd17836477b
+      internalID: 403830574123692252
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tiles_caves_gnoll_flat_wall_deco
+      rect:
+        serializedVersion: 2
+        x: 16
+        y: 192
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0b3a9a9d6ceb306a7bea47e251282588
+      internalID: 916164076178041626
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tiles_caves_gnoll_flat_bookshelf
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 192
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 51b3b863799f29fb35e82b948e10c36c
+      internalID: 702558472391866504
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tiles_caves_gnoll_flat_wall_alt
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 192
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 05fba5ab512a8ce2b815869ac6a6a18e
+      internalID: 672260156720454752
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tiles_caves_gnoll_flat_wall_deco_alt
+      rect:
+        serializedVersion: 2
+        x: 80
+        y: 192
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f14ba81da5f2d84a1d8aeeede1a3da25
+      internalID: 1101590104672042316
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tiles_caves_gnoll_flat_bookshelf_alt
+      rect:
+        serializedVersion: 2
+        x: 96
+        y: 192
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2145fe887c4f6b7aeb9bf2e73d17d086
+      internalID: 953193852837084039
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tiles_caves_gnoll_flat_door
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 192
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ae2af6f9b5da46f93c6fe22c809be113
+      internalID: 709281116550351470
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tiles_caves_gnoll_flat_door_open
+      rect:
+        serializedVersion: 2
+        x: 144
+        y: 192
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2dcf3b5b2f4366aed83bc24770f11f64
+      internalID: 803874688148277906
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tiles_caves_gnoll_flat_door_locked
+      rect:
+        serializedVersion: 2
+        x: 160
+        y: 192
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8a0c301389ce6a37ea72258565588089
+      internalID: 175796212683148494
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tiles_caves_gnoll_flat_door_crystal
+      rect:
+        serializedVersion: 2
+        x: 176
+        y: 192
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a7e2ae67b046acb374c51b3e9e068843
+      internalID: 404860398503599885
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tiles_caves_gnoll_unlocked_exit
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 192
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 625f707ac47971b5b49e1e1f4a2f79ae
+      internalID: 395672190494436218
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tiles_caves_gnoll_locked_exit
+      rect:
+        serializedVersion: 2
+        x: 208
+        y: 192
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7e00cc382a6459c94bce5d4aafcf69ae
+      internalID: 372231451270116661
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tiles_caves_gnoll_flat_other
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 176
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0d18b57e4af8733410cfdbf1327eed44
+      internalID: 1126933004384334000
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tiles_caves_gnoll_flat_barricade
+      rect:
+        serializedVersion: 2
+        x: 16
+        y: 176
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6a755f11bafbcf24dfb76e815c9578a3
+      internalID: 145923324310889467
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tiles_caves_gnoll_flat_high_grass
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 176
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4d12e15bdb9c2e3deee822b0e51e6eaf
+      internalID: 411631473702574412
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tiles_caves_gnoll_flat_furrowed_grass
+      rect:
+        serializedVersion: 2
+        x: 48
+        y: 176
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 82096ade49c93b8a800bc0bad8bd7d68
+      internalID: 690176406512766905
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tiles_caves_gnoll_flat_high_grass_alt
+      rect:
+        serializedVersion: 2
+        x: 80
+        y: 176
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9d8d1e5083a436ae636334a0895518c0
+      internalID: 642974366950344657
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tiles_caves_gnoll_flat_furrowed_alt
+      rect:
+        serializedVersion: 2
+        x: 96
+        y: 176
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 710e82aaadb35407dced09ac3e9d7cc0
+      internalID: 866854856492590046
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tiles_caves_gnoll_flat_statue
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 176
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 55e642ce63e9617fba5efe4eb7fa3d9b
+      internalID: 182700001441421247
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tiles_caves_gnoll_flat_statue_sp
+      rect:
+        serializedVersion: 2
+        x: 144
+        y: 176
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3cece60743a083ef18296a8a3a4b160c
+      internalID: 269872468971010607
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tiles_caves_gnoll_flat_region_deco
+      rect:
+        serializedVersion: 2
+        x: 160
+        y: 176
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 63542f1b158192b5739d81d4e1ad0e87
+      internalID: 1124635921111252962
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tiles_caves_gnoll_flat_region_deco_alt
+      rect:
+        serializedVersion: 2
+        x: 176
+        y: 176
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 91bfb41782afaaa8095bb9df740d07ae
+      internalID: 269333356951264412
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tiles_caves_gnoll_flat_mine_crystal
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 176
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f1b9d2064519ae3f0ed580df4519417d
+      internalID: 353278598562132534
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tiles_caves_gnoll_flat_mine_crystal_alt
+      rect:
+        serializedVersion: 2
+        x: 208
+        y: 176
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b7a624f722e89e833ce19b90f0e698d6
+      internalID: 818904111428290528
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tiles_caves_gnoll_flat_mine_crystal_alt_2
+      rect:
+        serializedVersion: 2
+        x: 224
+        y: 176
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bbfa41ec51ab548d519188c9aaf976c0
+      internalID: 788580028917066391
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tiles_caves_gnoll_raised_walls
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 160
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fe4f9130e6ce4dd0b3230894dcd046a2
+      internalID: 200947110650296374
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tiles_caves_gnoll_81
+      rect:
+        serializedVersion: 2
+        x: 16
+        y: 160
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 45feed8dd97b8ac893167b52e3d3aef6
+      internalID: 385712386037773979
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tiles_caves_gnoll_82
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 160
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bee17568d454dcfe4a2fcaa851553f20
+      internalID: 577537016758005951
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tiles_caves_gnoll_83
+      rect:
+        serializedVersion: 2
+        x: 48
+        y: 160
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 066e437e71b25a56d01ffcc71f3ee9ad
+      internalID: 907568331641013674
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tiles_caves_gnoll_raised_wall_deco
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 160
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 29d2ae5a0bc32498d70a27431022b757
+      internalID: 276389165530826649
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tiles_caves_gnoll_85
+      rect:
+        serializedVersion: 2
+        x: 80
+        y: 160
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 875fca6b144238565df79399670001eb
+      internalID: 125590516909368381
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tiles_caves_gnoll_86
+      rect:
+        serializedVersion: 2
+        x: 96
+        y: 160
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1fcab2f5829a28d67dc268cbe7416c69
+      internalID: 1088746892566236564
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tiles_caves_gnoll_87
+      rect:
+        serializedVersion: 2
+        x: 112
+        y: 160
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e647c2ab47683df5821c28b88106bc2e
+      internalID: 769949099099540371
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tiles_caves_gnoll_raised_wall_door
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 160
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8f3c7658d33c115afce61fb002152c44
+      internalID: 856996585549582774
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tiles_caves_gnoll_89
+      rect:
+        serializedVersion: 2
+        x: 144
+        y: 160
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c00b3894a719f5cd03c879b1a3aaa7f1
+      internalID: 538289122201824320
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tiles_caves_gnoll_90
+      rect:
+        serializedVersion: 2
+        x: 160
+        y: 160
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0615675b43d48384b2a084b364d64e26
+      internalID: 526518257662759715
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tiles_caves_gnoll_91
+      rect:
+        serializedVersion: 2
+        x: 176
+        y: 160
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c8fe108b24d37423a34755e59a1fb74d
+      internalID: 784975089013366575
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tiles_caves_gnoll_raised_wall_bookshelf
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 160
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 81a0a34f468481fc3e33dfcf0570bb2d
+      internalID: 309314253542492260
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tiles_caves_gnoll_93
+      rect:
+        serializedVersion: 2
+        x: 208
+        y: 160
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d4af71c2f86c2d281993d57992794b99
+      internalID: 307242685878298292
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tiles_caves_gnoll_94
+      rect:
+        serializedVersion: 2
+        x: 224
+        y: 160
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 32c4f9ecd4ddfa81e020d05bed30fc64
+      internalID: 68960055542114365
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tiles_caves_gnoll_95
+      rect:
+        serializedVersion: 2
+        x: 240
+        y: 160
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 66563a3da322596944632e1de498af62
+      internalID: 962430770777082292
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tiles_caves_gnoll_raised_wall_alt
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 144
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8dbeb5a3ac28b86ec5ebb16e87dc5a4a
+      internalID: 569314964345131737
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tiles_caves_gnoll_97
+      rect:
+        serializedVersion: 2
+        x: 16
+        y: 144
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 116c16af1494dd2cd1aef9b9a4e185d2
+      internalID: 417267627206305173
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tiles_caves_gnoll_98
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 144
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9190b443473a7d78a7f700559165e946
+      internalID: 379693820361939869
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tiles_caves_gnoll_99
+      rect:
+        serializedVersion: 2
+        x: 48
+        y: 144
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 083476085f400084a7fc359f76e92dfd
+      internalID: 716738111803315370
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tiles_caves_gnoll_raised_wall_deco_alt
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 144
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3a24a02a0f6116721877e748f584e4a0
+      internalID: 672598328293865901
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tiles_caves_gnoll_101
+      rect:
+        serializedVersion: 2
+        x: 80
+        y: 144
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ecc1fe12bd2555cd6d03925f9f75071e
+      internalID: 844718844824963659
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tiles_caves_gnoll_102
+      rect:
+        serializedVersion: 2
+        x: 96
+        y: 144
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aa4876240ee153c4ab96bdf64a34a099
+      internalID: 1009208808161085711
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tiles_caves_gnoll_103
+      rect:
+        serializedVersion: 2
+        x: 112
+        y: 144
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 56b30398ea2f1748fe8bb35b2262c794
+      internalID: 590603663226801438
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tiles_caves_gnoll_104
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 144
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2ae3a2b3b784debea3cfa311a1fcafad
+      internalID: 1073020266393958169
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tiles_caves_gnoll_105
+      rect:
+        serializedVersion: 2
+        x: 144
+        y: 144
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 950b8d4638f2978054a9d64b8f53a9eb
+      internalID: 580299605843138535
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tiles_caves_gnoll_106
+      rect:
+        serializedVersion: 2
+        x: 160
+        y: 144
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 31d49ce06f7e9fccb8d9ee90c057e786
+      internalID: 829901992535341346
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tiles_caves_gnoll_107
+      rect:
+        serializedVersion: 2
+        x: 176
+        y: 144
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9b04c81128bf3c21cc0ef287e755f435
+      internalID: 1074425581065157445
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tiles_caves_gnoll_raised_wall_bookshelf_alt
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 144
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c99475733837ae653d761b72311dcae3
+      internalID: 641270078329555769
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tiles_caves_gnoll_109
+      rect:
+        serializedVersion: 2
+        x: 208
+        y: 144
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bfac4c4c8aee27b8ad4cd4e9ccf8145a
+      internalID: 1111852847993330668
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tiles_caves_gnoll_110
+      rect:
+        serializedVersion: 2
+        x: 224
+        y: 144
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d85d640d727ec011be5b8ca6c1f8c1f2
+      internalID: 715572428945034025
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tiles_caves_gnoll_111
+      rect:
+        serializedVersion: 2
+        x: 240
+        y: 144
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ce4924a8770aac4e7bfb1d9ff53b644f
+      internalID: 1072968404755732737
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tiles_caves_gnoll_raised_doors
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 128
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e7a5ac0baa2076d11fc10bd38f0eb59a
+      internalID: 71642565606839795
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tiles_caves_gnoll_raised_door_open
+      rect:
+        serializedVersion: 2
+        x: 16
+        y: 128
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a83450ebb97cbd796681cc02dbd4b8fd
+      internalID: 299220845492932837
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tiles_caves_gnoll_raised_door_locked
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 128
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4bc5c05972e140efa9bea89238e5e3f4
+      internalID: 833399031360825775
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tiles_caves_gnoll_raised_door_crystal
+      rect:
+        serializedVersion: 2
+        x: 48
+        y: 128
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 078c5e347f20500f8fbcb27a0e41ceca
+      internalID: 778023774925757718
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tiles_caves_gnoll_raised_door_sideways
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 128
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6ea72aefb4ea4da60ce5ddb0469b65b6
+      internalID: 320260963464398706
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tiles_caves_gnoll_raised_other
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 128
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 05c1ca97b892d6b01bbba21a77bb95a8
+      internalID: 533344654918850156
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tiles_caves_gnoll_raised_barricade
+      rect:
+        serializedVersion: 2
+        x: 144
+        y: 128
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6c1fc103ceacfcbe08275290b4bf0a1a
+      internalID: 419688229270833209
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tiles_caves_gnoll_raised_high_grass
+      rect:
+        serializedVersion: 2
+        x: 160
+        y: 128
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6ae3a93c59ceca90bb2c151bf6b707f7
+      internalID: 316549352516100403
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tiles_caves_gnoll_raised_furrowed_grass
+      rect:
+        serializedVersion: 2
+        x: 176
+        y: 128
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c2634575731fbd6f0a35c8d3d335db4e
+      internalID: 1102123480291979203
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tiles_caves_gnoll_raised_high_grass_alt
+      rect:
+        serializedVersion: 2
+        x: 208
+        y: 128
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 65f2f00cb60c6f03a7ce81d0f3c2b829
+      internalID: 603882284824710271
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tiles_caves_gnoll_raised_furrowed_alt
+      rect:
+        serializedVersion: 2
+        x: 224
+        y: 128
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b1bd6f844322eeb5c8988bd422dfdffc
+      internalID: 1017575559316959877
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tiles_caves_gnoll_raised_statue
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 112
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 333a5185b5e0642dd73f3d9f3cb7cc57
+      internalID: 674838897915048799
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tiles_caves_gnoll_raised_statue_sp
+      rect:
+        serializedVersion: 2
+        x: 16
+        y: 112
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 204cb1e7af33911002cebd55e7f03bc6
+      internalID: 993965100393064890
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tiles_caves_gnoll_raised_region_deco
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 112
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8704b07f6c0bfb054eeb2c664948d9f4
+      internalID: 164048952198532311
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tiles_caves_gnoll_raised_region_deco_alt
+      rect:
+        serializedVersion: 2
+        x: 48
+        y: 112
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 58a960cbdda574e22b558b3df10082e3
+      internalID: 141431767013611422
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tiles_caves_gnoll_raised_mine_crystal_blue_1
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 112
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f97f73276675d4d55f3892757268c660
+      internalID: 95515327975094891
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tiles_caves_gnoll_raised_mine_crystal_blue_2
+      rect:
+        serializedVersion: 2
+        x: 80
+        y: 112
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fe5571dc98e29fe48f28731d89a1338a
+      internalID: 749881358744199661
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tiles_caves_gnoll_raised_mine_crystal_green_1
+      rect:
+        serializedVersion: 2
+        x: 96
+        y: 112
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 82f5168535d9c1de1ee7757d76dadf1a
+      internalID: 52270496734915399
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tiles_caves_gnoll_walls_internal
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 96
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7a6b6addda08739fc58f4ac8718a0e58
+      internalID: 734286984234037215
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tiles_caves_gnoll_145
+      rect:
+        serializedVersion: 2
+        x: 16
+        y: 96
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5632c6139e459f825b95f4250ef092b3
+      internalID: 375673193529767012
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tiles_caves_gnoll_146
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 96
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a15a5f187946ee1a72b3c9d1790b5937
+      internalID: 75707697663035416
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tiles_caves_gnoll_147
+      rect:
+        serializedVersion: 2
+        x: 48
+        y: 96
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 68f1cac423f088faa97ade7bc7c0a35a
+      internalID: 1144484592118218815
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tiles_caves_gnoll_148
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 96
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 03158c9bc8582884bd9f45ab017cf799
+      internalID: 62921667725737117
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tiles_caves_gnoll_149
+      rect:
+        serializedVersion: 2
+        x: 80
+        y: 96
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ee43d868fb0ee5ea520d4f07f5c3fa4b
+      internalID: 687274372173865609
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tiles_caves_gnoll_150
+      rect:
+        serializedVersion: 2
+        x: 96
+        y: 96
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 14e35225f45d4ced73e60962c7df5148
+      internalID: 885580376101586916
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tiles_caves_gnoll_151
+      rect:
+        serializedVersion: 2
+        x: 112
+        y: 96
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b35fbe44c1a0797f5f441585b553a669
+      internalID: 890987350483560567
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tiles_caves_gnoll_152
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 96
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aadbbc70fcfdbcdeb6c9c30bb0480ea1
+      internalID: 1063329874299175505
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tiles_caves_gnoll_153
+      rect:
+        serializedVersion: 2
+        x: 144
+        y: 96
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8300bff455cf1ff068621e023a129c5c
+      internalID: 1135964037706266708
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tiles_caves_gnoll_154
+      rect:
+        serializedVersion: 2
+        x: 160
+        y: 96
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ac513bda705c7731e494f9d07c70c72e
+      internalID: 894349153234618555
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tiles_caves_gnoll_155
+      rect:
+        serializedVersion: 2
+        x: 176
+        y: 96
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dceb8c620a89cd62d826653a182ce4f5
+      internalID: 37694272873553143
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tiles_caves_gnoll_156
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 96
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e74f66f00bdf899264519ea7ff5fe727
+      internalID: 1100720096497418350
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tiles_caves_gnoll_157
+      rect:
+        serializedVersion: 2
+        x: 208
+        y: 96
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c918b151aa88bc907260597b0a4d4a2b
+      internalID: 128274197515903982
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tiles_caves_gnoll_158
+      rect:
+        serializedVersion: 2
+        x: 224
+        y: 96
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c5c7a22d88693a02d5d297673a122754
+      internalID: 309293960393190621
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tiles_caves_gnoll_159
+      rect:
+        serializedVersion: 2
+        x: 240
+        y: 96
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8b1b023a5b32fdcf9fec6dc46756151b
+      internalID: 1113670437153991691
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tiles_caves_gnoll_wall_internal_deco
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 80
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 90c97e363644d2315501eafcf32f3d23
+      internalID: 831022022199523079
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tiles_caves_gnoll_161
+      rect:
+        serializedVersion: 2
+        x: 16
+        y: 80
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aee14dce809115aa2145cbf40425b3f8
+      internalID: 698393152980235525
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tiles_caves_gnoll_162
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 80
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bdf2a0b5d48154051936b3f846ae0110
+      internalID: 841173130582685241
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tiles_caves_gnoll_163
+      rect:
+        serializedVersion: 2
+        x: 48
+        y: 80
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7ce90f4cb88e6bbebc8ff30ae546a6c6
+      internalID: 419092317884275708
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tiles_caves_gnoll_164
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 80
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 030dfdd7bd4c85a7c8b44eb05b3e9b8b
+      internalID: 144320315419050382
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tiles_caves_gnoll_165
+      rect:
+        serializedVersion: 2
+        x: 80
+        y: 80
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f07c076db3846a913e5995d4d40a30ad
+      internalID: 319460404960242434
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tiles_caves_gnoll_166
+      rect:
+        serializedVersion: 2
+        x: 96
+        y: 80
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aaa90bd0eff22e7d3d556676f14cc43c
+      internalID: 489330743907226867
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tiles_caves_gnoll_167
+      rect:
+        serializedVersion: 2
+        x: 112
+        y: 80
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 795820645b078163eac85961b5304c60
+      internalID: 17995712118186818
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tiles_caves_gnoll_168
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 80
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 34de98714640fe3ab9080f9f6e46e5ab
+      internalID: 675717859035591212
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tiles_caves_gnoll_169
+      rect:
+        serializedVersion: 2
+        x: 144
+        y: 80
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e334a3002dac4fe6ae9457ad9cc4f38d
+      internalID: 626952477392253905
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tiles_caves_gnoll_170
+      rect:
+        serializedVersion: 2
+        x: 160
+        y: 80
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c600e76c13422e5b5cb55987099c7ec5
+      internalID: 29456350321829574
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tiles_caves_gnoll_171
+      rect:
+        serializedVersion: 2
+        x: 176
+        y: 80
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ba916d126cd3638a9effea2cde8c6a14
+      internalID: 62735345388716613
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tiles_caves_gnoll_172
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 80
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 25fe139005328cb934f4638a8ae1971d
+      internalID: 625286134374061603
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tiles_caves_gnoll_173
+      rect:
+        serializedVersion: 2
+        x: 208
+        y: 80
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2cf7b3b9a9e271b8538b7e0e4d2eeff9
+      internalID: 1019622029848019096
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tiles_caves_gnoll_174
+      rect:
+        serializedVersion: 2
+        x: 224
+        y: 80
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d7638134b3baf05349a0c393a5c6c5bd
+      internalID: 93633768110679842
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tiles_caves_gnoll_175
+      rect:
+        serializedVersion: 2
+        x: 240
+        y: 80
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3b2871e97e7e7f38652337579e8ab66b
+      internalID: 420330781603318487
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tiles_caves_gnoll_wall_internal_wooden
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 64
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7cc15273a02d3ae03fa230334704f1b0
+      internalID: 1079595962718932404
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tiles_caves_gnoll_177
+      rect:
+        serializedVersion: 2
+        x: 16
+        y: 64
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8f9c18cc2aa5d4eef5dfee318bb7a459
+      internalID: 943410137490977205
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tiles_caves_gnoll_178
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 64
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 79ed0785df709269faf454e2345361ae
+      internalID: 755691436648824349
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tiles_caves_gnoll_179
+      rect:
+        serializedVersion: 2
+        x: 48
+        y: 64
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c4410e152b26b64b6e15e205f9c49a1c
+      internalID: 370761143779627185
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tiles_caves_gnoll_180
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 64
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cfb9a9e502c17279463fba5682d1af3b
+      internalID: 282076623092103933
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tiles_caves_gnoll_181
+      rect:
+        serializedVersion: 2
+        x: 80
+        y: 64
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6c5541ab1dae57f5ea09f1a6a33b84a0
+      internalID: 29789690661206456
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tiles_caves_gnoll_182
+      rect:
+        serializedVersion: 2
+        x: 96
+        y: 64
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 66f5c5d4214d7dfee5522a6a9eaac05f
+      internalID: 183376642097683077
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tiles_caves_gnoll_183
+      rect:
+        serializedVersion: 2
+        x: 112
+        y: 64
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1f44943ce0b29a07f2857b856d2fa264
+      internalID: 16730179809219937
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tiles_caves_gnoll_184
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 64
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c2ad02ef0d6a668b41d5331349442ee8
+      internalID: 331032003702860502
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tiles_caves_gnoll_185
+      rect:
+        serializedVersion: 2
+        x: 144
+        y: 64
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bfbc8cc732c79ecfea37aab867387677
+      internalID: 848010592157178540
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tiles_caves_gnoll_186
+      rect:
+        serializedVersion: 2
+        x: 160
+        y: 64
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2f6a1e334672c05b0bab1476e222335d
+      internalID: 934722069958788923
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tiles_caves_gnoll_187
+      rect:
+        serializedVersion: 2
+        x: 176
+        y: 64
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b66dc5720c011071f4e34212989cf3ec
+      internalID: 973868497913907570
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tiles_caves_gnoll_188
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 64
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8524f229a37f59b50dec1b9414ea5292
+      internalID: 363352088006484439
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tiles_caves_gnoll_189
+      rect:
+        serializedVersion: 2
+        x: 208
+        y: 64
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: db24dff637342e9d8c7e17c6e613786c
+      internalID: 990959181454016691
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tiles_caves_gnoll_190
+      rect:
+        serializedVersion: 2
+        x: 224
+        y: 64
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e22c0e88f12b5d24ffb9618cc643dae1
+      internalID: 215872660093381773
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tiles_caves_gnoll_191
+      rect:
+        serializedVersion: 2
+        x: 240
+        y: 64
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e9bf3c65f6d1bb7e593f23f3c4b1ea91
+      internalID: 670621210360400194
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tiles_caves_gnoll_walls_overhang
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 48
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: adf25a1b3e1a1285d458e42d51b2d12d
+      internalID: 514620443033765690
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tiles_caves_gnoll_193
+      rect:
+        serializedVersion: 2
+        x: 16
+        y: 48
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ff2a76e453cb97b518fe902860f0ec33
+      internalID: 806331590085352531
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tiles_caves_gnoll_194
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 48
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 986f23e88e1f4daeb476ca61babe1521
+      internalID: 223971666742702879
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tiles_caves_gnoll_195
+      rect:
+        serializedVersion: 2
+        x: 48
+        y: 48
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d44a92b8acb747d2c177a0abc1ecc924
+      internalID: 1024342637378944021
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tiles_caves_gnoll_wall_overhang_deco
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 48
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5e9fafa1d254363366c449aedc623c04
+      internalID: 1018134891576375419
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tiles_caves_gnoll_197
+      rect:
+        serializedVersion: 2
+        x: 80
+        y: 48
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ac3402d1a9cabfc2b7c6dde18c39eca2
+      internalID: 41181207994030628
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tiles_caves_gnoll_198
+      rect:
+        serializedVersion: 2
+        x: 96
+        y: 48
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 37ea5720f7a3d66735f945c23e9eae9d
+      internalID: 932030090965972519
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tiles_caves_gnoll_199
+      rect:
+        serializedVersion: 2
+        x: 112
+        y: 48
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4c59f776236a13ad30773cb6bd5eee0e
+      internalID: 929831099608778678
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tiles_caves_gnoll_wall_overhang_wooden
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 48
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 29e75c848bb9b6986925267dcf3aa4e8
+      internalID: 564810612031237198
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tiles_caves_gnoll_201
+      rect:
+        serializedVersion: 2
+        x: 144
+        y: 48
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4f481b6bf9163fb73ba931f29aa96714
+      internalID: 537654610094517131
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tiles_caves_gnoll_202
+      rect:
+        serializedVersion: 2
+        x: 160
+        y: 48
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b8b18499413beed52a87e434bacff0c3
+      internalID: 477152536388929412
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tiles_caves_gnoll_203
+      rect:
+        serializedVersion: 2
+        x: 176
+        y: 48
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a3a469a97fd1e29c1cec519cbf7a1195
+      internalID: 1029570238193752343
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tiles_caves_gnoll_door_sideways_overhang
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 32
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 30a7b8b7c548d74dbb1028962d6d9b74
+      internalID: 964841416986812147
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tiles_caves_gnoll_209
+      rect:
+        serializedVersion: 2
+        x: 16
+        y: 32
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d56e6a8abbe1fc11f1d6230ef814a1d1
+      internalID: 586283825855006168
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tiles_caves_gnoll_210
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 32
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c048a07c67394081bce925c79478f452
+      internalID: 506230547117952082
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tiles_caves_gnoll_211
+      rect:
+        serializedVersion: 2
+        x: 48
+        y: 32
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e6e86b3be54709fda9506b40f621b71e
+      internalID: 141421647957319940
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tiles_caves_gnoll_door_sideways_overhang_closed
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 32
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ccb12b92303289132804324128525ba7
+      internalID: 57273945264568772
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tiles_caves_gnoll_213
+      rect:
+        serializedVersion: 2
+        x: 80
+        y: 32
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c8776da0e1500576ede2e212de2fd517
+      internalID: 1140583464550130744
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tiles_caves_gnoll_214
+      rect:
+        serializedVersion: 2
+        x: 96
+        y: 32
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d9bf9e012d51173544afcf4dcdc59b10
+      internalID: 625272060006476126
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tiles_caves_gnoll_215
+      rect:
+        serializedVersion: 2
+        x: 112
+        y: 32
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8969f075433e61ea9da180f2471b2732
+      internalID: 878613124740038855
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tiles_caves_gnoll_door_sideways_overhang_locked
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 32
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dcc50b155a605793218550daf9f79f51
+      internalID: 962269808296041224
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tiles_caves_gnoll_217
+      rect:
+        serializedVersion: 2
+        x: 144
+        y: 32
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5d2ecf62fa0715a166edd054d2e0809e
+      internalID: 1098704521312103168
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tiles_caves_gnoll_218
+      rect:
+        serializedVersion: 2
+        x: 160
+        y: 32
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5d769849dad040e4edeb85c642b0386f
+      internalID: 731763656425447371
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tiles_caves_gnoll_219
+      rect:
+        serializedVersion: 2
+        x: 176
+        y: 32
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0dd30c00671699641b4403db51d4e803
+      internalID: 9640878875083044
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tiles_caves_gnoll_door_sideways_overhang_crystal
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 32
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 379fd27865069bc465c5881a56fc79d3
+      internalID: 460668951007227071
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tiles_caves_gnoll_221
+      rect:
+        serializedVersion: 2
+        x: 208
+        y: 32
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3950fa5c76f9bcf1b73c9a7c3cf07922
+      internalID: 757198671918393222
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tiles_caves_gnoll_222
+      rect:
+        serializedVersion: 2
+        x: 224
+        y: 32
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ec3ba1ea2701a38901478a7d278dbf2e
+      internalID: 886139377569941334
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tiles_caves_gnoll_223
+      rect:
+        serializedVersion: 2
+        x: 240
+        y: 32
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1de257a416ca9975db97d816e229ce05
+      internalID: 258516093314211452
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tiles_caves_gnoll_door_overhang
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 16
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7ac0735ac7386ad0de4aa532d7524ea4
+      internalID: 462504529861473370
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tiles_caves_gnoll_door_overhang_open
+      rect:
+        serializedVersion: 2
+        x: 16
+        y: 16
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7a32992b1617932038ce5a06feacee78
+      internalID: 109572716795346561
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tiles_caves_gnoll_door_overhang_crystal
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 16
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8624d76543caef05dbfa6af92912de9a
+      internalID: 835563365111561428
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tiles_caves_gnoll_door_sideways
+      rect:
+        serializedVersion: 2
+        x: 48
+        y: 16
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5bd72d190922b3ccc7a3d2a3f9b943fe
+      internalID: 715593664762612874
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tiles_caves_gnoll_door_sideways_locked
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 16
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9d3f70478ed109865aef160ad6f30d0e
+      internalID: 400243813795407967
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tiles_caves_gnoll_door_sideways_crystal
+      rect:
+        serializedVersion: 2
+        x: 80
+        y: 16
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c1ff40e55b401f4af77a4443568f9a88
+      internalID: 921707895562620164
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tiles_caves_gnoll_exit_underhang
+      rect:
+        serializedVersion: 2
+        x: 96
+        y: 16
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d249640fa55747ac67ac13ec009cbd2c
+      internalID: 819160400913669366
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tiles_caves_gnoll_other_overhang
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 16
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 415ea9f30aa07f2c5e37b4f8c06e8687
+      internalID: 944350924068976469
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tiles_caves_gnoll_barricade_overhang
+      rect:
+        serializedVersion: 2
+        x: 144
+        y: 16
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 293f37ac860a71fe39059ac52d6780d2
+      internalID: 39028854779086023
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tiles_caves_gnoll_high_grass_overhang
+      rect:
+        serializedVersion: 2
+        x: 160
+        y: 16
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 47809373a30fe6925d2c3eef9777007a
+      internalID: 822029664459899950
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tiles_caves_gnoll_furrowed_overhang
+      rect:
+        serializedVersion: 2
+        x: 176
+        y: 16
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ff756659bf574d9bd0e7406612b1bdcb
+      internalID: 1066880347090284408
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tiles_caves_gnoll_high_grass_overhang_alt
+      rect:
+        serializedVersion: 2
+        x: 208
+        y: 16
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 38f710fab0f6c4ee1b17a9dfd3ec4a3a
+      internalID: 1094600212832328220
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tiles_caves_gnoll_furrowed_overhang_alt
+      rect:
+        serializedVersion: 2
+        x: 224
+        y: 16
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 294bb8e989b81c0c85086643467b3ba3
+      internalID: 575906129387375734
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tiles_caves_gnoll_statue_overhang
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ff0460a780eece9ce03972c6190621eb
+      internalID: 780659418943429824
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tiles_caves_gnoll_statue_sp_overhang
+      rect:
+        serializedVersion: 2
+        x: 16
+        y: 0
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ce59057d0dc283d4718e1839b584636c
+      internalID: 428045634667079575
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tiles_caves_gnoll_region_deco_overhang
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 0
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2dd46e0cbfc7dec2282b6b83a3f5a69d
+      internalID: 523112280510402334
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tiles_caves_gnoll_region_deco_alt_overhang
+      rect:
+        serializedVersion: 2
+        x: 48
+        y: 0
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 30412d2c956c81a5d9a9b9df9d803c19
+      internalID: 247733188143789953
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tiles_caves_gnoll_mine_crystal_overhang_blue
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 0
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 11db0409a1494e16765ffe5a3bf5a241
+      internalID: 923715082828940313
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tiles_caves_gnoll_mine_crystal_overhang_green
+      rect:
+        serializedVersion: 2
+        x: 80
+        y: 0
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 65286e213a992e44e8974fb5469cb583
+      internalID: 899160444879604380
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tiles_caves_gnoll_mine_crystal_overhang_red
+      rect:
+        serializedVersion: 2
+        x: 96
+        y: 0
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 60f1830a191b235a1dc15a98e35477a6
+      internalID: 695396508399891699
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    nameFileIdTable:
+      tiles_caves_gnoll_101: 844718844824963659
+      tiles_caves_gnoll_102: 1009208808161085711
+      tiles_caves_gnoll_103: 590603663226801438
+      tiles_caves_gnoll_104: 1073020266393958169
+      tiles_caves_gnoll_105: 580299605843138535
+      tiles_caves_gnoll_106: 829901992535341346
+      tiles_caves_gnoll_107: 1074425581065157445
+      tiles_caves_gnoll_109: 1111852847993330668
+      tiles_caves_gnoll_110: 715572428945034025
+      tiles_caves_gnoll_111: 1072968404755732737
+      tiles_caves_gnoll_145: 375673193529767012
+      tiles_caves_gnoll_146: 75707697663035416
+      tiles_caves_gnoll_147: 1144484592118218815
+      tiles_caves_gnoll_148: 62921667725737117
+      tiles_caves_gnoll_149: 687274372173865609
+      tiles_caves_gnoll_150: 885580376101586916
+      tiles_caves_gnoll_151: 890987350483560567
+      tiles_caves_gnoll_152: 1063329874299175505
+      tiles_caves_gnoll_153: 1135964037706266708
+      tiles_caves_gnoll_154: 894349153234618555
+      tiles_caves_gnoll_155: 37694272873553143
+      tiles_caves_gnoll_156: 1100720096497418350
+      tiles_caves_gnoll_157: 128274197515903982
+      tiles_caves_gnoll_158: 309293960393190621
+      tiles_caves_gnoll_159: 1113670437153991691
+      tiles_caves_gnoll_161: 698393152980235525
+      tiles_caves_gnoll_162: 841173130582685241
+      tiles_caves_gnoll_163: 419092317884275708
+      tiles_caves_gnoll_164: 144320315419050382
+      tiles_caves_gnoll_165: 319460404960242434
+      tiles_caves_gnoll_166: 489330743907226867
+      tiles_caves_gnoll_167: 17995712118186818
+      tiles_caves_gnoll_168: 675717859035591212
+      tiles_caves_gnoll_169: 626952477392253905
+      tiles_caves_gnoll_170: 29456350321829574
+      tiles_caves_gnoll_171: 62735345388716613
+      tiles_caves_gnoll_172: 625286134374061603
+      tiles_caves_gnoll_173: 1019622029848019096
+      tiles_caves_gnoll_174: 93633768110679842
+      tiles_caves_gnoll_175: 420330781603318487
+      tiles_caves_gnoll_177: 943410137490977205
+      tiles_caves_gnoll_178: 755691436648824349
+      tiles_caves_gnoll_179: 370761143779627185
+      tiles_caves_gnoll_180: 282076623092103933
+      tiles_caves_gnoll_181: 29789690661206456
+      tiles_caves_gnoll_182: 183376642097683077
+      tiles_caves_gnoll_183: 16730179809219937
+      tiles_caves_gnoll_184: 331032003702860502
+      tiles_caves_gnoll_185: 848010592157178540
+      tiles_caves_gnoll_186: 934722069958788923
+      tiles_caves_gnoll_187: 973868497913907570
+      tiles_caves_gnoll_188: 363352088006484439
+      tiles_caves_gnoll_189: 990959181454016691
+      tiles_caves_gnoll_190: 215872660093381773
+      tiles_caves_gnoll_191: 670621210360400194
+      tiles_caves_gnoll_193: 806331590085352531
+      tiles_caves_gnoll_194: 223971666742702879
+      tiles_caves_gnoll_195: 1024342637378944021
+      tiles_caves_gnoll_197: 41181207994030628
+      tiles_caves_gnoll_198: 932030090965972519
+      tiles_caves_gnoll_199: 929831099608778678
+      tiles_caves_gnoll_201: 537654610094517131
+      tiles_caves_gnoll_202: 477152536388929412
+      tiles_caves_gnoll_203: 1029570238193752343
+      tiles_caves_gnoll_209: 586283825855006168
+      tiles_caves_gnoll_210: 506230547117952082
+      tiles_caves_gnoll_211: 141421647957319940
+      tiles_caves_gnoll_213: 1140583464550130744
+      tiles_caves_gnoll_214: 625272060006476126
+      tiles_caves_gnoll_215: 878613124740038855
+      tiles_caves_gnoll_217: 1098704521312103168
+      tiles_caves_gnoll_218: 731763656425447371
+      tiles_caves_gnoll_219: 9640878875083044
+      tiles_caves_gnoll_221: 757198671918393222
+      tiles_caves_gnoll_222: 886139377569941334
+      tiles_caves_gnoll_223: 258516093314211452
+      tiles_caves_gnoll_33: 34264678842775442
+      tiles_caves_gnoll_34: 497052111126409920
+      tiles_caves_gnoll_35: 1092488226493223584
+      tiles_caves_gnoll_36: 481081916544319284
+      tiles_caves_gnoll_37: 877496319777161281
+      tiles_caves_gnoll_38: 1076392502442917878
+      tiles_caves_gnoll_39: 505198383106925946
+      tiles_caves_gnoll_40: 749706071252753783
+      tiles_caves_gnoll_41: 1114161469161334906
+      tiles_caves_gnoll_42: 929580090654170987
+      tiles_caves_gnoll_43: 626077629945141610
+      tiles_caves_gnoll_44: 931686661036461302
+      tiles_caves_gnoll_45: 353545403066039224
+      tiles_caves_gnoll_46: 655796488473349370
+      tiles_caves_gnoll_47: 702581754480134668
+      tiles_caves_gnoll_81: 385712386037773979
+      tiles_caves_gnoll_82: 577537016758005951
+      tiles_caves_gnoll_83: 907568331641013674
+      tiles_caves_gnoll_85: 125590516909368381
+      tiles_caves_gnoll_86: 1088746892566236564
+      tiles_caves_gnoll_87: 769949099099540371
+      tiles_caves_gnoll_89: 538289122201824320
+      tiles_caves_gnoll_90: 526518257662759715
+      tiles_caves_gnoll_91: 784975089013366575
+      tiles_caves_gnoll_93: 307242685878298292
+      tiles_caves_gnoll_94: 68960055542114365
+      tiles_caves_gnoll_95: 962430770777082292
+      tiles_caves_gnoll_97: 417267627206305173
+      tiles_caves_gnoll_98: 379693820361939869
+      tiles_caves_gnoll_99: 716738111803315370
+      tiles_caves_gnoll_barricade_overhang: 39028854779086023
+      tiles_caves_gnoll_chasm: 257082517698790926
+      tiles_caves_gnoll_chasm_floor: 1017081869442896366
+      tiles_caves_gnoll_chasm_floor_sp: 546581008241875367
+      tiles_caves_gnoll_chasm_wall: 1072430604239748247
+      tiles_caves_gnoll_chasm_water: 751000222676554896
+      tiles_caves_gnoll_door_overhang: 462504529861473370
+      tiles_caves_gnoll_door_overhang_crystal: 835563365111561428
+      tiles_caves_gnoll_door_overhang_open: 109572716795346561
+      tiles_caves_gnoll_door_sideways: 715593664762612874
+      tiles_caves_gnoll_door_sideways_crystal: 921707895562620164
+      tiles_caves_gnoll_door_sideways_locked: 400243813795407967
+      tiles_caves_gnoll_door_sideways_overhang: 964841416986812147
+      tiles_caves_gnoll_door_sideways_overhang_closed: 57273945264568772
+      tiles_caves_gnoll_door_sideways_overhang_crystal: 460668951007227071
+      tiles_caves_gnoll_door_sideways_overhang_locked: 962269808296041224
+      tiles_caves_gnoll_embers: 284342138252127451
+      tiles_caves_gnoll_embers_alt: 881672094335349628
+      tiles_caves_gnoll_empty_well: 729890430389320066
+      tiles_caves_gnoll_entrance: 1030684949402177026
+      tiles_caves_gnoll_entrance_sp: 723174633888272198
+      tiles_caves_gnoll_exit: 1119895966944335181
+      tiles_caves_gnoll_exit_underhang: 819160400913669366
+      tiles_caves_gnoll_flat_barricade: 145923324310889467
+      tiles_caves_gnoll_flat_bookshelf: 702558472391866504
+      tiles_caves_gnoll_flat_bookshelf_alt: 953193852837084039
+      tiles_caves_gnoll_flat_door: 709281116550351470
+      tiles_caves_gnoll_flat_door_crystal: 404860398503599885
+      tiles_caves_gnoll_flat_door_locked: 175796212683148494
+      tiles_caves_gnoll_flat_door_open: 803874688148277906
+      tiles_caves_gnoll_flat_furrowed_alt: 866854856492590046
+      tiles_caves_gnoll_flat_furrowed_grass: 690176406512766905
+      tiles_caves_gnoll_flat_high_grass: 411631473702574412
+      tiles_caves_gnoll_flat_high_grass_alt: 642974366950344657
+      tiles_caves_gnoll_flat_mine_crystal: 353278598562132534
+      tiles_caves_gnoll_flat_mine_crystal_alt: 818904111428290528
+      tiles_caves_gnoll_flat_mine_crystal_alt_2: 788580028917066391
+      tiles_caves_gnoll_flat_other: 1126933004384334000
+      tiles_caves_gnoll_flat_region_deco: 1124635921111252962
+      tiles_caves_gnoll_flat_region_deco_alt: 269333356951264412
+      tiles_caves_gnoll_flat_statue: 182700001441421247
+      tiles_caves_gnoll_flat_statue_sp: 269872468971010607
+      tiles_caves_gnoll_flat_wall_alt: 672260156720454752
+      tiles_caves_gnoll_flat_wall_deco: 916164076178041626
+      tiles_caves_gnoll_flat_wall_deco_alt: 1101590104672042316
+      tiles_caves_gnoll_flat_walls: 403830574123692252
+      tiles_caves_gnoll_floor_alt_1: 698771447052348364
+      tiles_caves_gnoll_floor_alt_2: 448578032796145632
+      tiles_caves_gnoll_floor_deco: 987596631243717371
+      tiles_caves_gnoll_floor_deco_alt: 629139958981310698
+      tiles_caves_gnoll_floor_sp: 226053826882422920
+      tiles_caves_gnoll_floor_sp_alt: 1106750548539679050
+      tiles_caves_gnoll_furrowed_overhang: 1066880347090284408
+      tiles_caves_gnoll_furrowed_overhang_alt: 575906129387375734
+      tiles_caves_gnoll_grass: 924147230726499401
+      tiles_caves_gnoll_grass_alt: 865163730478057787
+      tiles_caves_gnoll_ground: 142871310715476290
+      tiles_caves_gnoll_high_grass_overhang: 822029664459899950
+      tiles_caves_gnoll_high_grass_overhang_alt: 1094600212832328220
+      tiles_caves_gnoll_locked_exit: 372231451270116661
+      tiles_caves_gnoll_mine_crystal_overhang_blue: 923715082828940313
+      tiles_caves_gnoll_mine_crystal_overhang_green: 899160444879604380
+      tiles_caves_gnoll_mine_crystal_overhang_red: 695396508399891699
+      tiles_caves_gnoll_mine_floor_deco_heavy: 365568820919312514
+      tiles_caves_gnoll_mine_floor_deco_heavy_alt: 1056177996686335968
+      tiles_caves_gnoll_other_overhang: 944350924068976469
+      tiles_caves_gnoll_pedestal: 727493133097238351
+      tiles_caves_gnoll_raised_barricade: 419688229270833209
+      tiles_caves_gnoll_raised_door_crystal: 778023774925757718
+      tiles_caves_gnoll_raised_door_locked: 833399031360825775
+      tiles_caves_gnoll_raised_door_open: 299220845492932837
+      tiles_caves_gnoll_raised_door_sideways: 320260963464398706
+      tiles_caves_gnoll_raised_doors: 71642565606839795
+      tiles_caves_gnoll_raised_furrowed_alt: 1017575559316959877
+      tiles_caves_gnoll_raised_furrowed_grass: 1102123480291979203
+      tiles_caves_gnoll_raised_high_grass: 316549352516100403
+      tiles_caves_gnoll_raised_high_grass_alt: 603882284824710271
+      tiles_caves_gnoll_raised_mine_crystal_blue_1: 95515327975094891
+      tiles_caves_gnoll_raised_mine_crystal_blue_2: 749881358744199661
+      tiles_caves_gnoll_raised_mine_crystal_green_1: 52270496734915399
+      tiles_caves_gnoll_raised_other: 533344654918850156
+      tiles_caves_gnoll_raised_region_deco: 164048952198532311
+      tiles_caves_gnoll_raised_region_deco_alt: 141431767013611422
+      tiles_caves_gnoll_raised_statue: 674838897915048799
+      tiles_caves_gnoll_raised_statue_sp: 993965100393064890
+      tiles_caves_gnoll_raised_wall_alt: 569314964345131737
+      tiles_caves_gnoll_raised_wall_bookshelf: 309314253542492260
+      tiles_caves_gnoll_raised_wall_bookshelf_alt: 641270078329555769
+      tiles_caves_gnoll_raised_wall_deco: 276389165530826649
+      tiles_caves_gnoll_raised_wall_deco_alt: 672598328293865901
+      tiles_caves_gnoll_raised_wall_door: 856996585549582774
+      tiles_caves_gnoll_raised_walls: 200947110650296374
+      tiles_caves_gnoll_region_deco_alt_overhang: 247733188143789953
+      tiles_caves_gnoll_region_deco_overhang: 523112280510402334
+      tiles_caves_gnoll_statue_overhang: 780659418943429824
+      tiles_caves_gnoll_statue_sp_overhang: 428045634667079575
+      tiles_caves_gnoll_unlocked_exit: 395672190494436218
+      tiles_caves_gnoll_wall_internal_deco: 831022022199523079
+      tiles_caves_gnoll_wall_internal_wooden: 1079595962718932404
+      tiles_caves_gnoll_wall_overhang_deco: 1018134891576375419
+      tiles_caves_gnoll_wall_overhang_wooden: 564810612031237198
+      tiles_caves_gnoll_walls_internal: 734286984234037215
+      tiles_caves_gnoll_walls_overhang: 514620443033765690
+      tiles_caves_gnoll_well: 782470408396810353
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

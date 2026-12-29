@@ -1,0 +1,57 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!74 &7400000
+AnimationClip:
+  m_Name: duelist_t4_read
+  serializedVersion: 6
+  m_SampleRate: 20
+  m_PPtrCurves:
+  - curve:
+    - time: 0.0
+      value: {fileID: 1032024027487851861, guid: 398422e7a47e262a7e0c6e00c45cab57, type: 3}
+    - time: 0.05
+      value: {fileID: 224786874786070083, guid: 398422e7a47e262a7e0c6e00c45cab57, type: 3}
+    - time: 0.1
+      value: {fileID: 224786874786070083, guid: 398422e7a47e262a7e0c6e00c45cab57, type: 3}
+    - time: 0.15
+      value: {fileID: 224786874786070083, guid: 398422e7a47e262a7e0c6e00c45cab57, type: 3}
+    - time: 0.2
+      value: {fileID: 224786874786070083, guid: 398422e7a47e262a7e0c6e00c45cab57, type: 3}
+    - time: 0.25
+      value: {fileID: 224786874786070083, guid: 398422e7a47e262a7e0c6e00c45cab57, type: 3}
+    - time: 0.3
+      value: {fileID: 224786874786070083, guid: 398422e7a47e262a7e0c6e00c45cab57, type: 3}
+    - time: 0.35
+      value: {fileID: 224786874786070083, guid: 398422e7a47e262a7e0c6e00c45cab57, type: 3}
+    - time: 0.4
+      value: {fileID: 224786874786070083, guid: 398422e7a47e262a7e0c6e00c45cab57, type: 3}
+    - time: 0.45
+      value: {fileID: 1032024027487851861, guid: 398422e7a47e262a7e0c6e00c45cab57, type: 3}
+    attribute: m_Sprite
+    path: 
+    classID: 212
+    script: {fileID: 0}
+  m_ClipBindingConstant:
+    genericBindings:
+    - serializedVersion: 2
+      path: 0
+      attribute: 0
+      script: {fileID: 0}
+      typeID: 212
+      customType: 23
+      isPPtrCurve: 1
+    pptrCurveMapping:
+    - {fileID: 1032024027487851861, guid: 398422e7a47e262a7e0c6e00c45cab57, type: 3}
+    - {fileID: 224786874786070083, guid: 398422e7a47e262a7e0c6e00c45cab57, type: 3}
+    - {fileID: 224786874786070083, guid: 398422e7a47e262a7e0c6e00c45cab57, type: 3}
+    - {fileID: 224786874786070083, guid: 398422e7a47e262a7e0c6e00c45cab57, type: 3}
+    - {fileID: 224786874786070083, guid: 398422e7a47e262a7e0c6e00c45cab57, type: 3}
+    - {fileID: 224786874786070083, guid: 398422e7a47e262a7e0c6e00c45cab57, type: 3}
+    - {fileID: 224786874786070083, guid: 398422e7a47e262a7e0c6e00c45cab57, type: 3}
+    - {fileID: 224786874786070083, guid: 398422e7a47e262a7e0c6e00c45cab57, type: 3}
+    - {fileID: 224786874786070083, guid: 398422e7a47e262a7e0c6e00c45cab57, type: 3}
+    - {fileID: 1032024027487851861, guid: 398422e7a47e262a7e0c6e00c45cab57, type: 3}
+  m_AnimationClipSettings:
+    serializedVersion: 2
+    m_StopTime: 0.5
+    m_LoopTime: 0

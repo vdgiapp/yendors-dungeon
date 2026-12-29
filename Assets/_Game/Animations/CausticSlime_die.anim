@@ -1,0 +1,39 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!74 &7400000
+AnimationClip:
+  m_Name: CausticSlime_die
+  serializedVersion: 6
+  m_SampleRate: 10
+  m_PPtrCurves:
+  - curve:
+    - time: 0.0
+      value: {fileID: 232092405374496266, guid: 1619a7fa93fe930814cdf051fc168569, type: 3}
+    - time: 0.1
+      value: {fileID: 504657836536132582, guid: 1619a7fa93fe930814cdf051fc168569, type: 3}
+    - time: 0.2
+      value: {fileID: 1107198365882093279, guid: 1619a7fa93fe930814cdf051fc168569, type: 3}
+    - time: 0.3
+      value: {fileID: 27040733931497720, guid: 1619a7fa93fe930814cdf051fc168569, type: 3}
+    attribute: m_Sprite
+    path: 
+    classID: 212
+    script: {fileID: 0}
+  m_ClipBindingConstant:
+    genericBindings:
+    - serializedVersion: 2
+      path: 0
+      attribute: 0
+      script: {fileID: 0}
+      typeID: 212
+      customType: 23
+      isPPtrCurve: 1
+    pptrCurveMapping:
+    - {fileID: 232092405374496266, guid: 1619a7fa93fe930814cdf051fc168569, type: 3}
+    - {fileID: 504657836536132582, guid: 1619a7fa93fe930814cdf051fc168569, type: 3}
+    - {fileID: 1107198365882093279, guid: 1619a7fa93fe930814cdf051fc168569, type: 3}
+    - {fileID: 27040733931497720, guid: 1619a7fa93fe930814cdf051fc168569, type: 3}
+  m_AnimationClipSettings:
+    serializedVersion: 2
+    m_StopTime: 0.4
+    m_LoopTime: 0

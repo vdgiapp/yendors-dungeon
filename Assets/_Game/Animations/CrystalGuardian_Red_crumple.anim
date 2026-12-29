@@ -1,0 +1,45 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!74 &7400000
+AnimationClip:
+  m_Name: CrystalGuardian_Red_crumple
+  serializedVersion: 6
+  m_SampleRate: 5
+  m_PPtrCurves:
+  - curve:
+    - time: 0.0
+      value: {fileID: 149886984584406744, guid: 153ff93abc6cea2d3ca9e8b36d6ad478, type: 3}
+    - time: 0.2
+      value: {fileID: 427400006999862898, guid: 153ff93abc6cea2d3ca9e8b36d6ad478, type: 3}
+    - time: 0.4
+      value: {fileID: 349078784559279003, guid: 153ff93abc6cea2d3ca9e8b36d6ad478, type: 3}
+    - time: 0.6
+      value: {fileID: 701463420400925328, guid: 153ff93abc6cea2d3ca9e8b36d6ad478, type: 3}
+    - time: 0.8
+      value: {fileID: 435320044115146942, guid: 153ff93abc6cea2d3ca9e8b36d6ad478, type: 3}
+    - time: 1.0
+      value: {fileID: 435320044115146942, guid: 153ff93abc6cea2d3ca9e8b36d6ad478, type: 3}
+    attribute: m_Sprite
+    path: 
+    classID: 212
+    script: {fileID: 0}
+  m_ClipBindingConstant:
+    genericBindings:
+    - serializedVersion: 2
+      path: 0
+      attribute: 0
+      script: {fileID: 0}
+      typeID: 212
+      customType: 23
+      isPPtrCurve: 1
+    pptrCurveMapping:
+    - {fileID: 149886984584406744, guid: 153ff93abc6cea2d3ca9e8b36d6ad478, type: 3}
+    - {fileID: 427400006999862898, guid: 153ff93abc6cea2d3ca9e8b36d6ad478, type: 3}
+    - {fileID: 349078784559279003, guid: 153ff93abc6cea2d3ca9e8b36d6ad478, type: 3}
+    - {fileID: 701463420400925328, guid: 153ff93abc6cea2d3ca9e8b36d6ad478, type: 3}
+    - {fileID: 435320044115146942, guid: 153ff93abc6cea2d3ca9e8b36d6ad478, type: 3}
+    - {fileID: 435320044115146942, guid: 153ff93abc6cea2d3ca9e8b36d6ad478, type: 3}
+  m_AnimationClipSettings:
+    serializedVersion: 2
+    m_StopTime: 1.2
+    m_LoopTime: 0

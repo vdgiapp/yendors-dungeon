@@ -1,0 +1,51 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!74 &7400000
+AnimationClip:
+  m_Name: VaultBossElemental0_die
+  serializedVersion: 6
+  m_SampleRate: 15
+  m_PPtrCurves:
+  - curve:
+    - time: 0.0
+      value: {fileID: 115550517128117073, guid: 58b9c55f1861a0b847794d9d8022fc22, type: 3}
+    - time: 0.06666666666666667
+      value: {fileID: 332533519650641315, guid: 58b9c55f1861a0b847794d9d8022fc22, type: 3}
+    - time: 0.13333333333333333
+      value: {fileID: 449272979177955051, guid: 58b9c55f1861a0b847794d9d8022fc22, type: 3}
+    - time: 0.2
+      value: {fileID: 939652660746232349, guid: 58b9c55f1861a0b847794d9d8022fc22, type: 3}
+    - time: 0.26666666666666666
+      value: {fileID: 614327981046337961, guid: 58b9c55f1861a0b847794d9d8022fc22, type: 3}
+    - time: 0.3333333333333333
+      value: {fileID: 528705299939322654, guid: 58b9c55f1861a0b847794d9d8022fc22, type: 3}
+    - time: 0.4
+      value: {fileID: 271528144684200168, guid: 58b9c55f1861a0b847794d9d8022fc22, type: 3}
+    - time: 0.4666666666666667
+      value: {fileID: 528705299939322654, guid: 58b9c55f1861a0b847794d9d8022fc22, type: 3}
+    attribute: m_Sprite
+    path: 
+    classID: 212
+    script: {fileID: 0}
+  m_ClipBindingConstant:
+    genericBindings:
+    - serializedVersion: 2
+      path: 0
+      attribute: 0
+      script: {fileID: 0}
+      typeID: 212
+      customType: 23
+      isPPtrCurve: 1
+    pptrCurveMapping:
+    - {fileID: 115550517128117073, guid: 58b9c55f1861a0b847794d9d8022fc22, type: 3}
+    - {fileID: 332533519650641315, guid: 58b9c55f1861a0b847794d9d8022fc22, type: 3}
+    - {fileID: 449272979177955051, guid: 58b9c55f1861a0b847794d9d8022fc22, type: 3}
+    - {fileID: 939652660746232349, guid: 58b9c55f1861a0b847794d9d8022fc22, type: 3}
+    - {fileID: 614327981046337961, guid: 58b9c55f1861a0b847794d9d8022fc22, type: 3}
+    - {fileID: 528705299939322654, guid: 58b9c55f1861a0b847794d9d8022fc22, type: 3}
+    - {fileID: 271528144684200168, guid: 58b9c55f1861a0b847794d9d8022fc22, type: 3}
+    - {fileID: 528705299939322654, guid: 58b9c55f1861a0b847794d9d8022fc22, type: 3}
+  m_AnimationClipSettings:
+    serializedVersion: 2
+    m_StopTime: 0.5333333333333333
+    m_LoopTime: 0

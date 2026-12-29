@@ -1,0 +1,1190 @@
+fileFormatVersion: 2
+guid: 58b9c55f1861a0b847794d9d8022fc22
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 928832128975322885
+    second: vault_boss_elemental_31x30_0
+  - first:
+      213: 737580903864632422
+    second: vault_boss_elemental_31x30_1
+  - first:
+      213: 735715561170328468
+    second: vault_boss_elemental_31x30_2
+  - first:
+      213: 855635985147181648
+    second: vault_boss_elemental_31x30_3
+  - first:
+      213: 542380857249432037
+    second: vault_boss_elemental_31x30_4
+  - first:
+      213: 460131577254986012
+    second: vault_boss_elemental_31x30_5
+  - first:
+      213: 236038027583510820
+    second: vault_boss_elemental_31x30_6
+  - first:
+      213: 115550517128117073
+    second: vault_boss_elemental_31x30_7
+  - first:
+      213: 332533519650641315
+    second: vault_boss_elemental_31x30_8
+  - first:
+      213: 449272979177955051
+    second: vault_boss_elemental_31x30_9
+  - first:
+      213: 939652660746232349
+    second: vault_boss_elemental_31x30_10
+  - first:
+      213: 614327981046337961
+    second: vault_boss_elemental_31x30_11
+  - first:
+      213: 528705299939322654
+    second: vault_boss_elemental_31x30_12
+  - first:
+      213: 271528144684200168
+    second: vault_boss_elemental_31x30_13
+  - first:
+      213: 1141063245537681396
+    second: vault_boss_elemental_31x30_16
+  - first:
+      213: 303415263527997859
+    second: vault_boss_elemental_31x30_17
+  - first:
+      213: 1078253811883055934
+    second: vault_boss_elemental_31x30_18
+  - first:
+      213: 461021856924245257
+    second: vault_boss_elemental_31x30_19
+  - first:
+      213: 30190766081634794
+    second: vault_boss_elemental_31x30_20
+  - first:
+      213: 630798632180681781
+    second: vault_boss_elemental_31x30_21
+  - first:
+      213: 1032073029751374948
+    second: vault_boss_elemental_31x30_22
+  - first:
+      213: 62488865343291482
+    second: vault_boss_elemental_31x30_23
+  - first:
+      213: 1107894147386221323
+    second: vault_boss_elemental_31x30_24
+  - first:
+      213: 693116581385211786
+    second: vault_boss_elemental_31x30_25
+  - first:
+      213: 387574476859016493
+    second: vault_boss_elemental_31x30_26
+  - first:
+      213: 217091400569882033
+    second: vault_boss_elemental_31x30_27
+  - first:
+      213: 1010284026601532680
+    second: vault_boss_elemental_31x30_28
+  - first:
+      213: 1152420681249431433
+    second: vault_boss_elemental_31x30_29
+  - first:
+      213: 159152859297659620
+    second: vault_boss_elemental_31x30_32
+  - first:
+      213: 894347734369400184
+    second: vault_boss_elemental_31x30_33
+  - first:
+      213: 497940944768176770
+    second: vault_boss_elemental_31x30_34
+  - first:
+      213: 841123638415037832
+    second: vault_boss_elemental_31x30_35
+  - first:
+      213: 63786113907888282
+    second: vault_boss_elemental_31x30_36
+  - first:
+      213: 641828032428957152
+    second: vault_boss_elemental_31x30_37
+  - first:
+      213: 97343894536639937
+    second: vault_boss_elemental_31x30_38
+  - first:
+      213: 419201399075730066
+    second: vault_boss_elemental_31x30_39
+  - first:
+      213: 1049804035503912661
+    second: vault_boss_elemental_31x30_40
+  - first:
+      213: 216323600413763663
+    second: vault_boss_elemental_31x30_41
+  - first:
+      213: 857853258691573305
+    second: vault_boss_elemental_31x30_42
+  - first:
+      213: 957222722662926507
+    second: vault_boss_elemental_31x30_43
+  - first:
+      213: 231124869242516766
+    second: vault_boss_elemental_31x30_44
+  - first:
+      213: 580342847735128631
+    second: vault_boss_elemental_31x30_45
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 4096
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 0
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 0
+  alignment: 7
+  spritePivot: {x: 0.5, y: 0}
+  spritePixelsToUnits: 16
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 3
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 4096
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 3
+    buildTarget: Standalone
+    maxTextureSize: 4096
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 3
+    buildTarget: WebGL
+    maxTextureSize: 4096
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 3
+    buildTarget: Android
+    maxTextureSize: 4096
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: vault_boss_elemental_31x30_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 98
+        width: 31
+        height: 30
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 69bb13b76fcf43dd67b2f69d38bcd748
+      internalID: 928832128975322885
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: vault_boss_elemental_31x30_1
+      rect:
+        serializedVersion: 2
+        x: 31
+        y: 98
+        width: 31
+        height: 30
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 86e3052427ba88f94925de2c92439585
+      internalID: 737580903864632422
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: vault_boss_elemental_31x30_2
+      rect:
+        serializedVersion: 2
+        x: 62
+        y: 98
+        width: 31
+        height: 30
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e1756213b4496538c89514160bcbdfbd
+      internalID: 735715561170328468
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: vault_boss_elemental_31x30_3
+      rect:
+        serializedVersion: 2
+        x: 93
+        y: 98
+        width: 31
+        height: 30
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0a8a410027d019adbd0c912d4fdee0ac
+      internalID: 855635985147181648
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: vault_boss_elemental_31x30_4
+      rect:
+        serializedVersion: 2
+        x: 124
+        y: 98
+        width: 31
+        height: 30
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b696324dae952169447de6e64b5b6ba6
+      internalID: 542380857249432037
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: vault_boss_elemental_31x30_5
+      rect:
+        serializedVersion: 2
+        x: 155
+        y: 98
+        width: 31
+        height: 30
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ac93a82f111b5d15ff91207bddab0148
+      internalID: 460131577254986012
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: vault_boss_elemental_31x30_6
+      rect:
+        serializedVersion: 2
+        x: 186
+        y: 98
+        width: 31
+        height: 30
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b689b60a2bcadf446eff8b1b7ba14f12
+      internalID: 236038027583510820
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: vault_boss_elemental_31x30_7
+      rect:
+        serializedVersion: 2
+        x: 217
+        y: 98
+        width: 31
+        height: 30
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1a2c647e01dbadce4b246c7582c4282d
+      internalID: 115550517128117073
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: vault_boss_elemental_31x30_8
+      rect:
+        serializedVersion: 2
+        x: 248
+        y: 98
+        width: 31
+        height: 30
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c4a6bac961c464b6f42df2d6e68b3eb1
+      internalID: 332533519650641315
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: vault_boss_elemental_31x30_9
+      rect:
+        serializedVersion: 2
+        x: 279
+        y: 98
+        width: 31
+        height: 30
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6ccdd1376d5581f95bff75b437885a4b
+      internalID: 449272979177955051
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: vault_boss_elemental_31x30_10
+      rect:
+        serializedVersion: 2
+        x: 310
+        y: 98
+        width: 31
+        height: 30
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 63cdbb3f820e637aa4d47833ab6e8516
+      internalID: 939652660746232349
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: vault_boss_elemental_31x30_11
+      rect:
+        serializedVersion: 2
+        x: 341
+        y: 98
+        width: 31
+        height: 30
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c0a60dbc9ba85d34161461cdd2ce9714
+      internalID: 614327981046337961
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: vault_boss_elemental_31x30_12
+      rect:
+        serializedVersion: 2
+        x: 372
+        y: 98
+        width: 31
+        height: 30
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f4b99e667ef65d657eda2a390bf5c1a3
+      internalID: 528705299939322654
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: vault_boss_elemental_31x30_13
+      rect:
+        serializedVersion: 2
+        x: 403
+        y: 98
+        width: 31
+        height: 30
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 787416c1796468510e9e5570ab7b4903
+      internalID: 271528144684200168
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: vault_boss_elemental_31x30_16
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 68
+        width: 31
+        height: 30
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6ef22b4745665eff7bdf0080931c8a4f
+      internalID: 1141063245537681396
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: vault_boss_elemental_31x30_17
+      rect:
+        serializedVersion: 2
+        x: 31
+        y: 68
+        width: 31
+        height: 30
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5dcc82f641ffcd362655b06769d68f1b
+      internalID: 303415263527997859
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: vault_boss_elemental_31x30_18
+      rect:
+        serializedVersion: 2
+        x: 62
+        y: 68
+        width: 31
+        height: 30
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b472851362f889e68594305387ae0b3b
+      internalID: 1078253811883055934
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: vault_boss_elemental_31x30_19
+      rect:
+        serializedVersion: 2
+        x: 93
+        y: 68
+        width: 31
+        height: 30
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e120d6d0ceb8da1a5aced8ba7e2619ff
+      internalID: 461021856924245257
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: vault_boss_elemental_31x30_20
+      rect:
+        serializedVersion: 2
+        x: 124
+        y: 68
+        width: 31
+        height: 30
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8c7e6e0a50468031545e7eb77b2f8660
+      internalID: 30190766081634794
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: vault_boss_elemental_31x30_21
+      rect:
+        serializedVersion: 2
+        x: 155
+        y: 68
+        width: 31
+        height: 30
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e68fca0b77124355795215ab32362593
+      internalID: 630798632180681781
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: vault_boss_elemental_31x30_22
+      rect:
+        serializedVersion: 2
+        x: 186
+        y: 68
+        width: 31
+        height: 30
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: be67a3eea552027f01cafcaf599cb01a
+      internalID: 1032073029751374948
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: vault_boss_elemental_31x30_23
+      rect:
+        serializedVersion: 2
+        x: 217
+        y: 68
+        width: 31
+        height: 30
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9f6f8abd6e191b16299fd590ca80e1b8
+      internalID: 62488865343291482
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: vault_boss_elemental_31x30_24
+      rect:
+        serializedVersion: 2
+        x: 248
+        y: 68
+        width: 31
+        height: 30
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 48d67843797ffc049b231435c99925e8
+      internalID: 1107894147386221323
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: vault_boss_elemental_31x30_25
+      rect:
+        serializedVersion: 2
+        x: 279
+        y: 68
+        width: 31
+        height: 30
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 93a42a366150b21f82cd7493833fb0d4
+      internalID: 693116581385211786
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: vault_boss_elemental_31x30_26
+      rect:
+        serializedVersion: 2
+        x: 310
+        y: 68
+        width: 31
+        height: 30
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 50fa0a0d5151b65a865fad32ee0c939d
+      internalID: 387574476859016493
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: vault_boss_elemental_31x30_27
+      rect:
+        serializedVersion: 2
+        x: 341
+        y: 68
+        width: 31
+        height: 30
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b8296828a4b4c5f870259ebf1419ed29
+      internalID: 217091400569882033
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: vault_boss_elemental_31x30_28
+      rect:
+        serializedVersion: 2
+        x: 372
+        y: 68
+        width: 31
+        height: 30
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7123beef21fce432b8bc5cb018302e34
+      internalID: 1010284026601532680
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: vault_boss_elemental_31x30_29
+      rect:
+        serializedVersion: 2
+        x: 403
+        y: 68
+        width: 31
+        height: 30
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4c0e8bc58cc2734bb1e5c3d3d40fe1f0
+      internalID: 1152420681249431433
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: vault_boss_elemental_31x30_32
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 38
+        width: 31
+        height: 30
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 47fd84c1513379a41c053dd833bc2b4c
+      internalID: 159152859297659620
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: vault_boss_elemental_31x30_33
+      rect:
+        serializedVersion: 2
+        x: 31
+        y: 38
+        width: 31
+        height: 30
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b53c4ece746ec9a62431d6e7ab231a2e
+      internalID: 894347734369400184
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: vault_boss_elemental_31x30_34
+      rect:
+        serializedVersion: 2
+        x: 62
+        y: 38
+        width: 31
+        height: 30
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b3c42ac0e6cb27ba4a012d65d5c71e61
+      internalID: 497940944768176770
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: vault_boss_elemental_31x30_35
+      rect:
+        serializedVersion: 2
+        x: 93
+        y: 38
+        width: 31
+        height: 30
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2f966b959b67d83459ace26114c16f11
+      internalID: 841123638415037832
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: vault_boss_elemental_31x30_36
+      rect:
+        serializedVersion: 2
+        x: 124
+        y: 38
+        width: 31
+        height: 30
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 24ec57b1cf67de8c5b3b44d0d4c5e3b2
+      internalID: 63786113907888282
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: vault_boss_elemental_31x30_37
+      rect:
+        serializedVersion: 2
+        x: 155
+        y: 38
+        width: 31
+        height: 30
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7cd3bfa8052b8a89d277e3efb9c566f8
+      internalID: 641828032428957152
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: vault_boss_elemental_31x30_38
+      rect:
+        serializedVersion: 2
+        x: 186
+        y: 38
+        width: 31
+        height: 30
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2cc769fc31b2d6b8bd428acad0db82b2
+      internalID: 97343894536639937
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: vault_boss_elemental_31x30_39
+      rect:
+        serializedVersion: 2
+        x: 217
+        y: 38
+        width: 31
+        height: 30
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fe15acee55416e776eae02ef7a5b202a
+      internalID: 419201399075730066
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: vault_boss_elemental_31x30_40
+      rect:
+        serializedVersion: 2
+        x: 248
+        y: 38
+        width: 31
+        height: 30
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 65945f51d768eb2d52ba93680f570964
+      internalID: 1049804035503912661
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: vault_boss_elemental_31x30_41
+      rect:
+        serializedVersion: 2
+        x: 279
+        y: 38
+        width: 31
+        height: 30
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e78b4b93e8efc3735cf2adb4a247ca01
+      internalID: 216323600413763663
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: vault_boss_elemental_31x30_42
+      rect:
+        serializedVersion: 2
+        x: 310
+        y: 38
+        width: 31
+        height: 30
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6bbd0a4a3c1fe746b517c67a088f4f09
+      internalID: 857853258691573305
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: vault_boss_elemental_31x30_43
+      rect:
+        serializedVersion: 2
+        x: 341
+        y: 38
+        width: 31
+        height: 30
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b2051845f0cb9ec89a8976f745431cc0
+      internalID: 957222722662926507
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: vault_boss_elemental_31x30_44
+      rect:
+        serializedVersion: 2
+        x: 372
+        y: 38
+        width: 31
+        height: 30
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c5611959288dd9a79ba85aa38ad63e0e
+      internalID: 231124869242516766
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: vault_boss_elemental_31x30_45
+      rect:
+        serializedVersion: 2
+        x: 403
+        y: 38
+        width: 31
+        height: 30
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ac26972e48c8625e501dd332bc73ea92
+      internalID: 580342847735128631
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    nameFileIdTable:
+      vault_boss_elemental_31x30_0: 928832128975322885
+      vault_boss_elemental_31x30_1: 737580903864632422
+      vault_boss_elemental_31x30_10: 939652660746232349
+      vault_boss_elemental_31x30_11: 614327981046337961
+      vault_boss_elemental_31x30_12: 528705299939322654
+      vault_boss_elemental_31x30_13: 271528144684200168
+      vault_boss_elemental_31x30_16: 1141063245537681396
+      vault_boss_elemental_31x30_17: 303415263527997859
+      vault_boss_elemental_31x30_18: 1078253811883055934
+      vault_boss_elemental_31x30_19: 461021856924245257
+      vault_boss_elemental_31x30_2: 735715561170328468
+      vault_boss_elemental_31x30_20: 30190766081634794
+      vault_boss_elemental_31x30_21: 630798632180681781
+      vault_boss_elemental_31x30_22: 1032073029751374948
+      vault_boss_elemental_31x30_23: 62488865343291482
+      vault_boss_elemental_31x30_24: 1107894147386221323
+      vault_boss_elemental_31x30_25: 693116581385211786
+      vault_boss_elemental_31x30_26: 387574476859016493
+      vault_boss_elemental_31x30_27: 217091400569882033
+      vault_boss_elemental_31x30_28: 1010284026601532680
+      vault_boss_elemental_31x30_29: 1152420681249431433
+      vault_boss_elemental_31x30_3: 855635985147181648
+      vault_boss_elemental_31x30_32: 159152859297659620
+      vault_boss_elemental_31x30_33: 894347734369400184
+      vault_boss_elemental_31x30_34: 497940944768176770
+      vault_boss_elemental_31x30_35: 841123638415037832
+      vault_boss_elemental_31x30_36: 63786113907888282
+      vault_boss_elemental_31x30_37: 641828032428957152
+      vault_boss_elemental_31x30_38: 97343894536639937
+      vault_boss_elemental_31x30_39: 419201399075730066
+      vault_boss_elemental_31x30_4: 542380857249432037
+      vault_boss_elemental_31x30_40: 1049804035503912661
+      vault_boss_elemental_31x30_41: 216323600413763663
+      vault_boss_elemental_31x30_42: 857853258691573305
+      vault_boss_elemental_31x30_43: 957222722662926507
+      vault_boss_elemental_31x30_44: 231124869242516766
+      vault_boss_elemental_31x30_45: 580342847735128631
+      vault_boss_elemental_31x30_5: 460131577254986012
+      vault_boss_elemental_31x30_6: 236038027583510820
+      vault_boss_elemental_31x30_7: 115550517128117073
+      vault_boss_elemental_31x30_8: 332533519650641315
+      vault_boss_elemental_31x30_9: 449272979177955051
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

@@ -1,0 +1,39 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!74 &7400000
+AnimationClip:
+  m_Name: cleric_t7_zap
+  serializedVersion: 6
+  m_SampleRate: 15
+  m_PPtrCurves:
+  - curve:
+    - time: 0.0
+      value: {fileID: 129107773629167737, guid: 383703c8a221de336daef43b2d194908, type: 3}
+    - time: 0.06666666666666667
+      value: {fileID: 535548898451633321, guid: 383703c8a221de336daef43b2d194908, type: 3}
+    - time: 0.13333333333333333
+      value: {fileID: 293685061853307003, guid: 383703c8a221de336daef43b2d194908, type: 3}
+    - time: 0.2
+      value: {fileID: 459534674527307959, guid: 383703c8a221de336daef43b2d194908, type: 3}
+    attribute: m_Sprite
+    path: 
+    classID: 212
+    script: {fileID: 0}
+  m_ClipBindingConstant:
+    genericBindings:
+    - serializedVersion: 2
+      path: 0
+      attribute: 0
+      script: {fileID: 0}
+      typeID: 212
+      customType: 23
+      isPPtrCurve: 1
+    pptrCurveMapping:
+    - {fileID: 129107773629167737, guid: 383703c8a221de336daef43b2d194908, type: 3}
+    - {fileID: 535548898451633321, guid: 383703c8a221de336daef43b2d194908, type: 3}
+    - {fileID: 293685061853307003, guid: 383703c8a221de336daef43b2d194908, type: 3}
+    - {fileID: 459534674527307959, guid: 383703c8a221de336daef43b2d194908, type: 3}
+  m_AnimationClipSettings:
+    serializedVersion: 2
+    m_StopTime: 0.26666666666666666
+    m_LoopTime: 0

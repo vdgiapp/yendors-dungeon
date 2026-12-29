@@ -1,0 +1,1190 @@
+fileFormatVersion: 2
+guid: 3230c694189049c09c641f9f4208d01c
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 836108195081486756
+    second: yog_fists_24x17_40
+  - first:
+      213: 560309242963949069
+    second: yog_fists_24x17_41
+  - first:
+      213: 672806783617486315
+    second: yog_fists_24x17_45
+  - first:
+      213: 863191649098105935
+    second: yog_fists_24x17_46
+  - first:
+      213: 478940438262014153
+    second: yog_fists_24x17_42
+  - first:
+      213: 207727155303136579
+    second: yog_fists_24x17_43
+  - first:
+      213: 504914957638938961
+    second: yog_fists_24x17_44
+  - first:
+      213: 13945195832924064
+    second: yog_fists_24x17_0
+  - first:
+      213: 291772266857048705
+    second: yog_fists_24x17_1
+  - first:
+      213: 410348808857228362
+    second: yog_fists_24x17_5
+  - first:
+      213: 121933013217841688
+    second: yog_fists_24x17_6
+  - first:
+      213: 625008718504099047
+    second: yog_fists_24x17_2
+  - first:
+      213: 754996155480344256
+    second: yog_fists_24x17_3
+  - first:
+      213: 286136027158019501
+    second: yog_fists_24x17_4
+  - first:
+      213: 716591882674122502
+    second: yog_fists_24x17_50
+  - first:
+      213: 438519330943751796
+    second: yog_fists_24x17_51
+  - first:
+      213: 710876674328057666
+    second: yog_fists_24x17_55
+  - first:
+      213: 146061856203657539
+    second: yog_fists_24x17_56
+  - first:
+      213: 68121380642994451
+    second: yog_fists_24x17_52
+  - first:
+      213: 319227233965721002
+    second: yog_fists_24x17_53
+  - first:
+      213: 460533118138311308
+    second: yog_fists_24x17_54
+  - first:
+      213: 244360023599488597
+    second: yog_fists_24x17_20
+  - first:
+      213: 909366010660866738
+    second: yog_fists_24x17_21
+  - first:
+      213: 896941347528607117
+    second: yog_fists_24x17_25
+  - first:
+      213: 102117209402321641
+    second: yog_fists_24x17_26
+  - first:
+      213: 115947194792269384
+    second: yog_fists_24x17_22
+  - first:
+      213: 420905314303883734
+    second: yog_fists_24x17_23
+  - first:
+      213: 587634061799750381
+    second: yog_fists_24x17_24
+  - first:
+      213: 75038961041588144
+    second: yog_fists_24x17_30
+  - first:
+      213: 409839718687592618
+    second: yog_fists_24x17_31
+  - first:
+      213: 202032593963435658
+    second: yog_fists_24x17_35
+  - first:
+      213: 450338073439352776
+    second: yog_fists_24x17_36
+  - first:
+      213: 1081734798042257661
+    second: yog_fists_24x17_32
+  - first:
+      213: 242401402997275861
+    second: yog_fists_24x17_33
+  - first:
+      213: 247258031346381478
+    second: yog_fists_24x17_34
+  - first:
+      213: 394815577708872453
+    second: yog_fists_24x17_10
+  - first:
+      213: 936448800526542126
+    second: yog_fists_24x17_11
+  - first:
+      213: 371295188713281166
+    second: yog_fists_24x17_15
+  - first:
+      213: 937002440037185496
+    second: yog_fists_24x17_16
+  - first:
+      213: 904832698002073798
+    second: yog_fists_24x17_12
+  - first:
+      213: 176309898248598879
+    second: yog_fists_24x17_13
+  - first:
+      213: 804621909099754847
+    second: yog_fists_24x17_14
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 4096
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 0
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 0
+  alignment: 7
+  spritePivot: {x: 0.5, y: 0}
+  spritePixelsToUnits: 16
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 3
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 4096
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 3
+    buildTarget: Standalone
+    maxTextureSize: 4096
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 3
+    buildTarget: WebGL
+    maxTextureSize: 4096
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 3
+    buildTarget: Android
+    maxTextureSize: 4096
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: yog_fists_24x17_40
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 43
+        width: 24
+        height: 17
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0895d1b07e767737e3835ca1a2884d0c
+      internalID: 836108195081486756
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: yog_fists_24x17_41
+      rect:
+        serializedVersion: 2
+        x: 24
+        y: 43
+        width: 24
+        height: 17
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9f1bb5c6763bfc88d3b5268c013c03e8
+      internalID: 560309242963949069
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: yog_fists_24x17_45
+      rect:
+        serializedVersion: 2
+        x: 120
+        y: 43
+        width: 24
+        height: 17
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a86ceddd445206f715245417c66b6432
+      internalID: 672806783617486315
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: yog_fists_24x17_46
+      rect:
+        serializedVersion: 2
+        x: 144
+        y: 43
+        width: 24
+        height: 17
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dde8540cbcc1a73569cb6fd09a08ba33
+      internalID: 863191649098105935
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: yog_fists_24x17_42
+      rect:
+        serializedVersion: 2
+        x: 48
+        y: 43
+        width: 24
+        height: 17
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d559c5bbdd18f53c4396601293098ce0
+      internalID: 478940438262014153
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: yog_fists_24x17_43
+      rect:
+        serializedVersion: 2
+        x: 72
+        y: 43
+        width: 24
+        height: 17
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 436bb818ce7e960af5c27a5e2b76690f
+      internalID: 207727155303136579
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: yog_fists_24x17_44
+      rect:
+        serializedVersion: 2
+        x: 96
+        y: 43
+        width: 24
+        height: 17
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 25c12898c9016b0201b49a5e3a749283
+      internalID: 504914957638938961
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: yog_fists_24x17_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 111
+        width: 24
+        height: 17
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9d1987995bd6d29bcb7ce09005c68ee9
+      internalID: 13945195832924064
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: yog_fists_24x17_1
+      rect:
+        serializedVersion: 2
+        x: 24
+        y: 111
+        width: 24
+        height: 17
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b97acb38e76153278475c366404650a2
+      internalID: 291772266857048705
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: yog_fists_24x17_5
+      rect:
+        serializedVersion: 2
+        x: 120
+        y: 111
+        width: 24
+        height: 17
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9ea09509a8d40c7e7fa1be9d9ec6b2da
+      internalID: 410348808857228362
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: yog_fists_24x17_6
+      rect:
+        serializedVersion: 2
+        x: 144
+        y: 111
+        width: 24
+        height: 17
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d5a706b7a4d41d8fdfcdeb8a0770a1b7
+      internalID: 121933013217841688
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: yog_fists_24x17_2
+      rect:
+        serializedVersion: 2
+        x: 48
+        y: 111
+        width: 24
+        height: 17
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fdac4320759b88b6eb42ce4821d64357
+      internalID: 625008718504099047
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: yog_fists_24x17_3
+      rect:
+        serializedVersion: 2
+        x: 72
+        y: 111
+        width: 24
+        height: 17
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5a04b9c781765e4fb12e8a30f7f8fba9
+      internalID: 754996155480344256
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: yog_fists_24x17_4
+      rect:
+        serializedVersion: 2
+        x: 96
+        y: 111
+        width: 24
+        height: 17
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 058dd1c6931fd94a795c0dff237e1258
+      internalID: 286136027158019501
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: yog_fists_24x17_50
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 26
+        width: 24
+        height: 17
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0605d9c200a38632da9862d837408c15
+      internalID: 716591882674122502
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: yog_fists_24x17_51
+      rect:
+        serializedVersion: 2
+        x: 24
+        y: 26
+        width: 24
+        height: 17
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ee15c0191136634f24e5179612dc1247
+      internalID: 438519330943751796
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: yog_fists_24x17_55
+      rect:
+        serializedVersion: 2
+        x: 120
+        y: 26
+        width: 24
+        height: 17
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d0a7621b7a2ecc5673913e303df8ec69
+      internalID: 710876674328057666
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: yog_fists_24x17_56
+      rect:
+        serializedVersion: 2
+        x: 144
+        y: 26
+        width: 24
+        height: 17
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 647c8561ab2f981267105bc97234066d
+      internalID: 146061856203657539
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: yog_fists_24x17_52
+      rect:
+        serializedVersion: 2
+        x: 48
+        y: 26
+        width: 24
+        height: 17
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 987b9ffdb47af16834358b106642f9c9
+      internalID: 68121380642994451
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: yog_fists_24x17_53
+      rect:
+        serializedVersion: 2
+        x: 72
+        y: 26
+        width: 24
+        height: 17
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 948322ce2b55ef20fc2677f2bde1b189
+      internalID: 319227233965721002
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: yog_fists_24x17_54
+      rect:
+        serializedVersion: 2
+        x: 96
+        y: 26
+        width: 24
+        height: 17
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 756b54df652aeb28a66f3cac5c3586af
+      internalID: 460533118138311308
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: yog_fists_24x17_20
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 77
+        width: 24
+        height: 17
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1da3b1c9df07822a6beba5a3d53e2dd8
+      internalID: 244360023599488597
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: yog_fists_24x17_21
+      rect:
+        serializedVersion: 2
+        x: 24
+        y: 77
+        width: 24
+        height: 17
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5586e0ab1c2a3738037d26b8203b6617
+      internalID: 909366010660866738
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: yog_fists_24x17_25
+      rect:
+        serializedVersion: 2
+        x: 120
+        y: 77
+        width: 24
+        height: 17
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 465b67459d78d9f712613d9606f82dc0
+      internalID: 896941347528607117
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: yog_fists_24x17_26
+      rect:
+        serializedVersion: 2
+        x: 144
+        y: 77
+        width: 24
+        height: 17
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6a861c0c3c8fbe53a057eec620a400e2
+      internalID: 102117209402321641
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: yog_fists_24x17_22
+      rect:
+        serializedVersion: 2
+        x: 48
+        y: 77
+        width: 24
+        height: 17
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: afaff95edaa40275d7d091318344c882
+      internalID: 115947194792269384
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: yog_fists_24x17_23
+      rect:
+        serializedVersion: 2
+        x: 72
+        y: 77
+        width: 24
+        height: 17
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c0fa7efb8097c3894f22685f40174e09
+      internalID: 420905314303883734
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: yog_fists_24x17_24
+      rect:
+        serializedVersion: 2
+        x: 96
+        y: 77
+        width: 24
+        height: 17
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d2b2a0d52382a777440a9de3ce2006c5
+      internalID: 587634061799750381
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: yog_fists_24x17_30
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 60
+        width: 24
+        height: 17
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4dab624a81b7ac98031379a78907ea53
+      internalID: 75038961041588144
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: yog_fists_24x17_31
+      rect:
+        serializedVersion: 2
+        x: 24
+        y: 60
+        width: 24
+        height: 17
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ed3db71505201786fd13cae0f1a3e897
+      internalID: 409839718687592618
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: yog_fists_24x17_35
+      rect:
+        serializedVersion: 2
+        x: 120
+        y: 60
+        width: 24
+        height: 17
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fdfcd3ee784ac5a8db4d22ee70c07c7a
+      internalID: 202032593963435658
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: yog_fists_24x17_36
+      rect:
+        serializedVersion: 2
+        x: 144
+        y: 60
+        width: 24
+        height: 17
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 16b43c597c8c8a296180a542a7e65236
+      internalID: 450338073439352776
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: yog_fists_24x17_32
+      rect:
+        serializedVersion: 2
+        x: 48
+        y: 60
+        width: 24
+        height: 17
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8041ea5fa15250972b624de14d84ec66
+      internalID: 1081734798042257661
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: yog_fists_24x17_33
+      rect:
+        serializedVersion: 2
+        x: 72
+        y: 60
+        width: 24
+        height: 17
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a4c67e634c144467f3c278e6c31c6c54
+      internalID: 242401402997275861
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: yog_fists_24x17_34
+      rect:
+        serializedVersion: 2
+        x: 96
+        y: 60
+        width: 24
+        height: 17
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c330f5839dfe06f67fa470989fb374d9
+      internalID: 247258031346381478
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: yog_fists_24x17_10
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 94
+        width: 24
+        height: 17
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 32d202f808a81bc62ea7e213c7c6c270
+      internalID: 394815577708872453
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: yog_fists_24x17_11
+      rect:
+        serializedVersion: 2
+        x: 24
+        y: 94
+        width: 24
+        height: 17
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 48842cbd0b0d0380ce3539a9fbe02915
+      internalID: 936448800526542126
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: yog_fists_24x17_15
+      rect:
+        serializedVersion: 2
+        x: 120
+        y: 94
+        width: 24
+        height: 17
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bdcf008a0070036fe5077f96e30de7e0
+      internalID: 371295188713281166
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: yog_fists_24x17_16
+      rect:
+        serializedVersion: 2
+        x: 144
+        y: 94
+        width: 24
+        height: 17
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0bbe6eb6b7e5364644b5d85da50efc55
+      internalID: 937002440037185496
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: yog_fists_24x17_12
+      rect:
+        serializedVersion: 2
+        x: 48
+        y: 94
+        width: 24
+        height: 17
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b63f0e33660fba69cc98926c8738616e
+      internalID: 904832698002073798
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: yog_fists_24x17_13
+      rect:
+        serializedVersion: 2
+        x: 72
+        y: 94
+        width: 24
+        height: 17
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 58f39d6c9305d4ad8b0cc1e6648137b4
+      internalID: 176309898248598879
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: yog_fists_24x17_14
+      rect:
+        serializedVersion: 2
+        x: 96
+        y: 94
+        width: 24
+        height: 17
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4f81219372c59719dfffc6362b0f74bd
+      internalID: 804621909099754847
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    nameFileIdTable:
+      yog_fists_24x17_0: 13945195832924064
+      yog_fists_24x17_1: 291772266857048705
+      yog_fists_24x17_10: 394815577708872453
+      yog_fists_24x17_11: 936448800526542126
+      yog_fists_24x17_12: 904832698002073798
+      yog_fists_24x17_13: 176309898248598879
+      yog_fists_24x17_14: 804621909099754847
+      yog_fists_24x17_15: 371295188713281166
+      yog_fists_24x17_16: 937002440037185496
+      yog_fists_24x17_2: 625008718504099047
+      yog_fists_24x17_20: 244360023599488597
+      yog_fists_24x17_21: 909366010660866738
+      yog_fists_24x17_22: 115947194792269384
+      yog_fists_24x17_23: 420905314303883734
+      yog_fists_24x17_24: 587634061799750381
+      yog_fists_24x17_25: 896941347528607117
+      yog_fists_24x17_26: 102117209402321641
+      yog_fists_24x17_3: 754996155480344256
+      yog_fists_24x17_30: 75038961041588144
+      yog_fists_24x17_31: 409839718687592618
+      yog_fists_24x17_32: 1081734798042257661
+      yog_fists_24x17_33: 242401402997275861
+      yog_fists_24x17_34: 247258031346381478
+      yog_fists_24x17_35: 202032593963435658
+      yog_fists_24x17_36: 450338073439352776
+      yog_fists_24x17_4: 286136027158019501
+      yog_fists_24x17_40: 836108195081486756
+      yog_fists_24x17_41: 560309242963949069
+      yog_fists_24x17_42: 478940438262014153
+      yog_fists_24x17_43: 207727155303136579
+      yog_fists_24x17_44: 504914957638938961
+      yog_fists_24x17_45: 672806783617486315
+      yog_fists_24x17_46: 863191649098105935
+      yog_fists_24x17_5: 410348808857228362
+      yog_fists_24x17_50: 716591882674122502
+      yog_fists_24x17_51: 438519330943751796
+      yog_fists_24x17_52: 68121380642994451
+      yog_fists_24x17_53: 319227233965721002
+      yog_fists_24x17_54: 460533118138311308
+      yog_fists_24x17_55: 710876674328057666
+      yog_fists_24x17_56: 146061856203657539
+      yog_fists_24x17_6: 121933013217841688
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

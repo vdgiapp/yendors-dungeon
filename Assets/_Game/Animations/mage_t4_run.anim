@@ -1,0 +1,45 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!74 &7400000
+AnimationClip:
+  m_Name: mage_t4_run
+  serializedVersion: 6
+  m_SampleRate: 20
+  m_PPtrCurves:
+  - curve:
+    - time: 0.0
+      value: {fileID: 269368832038381718, guid: c823e2d8052ac227332643a88bc53094, type: 3}
+    - time: 0.05
+      value: {fileID: 223266863392299048, guid: c823e2d8052ac227332643a88bc53094, type: 3}
+    - time: 0.1
+      value: {fileID: 789007477614657108, guid: c823e2d8052ac227332643a88bc53094, type: 3}
+    - time: 0.15
+      value: {fileID: 778118545358302236, guid: c823e2d8052ac227332643a88bc53094, type: 3}
+    - time: 0.2
+      value: {fileID: 914873945957202109, guid: c823e2d8052ac227332643a88bc53094, type: 3}
+    - time: 0.25
+      value: {fileID: 71860959580812832, guid: c823e2d8052ac227332643a88bc53094, type: 3}
+    attribute: m_Sprite
+    path: 
+    classID: 212
+    script: {fileID: 0}
+  m_ClipBindingConstant:
+    genericBindings:
+    - serializedVersion: 2
+      path: 0
+      attribute: 0
+      script: {fileID: 0}
+      typeID: 212
+      customType: 23
+      isPPtrCurve: 1
+    pptrCurveMapping:
+    - {fileID: 269368832038381718, guid: c823e2d8052ac227332643a88bc53094, type: 3}
+    - {fileID: 223266863392299048, guid: c823e2d8052ac227332643a88bc53094, type: 3}
+    - {fileID: 789007477614657108, guid: c823e2d8052ac227332643a88bc53094, type: 3}
+    - {fileID: 778118545358302236, guid: c823e2d8052ac227332643a88bc53094, type: 3}
+    - {fileID: 914873945957202109, guid: c823e2d8052ac227332643a88bc53094, type: 3}
+    - {fileID: 71860959580812832, guid: c823e2d8052ac227332643a88bc53094, type: 3}
+  m_AnimationClipSettings:
+    serializedVersion: 2
+    m_StopTime: 0.3
+    m_LoopTime: 1

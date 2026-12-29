@@ -1,0 +1,1340 @@
+fileFormatVersion: 2
+guid: 153ff93abc6cea2d3ca9e8b36d6ad478
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 418070439681834234
+    second: crystal_guardian_12x15_0
+  - first:
+      213: 796381732853048443
+    second: crystal_guardian_12x15_1
+  - first:
+      213: 996854069450259475
+    second: crystal_guardian_12x15_2
+  - first:
+      213: 563905734628529898
+    second: crystal_guardian_12x15_3
+  - first:
+      213: 882835486156413375
+    second: crystal_guardian_12x15_4
+  - first:
+      213: 1047365621507772676
+    second: crystal_guardian_12x15_5
+  - first:
+      213: 940434897439288136
+    second: crystal_guardian_12x15_6
+  - first:
+      213: 508290040596626704
+    second: crystal_guardian_12x15_7
+  - first:
+      213: 735887116033111020
+    second: crystal_guardian_12x15_8
+  - first:
+      213: 858096870751432276
+    second: crystal_guardian_12x15_9
+  - first:
+      213: 601062318619816188
+    second: crystal_guardian_12x15_10
+  - first:
+      213: 271104488207022404
+    second: crystal_guardian_12x15_11
+  - first:
+      213: 219190737984603697
+    second: crystal_guardian_12x15_12
+  - first:
+      213: 934368637698850095
+    second: crystal_guardian_12x15_13
+  - first:
+      213: 730695076943285782
+    second: crystal_guardian_12x15_14
+  - first:
+      213: 31765282478389483
+    second: crystal_guardian_12x15_15
+  - first:
+      213: 507205348328125475
+    second: crystal_guardian_12x15_21
+  - first:
+      213: 594918226453624642
+    second: crystal_guardian_12x15_22
+  - first:
+      213: 765911122364004731
+    second: crystal_guardian_12x15_23
+  - first:
+      213: 555880363534030670
+    second: crystal_guardian_12x15_24
+  - first:
+      213: 145971463952891264
+    second: crystal_guardian_12x15_25
+  - first:
+      213: 423937558803993870
+    second: crystal_guardian_12x15_26
+  - first:
+      213: 99090886260830511
+    second: crystal_guardian_12x15_27
+  - first:
+      213: 123665650714661538
+    second: crystal_guardian_12x15_28
+  - first:
+      213: 690390946232548485
+    second: crystal_guardian_12x15_29
+  - first:
+      213: 448999824437050083
+    second: crystal_guardian_12x15_30
+  - first:
+      213: 38018521903718856
+    second: crystal_guardian_12x15_31
+  - first:
+      213: 314918068712237447
+    second: crystal_guardian_12x15_32
+  - first:
+      213: 1046041516914079450
+    second: crystal_guardian_12x15_33
+  - first:
+      213: 1045645095918756699
+    second: crystal_guardian_12x15_34
+  - first:
+      213: 710535974807754846
+    second: crystal_guardian_12x15_35
+  - first:
+      213: 266783937199475371
+    second: crystal_guardian_12x15_36
+  - first:
+      213: 354806495170448712
+    second: crystal_guardian_12x15_42
+  - first:
+      213: 662921963916623892
+    second: crystal_guardian_12x15_43
+  - first:
+      213: 980389805167875096
+    second: crystal_guardian_12x15_44
+  - first:
+      213: 681892801421979014
+    second: crystal_guardian_12x15_45
+  - first:
+      213: 483924333172098398
+    second: crystal_guardian_12x15_46
+  - first:
+      213: 276473462451205294
+    second: crystal_guardian_12x15_47
+  - first:
+      213: 612669942587454676
+    second: crystal_guardian_12x15_48
+  - first:
+      213: 532095612976054508
+    second: crystal_guardian_12x15_49
+  - first:
+      213: 95961400209212958
+    second: crystal_guardian_12x15_50
+  - first:
+      213: 892992044584931869
+    second: crystal_guardian_12x15_51
+  - first:
+      213: 169971190948904145
+    second: crystal_guardian_12x15_52
+  - first:
+      213: 149886984584406744
+    second: crystal_guardian_12x15_53
+  - first:
+      213: 427400006999862898
+    second: crystal_guardian_12x15_54
+  - first:
+      213: 349078784559279003
+    second: crystal_guardian_12x15_55
+  - first:
+      213: 701463420400925328
+    second: crystal_guardian_12x15_56
+  - first:
+      213: 435320044115146942
+    second: crystal_guardian_12x15_57
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 4096
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 0
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 0
+  alignment: 7
+  spritePivot: {x: 0.5, y: 0}
+  spritePixelsToUnits: 16
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 3
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 4096
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 3
+    buildTarget: Standalone
+    maxTextureSize: 4096
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 3
+    buildTarget: WebGL
+    maxTextureSize: 4096
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 3
+    buildTarget: Android
+    maxTextureSize: 4096
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: crystal_guardian_12x15_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 49
+        width: 12
+        height: 15
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9d8f222a6eec73e8568d565ad3b7ca7c
+      internalID: 418070439681834234
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: crystal_guardian_12x15_1
+      rect:
+        serializedVersion: 2
+        x: 12
+        y: 49
+        width: 12
+        height: 15
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aee9833cc22d4d4f20e2298ba6c136c3
+      internalID: 796381732853048443
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: crystal_guardian_12x15_2
+      rect:
+        serializedVersion: 2
+        x: 24
+        y: 49
+        width: 12
+        height: 15
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d5315cfc159e80c92669128590fd686a
+      internalID: 996854069450259475
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: crystal_guardian_12x15_3
+      rect:
+        serializedVersion: 2
+        x: 36
+        y: 49
+        width: 12
+        height: 15
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c07384e2e5257e56a813e5fe5302f9af
+      internalID: 563905734628529898
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: crystal_guardian_12x15_4
+      rect:
+        serializedVersion: 2
+        x: 48
+        y: 49
+        width: 12
+        height: 15
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: de04d1c31d959af0d905bf8b28b423fd
+      internalID: 882835486156413375
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: crystal_guardian_12x15_5
+      rect:
+        serializedVersion: 2
+        x: 60
+        y: 49
+        width: 12
+        height: 15
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b9e77fd137b144521c90bc11c646de6c
+      internalID: 1047365621507772676
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: crystal_guardian_12x15_6
+      rect:
+        serializedVersion: 2
+        x: 72
+        y: 49
+        width: 12
+        height: 15
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f451916b0b8de4d60a86106937f51367
+      internalID: 940434897439288136
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: crystal_guardian_12x15_7
+      rect:
+        serializedVersion: 2
+        x: 84
+        y: 49
+        width: 12
+        height: 15
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f97f09a8af635036420fad4430a8faa0
+      internalID: 508290040596626704
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: crystal_guardian_12x15_8
+      rect:
+        serializedVersion: 2
+        x: 96
+        y: 49
+        width: 12
+        height: 15
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c7d5be43546f861fde53e50bd1e419b2
+      internalID: 735887116033111020
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: crystal_guardian_12x15_9
+      rect:
+        serializedVersion: 2
+        x: 108
+        y: 49
+        width: 12
+        height: 15
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dc2b0e9a63181f7c98925d578c6c5dbb
+      internalID: 858096870751432276
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: crystal_guardian_12x15_10
+      rect:
+        serializedVersion: 2
+        x: 120
+        y: 49
+        width: 12
+        height: 15
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 573baf16a92b91027867530a901f6f97
+      internalID: 601062318619816188
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: crystal_guardian_12x15_11
+      rect:
+        serializedVersion: 2
+        x: 132
+        y: 49
+        width: 12
+        height: 15
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 13acc77e26b600cd052176a6986074b6
+      internalID: 271104488207022404
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: crystal_guardian_12x15_12
+      rect:
+        serializedVersion: 2
+        x: 144
+        y: 49
+        width: 12
+        height: 15
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 791b220164767631d2f19de186a7fe79
+      internalID: 219190737984603697
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: crystal_guardian_12x15_13
+      rect:
+        serializedVersion: 2
+        x: 156
+        y: 49
+        width: 12
+        height: 15
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fbb065290e679edec3c51249a020b5b4
+      internalID: 934368637698850095
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: crystal_guardian_12x15_14
+      rect:
+        serializedVersion: 2
+        x: 168
+        y: 49
+        width: 12
+        height: 15
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 39c2d835236d0758e1e0645d776cfacd
+      internalID: 730695076943285782
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: crystal_guardian_12x15_15
+      rect:
+        serializedVersion: 2
+        x: 180
+        y: 49
+        width: 12
+        height: 15
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cd41494ed4be277089684825c19f57d5
+      internalID: 31765282478389483
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: crystal_guardian_12x15_21
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 34
+        width: 12
+        height: 15
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2e92a91a5ef770f8a8a1ab49b63c2ee0
+      internalID: 507205348328125475
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: crystal_guardian_12x15_22
+      rect:
+        serializedVersion: 2
+        x: 12
+        y: 34
+        width: 12
+        height: 15
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9f5d936ce2b5752980e14b009b876e77
+      internalID: 594918226453624642
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: crystal_guardian_12x15_23
+      rect:
+        serializedVersion: 2
+        x: 24
+        y: 34
+        width: 12
+        height: 15
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 353af88db43cdbb447a913cf99b9747f
+      internalID: 765911122364004731
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: crystal_guardian_12x15_24
+      rect:
+        serializedVersion: 2
+        x: 36
+        y: 34
+        width: 12
+        height: 15
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 943d1e99dd5543e5cc3a244c70aa4c7c
+      internalID: 555880363534030670
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: crystal_guardian_12x15_25
+      rect:
+        serializedVersion: 2
+        x: 48
+        y: 34
+        width: 12
+        height: 15
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c7f5816b42cec6f991b94af8902700fa
+      internalID: 145971463952891264
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: crystal_guardian_12x15_26
+      rect:
+        serializedVersion: 2
+        x: 60
+        y: 34
+        width: 12
+        height: 15
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1e9ef4a7cfda1518a3642345b6bca83b
+      internalID: 423937558803993870
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: crystal_guardian_12x15_27
+      rect:
+        serializedVersion: 2
+        x: 72
+        y: 34
+        width: 12
+        height: 15
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ab1aed65cdabc951214b7ec41fcc9728
+      internalID: 99090886260830511
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: crystal_guardian_12x15_28
+      rect:
+        serializedVersion: 2
+        x: 84
+        y: 34
+        width: 12
+        height: 15
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aa250ece57462d9aa4ce656a28c36789
+      internalID: 123665650714661538
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: crystal_guardian_12x15_29
+      rect:
+        serializedVersion: 2
+        x: 96
+        y: 34
+        width: 12
+        height: 15
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e9ce3c3db2e65dc856e37bf0d4498693
+      internalID: 690390946232548485
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: crystal_guardian_12x15_30
+      rect:
+        serializedVersion: 2
+        x: 108
+        y: 34
+        width: 12
+        height: 15
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 11e4fb0ded795c17cee0207d554ebbc1
+      internalID: 448999824437050083
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: crystal_guardian_12x15_31
+      rect:
+        serializedVersion: 2
+        x: 120
+        y: 34
+        width: 12
+        height: 15
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 87380c3b65833f3f66dd0136ae4fefb8
+      internalID: 38018521903718856
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: crystal_guardian_12x15_32
+      rect:
+        serializedVersion: 2
+        x: 132
+        y: 34
+        width: 12
+        height: 15
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9fa55873de7f25f6f183027702a3333f
+      internalID: 314918068712237447
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: crystal_guardian_12x15_33
+      rect:
+        serializedVersion: 2
+        x: 144
+        y: 34
+        width: 12
+        height: 15
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3975e160bcba8d8ee35f72bfdc70230d
+      internalID: 1046041516914079450
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: crystal_guardian_12x15_34
+      rect:
+        serializedVersion: 2
+        x: 156
+        y: 34
+        width: 12
+        height: 15
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 660dc70b948232c1c61d184736263676
+      internalID: 1045645095918756699
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: crystal_guardian_12x15_35
+      rect:
+        serializedVersion: 2
+        x: 168
+        y: 34
+        width: 12
+        height: 15
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0d7a1bdf29a51add03818647b4932f32
+      internalID: 710535974807754846
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: crystal_guardian_12x15_36
+      rect:
+        serializedVersion: 2
+        x: 180
+        y: 34
+        width: 12
+        height: 15
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 773d7802b1f28a185162d3a1bfd93c9f
+      internalID: 266783937199475371
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: crystal_guardian_12x15_42
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 19
+        width: 12
+        height: 15
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3d4665e68ac1f350f9401701b0fb68a5
+      internalID: 354806495170448712
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: crystal_guardian_12x15_43
+      rect:
+        serializedVersion: 2
+        x: 12
+        y: 19
+        width: 12
+        height: 15
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ca47992cb3ac10db0e1a4ce77a12cefd
+      internalID: 662921963916623892
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: crystal_guardian_12x15_44
+      rect:
+        serializedVersion: 2
+        x: 24
+        y: 19
+        width: 12
+        height: 15
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c3b0a138d99192b647ede497b02363aa
+      internalID: 980389805167875096
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: crystal_guardian_12x15_45
+      rect:
+        serializedVersion: 2
+        x: 36
+        y: 19
+        width: 12
+        height: 15
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5aed6ed906603355f47b6998446d5d2b
+      internalID: 681892801421979014
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: crystal_guardian_12x15_46
+      rect:
+        serializedVersion: 2
+        x: 48
+        y: 19
+        width: 12
+        height: 15
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 966acd54d47f710d752a255d9499c1c3
+      internalID: 483924333172098398
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: crystal_guardian_12x15_47
+      rect:
+        serializedVersion: 2
+        x: 60
+        y: 19
+        width: 12
+        height: 15
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6be05a983c1dbb5ead91aae78c4e1f8f
+      internalID: 276473462451205294
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: crystal_guardian_12x15_48
+      rect:
+        serializedVersion: 2
+        x: 72
+        y: 19
+        width: 12
+        height: 15
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3e32bdb74546628f4477b11668bef888
+      internalID: 612669942587454676
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: crystal_guardian_12x15_49
+      rect:
+        serializedVersion: 2
+        x: 84
+        y: 19
+        width: 12
+        height: 15
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5ec4c25b1711fa9185508dd4ff541e6b
+      internalID: 532095612976054508
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: crystal_guardian_12x15_50
+      rect:
+        serializedVersion: 2
+        x: 96
+        y: 19
+        width: 12
+        height: 15
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0f3c12f738cf10df5b15ae8c759748e7
+      internalID: 95961400209212958
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: crystal_guardian_12x15_51
+      rect:
+        serializedVersion: 2
+        x: 108
+        y: 19
+        width: 12
+        height: 15
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1c40c4f0a8bbe8e8a79e5a55899bb1de
+      internalID: 892992044584931869
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: crystal_guardian_12x15_52
+      rect:
+        serializedVersion: 2
+        x: 120
+        y: 19
+        width: 12
+        height: 15
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b4b6b2424cecf8ca8d68c8ae301c5562
+      internalID: 169971190948904145
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: crystal_guardian_12x15_53
+      rect:
+        serializedVersion: 2
+        x: 132
+        y: 19
+        width: 12
+        height: 15
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8a19ec63a2ccf0b0a7b99540ca3ad199
+      internalID: 149886984584406744
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: crystal_guardian_12x15_54
+      rect:
+        serializedVersion: 2
+        x: 144
+        y: 19
+        width: 12
+        height: 15
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fea7c4a32dc4430e032e0cdb299ccf3f
+      internalID: 427400006999862898
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: crystal_guardian_12x15_55
+      rect:
+        serializedVersion: 2
+        x: 156
+        y: 19
+        width: 12
+        height: 15
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5e9a92eb720490807b85628b1dedadf6
+      internalID: 349078784559279003
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: crystal_guardian_12x15_56
+      rect:
+        serializedVersion: 2
+        x: 168
+        y: 19
+        width: 12
+        height: 15
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e82751abc2b13470cddde0ea70f50dae
+      internalID: 701463420400925328
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: crystal_guardian_12x15_57
+      rect:
+        serializedVersion: 2
+        x: 180
+        y: 19
+        width: 12
+        height: 15
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2eced7a0ee535bfca13d8d686f322401
+      internalID: 435320044115146942
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    nameFileIdTable:
+      crystal_guardian_12x15_0: 418070439681834234
+      crystal_guardian_12x15_1: 796381732853048443
+      crystal_guardian_12x15_10: 601062318619816188
+      crystal_guardian_12x15_11: 271104488207022404
+      crystal_guardian_12x15_12: 219190737984603697
+      crystal_guardian_12x15_13: 934368637698850095
+      crystal_guardian_12x15_14: 730695076943285782
+      crystal_guardian_12x15_15: 31765282478389483
+      crystal_guardian_12x15_2: 996854069450259475
+      crystal_guardian_12x15_21: 507205348328125475
+      crystal_guardian_12x15_22: 594918226453624642
+      crystal_guardian_12x15_23: 765911122364004731
+      crystal_guardian_12x15_24: 555880363534030670
+      crystal_guardian_12x15_25: 145971463952891264
+      crystal_guardian_12x15_26: 423937558803993870
+      crystal_guardian_12x15_27: 99090886260830511
+      crystal_guardian_12x15_28: 123665650714661538
+      crystal_guardian_12x15_29: 690390946232548485
+      crystal_guardian_12x15_3: 563905734628529898
+      crystal_guardian_12x15_30: 448999824437050083
+      crystal_guardian_12x15_31: 38018521903718856
+      crystal_guardian_12x15_32: 314918068712237447
+      crystal_guardian_12x15_33: 1046041516914079450
+      crystal_guardian_12x15_34: 1045645095918756699
+      crystal_guardian_12x15_35: 710535974807754846
+      crystal_guardian_12x15_36: 266783937199475371
+      crystal_guardian_12x15_4: 882835486156413375
+      crystal_guardian_12x15_42: 354806495170448712
+      crystal_guardian_12x15_43: 662921963916623892
+      crystal_guardian_12x15_44: 980389805167875096
+      crystal_guardian_12x15_45: 681892801421979014
+      crystal_guardian_12x15_46: 483924333172098398
+      crystal_guardian_12x15_47: 276473462451205294
+      crystal_guardian_12x15_48: 612669942587454676
+      crystal_guardian_12x15_49: 532095612976054508
+      crystal_guardian_12x15_5: 1047365621507772676
+      crystal_guardian_12x15_50: 95961400209212958
+      crystal_guardian_12x15_51: 892992044584931869
+      crystal_guardian_12x15_52: 169971190948904145
+      crystal_guardian_12x15_53: 149886984584406744
+      crystal_guardian_12x15_54: 427400006999862898
+      crystal_guardian_12x15_55: 349078784559279003
+      crystal_guardian_12x15_56: 701463420400925328
+      crystal_guardian_12x15_57: 435320044115146942
+      crystal_guardian_12x15_6: 940434897439288136
+      crystal_guardian_12x15_7: 508290040596626704
+      crystal_guardian_12x15_8: 735887116033111020
+      crystal_guardian_12x15_9: 858096870751432276
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

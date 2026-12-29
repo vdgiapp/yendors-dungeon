@@ -1,0 +1,45 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!74 &7400000
+AnimationClip:
+  m_Name: EarthGuardian_die
+  serializedVersion: 6
+  m_SampleRate: 5
+  m_PPtrCurves:
+  - curve:
+    - time: 0.0
+      value: {fileID: 161842646588014736, guid: a46af25213e73383bb218e281ca16086, type: 3}
+    - time: 0.2
+      value: {fileID: 767658810677345605, guid: a46af25213e73383bb218e281ca16086, type: 3}
+    - time: 0.4
+      value: {fileID: 559520088950862829, guid: a46af25213e73383bb218e281ca16086, type: 3}
+    - time: 0.6
+      value: {fileID: 638627942820023304, guid: a46af25213e73383bb218e281ca16086, type: 3}
+    - time: 0.8
+      value: {fileID: 786861024061404340, guid: a46af25213e73383bb218e281ca16086, type: 3}
+    - time: 1.0
+      value: {fileID: 786861024061404340, guid: a46af25213e73383bb218e281ca16086, type: 3}
+    attribute: m_Sprite
+    path: 
+    classID: 212
+    script: {fileID: 0}
+  m_ClipBindingConstant:
+    genericBindings:
+    - serializedVersion: 2
+      path: 0
+      attribute: 0
+      script: {fileID: 0}
+      typeID: 212
+      customType: 23
+      isPPtrCurve: 1
+    pptrCurveMapping:
+    - {fileID: 161842646588014736, guid: a46af25213e73383bb218e281ca16086, type: 3}
+    - {fileID: 767658810677345605, guid: a46af25213e73383bb218e281ca16086, type: 3}
+    - {fileID: 559520088950862829, guid: a46af25213e73383bb218e281ca16086, type: 3}
+    - {fileID: 638627942820023304, guid: a46af25213e73383bb218e281ca16086, type: 3}
+    - {fileID: 786861024061404340, guid: a46af25213e73383bb218e281ca16086, type: 3}
+    - {fileID: 786861024061404340, guid: a46af25213e73383bb218e281ca16086, type: 3}
+  m_AnimationClipSettings:
+    serializedVersion: 2
+    m_StopTime: 1.2
+    m_LoopTime: 0

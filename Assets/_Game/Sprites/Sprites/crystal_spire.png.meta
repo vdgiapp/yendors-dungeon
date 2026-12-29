@@ -1,0 +1,515 @@
+fileFormatVersion: 2
+guid: c34220d414f89025962cf992fe5adc3b
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 158604983809970688
+    second: crystal_spire_29x40_0
+  - first:
+      213: 1148651149839808423
+    second: crystal_spire_29x40_4
+  - first:
+      213: 1102582284793880631
+    second: crystal_spire_29x40_8
+  - first:
+      213: 133823740567939360
+    second: crystal_spire_29x40_12
+  - first:
+      213: 431654100684714270
+    second: crystal_spire_29x40_16
+  - first:
+      213: 262726130271880094
+    second: crystal_spire_29x40_20
+  - first:
+      213: 1134144542222351592
+    second: crystal_spire_29x40_1
+  - first:
+      213: 374592853557323422
+    second: crystal_spire_29x40_2
+  - first:
+      213: 273796926784494761
+    second: crystal_spire_29x40_3
+  - first:
+      213: 333790075345131130
+    second: crystal_spire_29x40_9
+  - first:
+      213: 413760592510726105
+    second: crystal_spire_29x40_10
+  - first:
+      213: 643314555415114292
+    second: crystal_spire_29x40_11
+  - first:
+      213: 1039030806473221518
+    second: crystal_spire_29x40_17
+  - first:
+      213: 1029293958294427506
+    second: crystal_spire_29x40_18
+  - first:
+      213: 877030010505762255
+    second: crystal_spire_29x40_19
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 4096
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 0
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 0
+  alignment: 7
+  spritePivot: {x: 0.5, y: 0}
+  spritePixelsToUnits: 16
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 3
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 4096
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 3
+    buildTarget: Standalone
+    maxTextureSize: 4096
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 3
+    buildTarget: WebGL
+    maxTextureSize: 4096
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 3
+    buildTarget: Android
+    maxTextureSize: 4096
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: crystal_spire_29x40_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 88
+        width: 29
+        height: 40
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b0450b97fb2de54e28b3022cf78d0e52
+      internalID: 158604983809970688
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: crystal_spire_29x40_4
+      rect:
+        serializedVersion: 2
+        x: 116
+        y: 88
+        width: 29
+        height: 40
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5796e117d785b417056da405e5a7a7c5
+      internalID: 1148651149839808423
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: crystal_spire_29x40_8
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 48
+        width: 29
+        height: 40
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 80b967f53fb73fd938248c57f941fa21
+      internalID: 1102582284793880631
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: crystal_spire_29x40_12
+      rect:
+        serializedVersion: 2
+        x: 116
+        y: 48
+        width: 29
+        height: 40
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4c9e90637aa08cdc0a592aaa53bec41e
+      internalID: 133823740567939360
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: crystal_spire_29x40_16
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 8
+        width: 29
+        height: 40
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fd59e81b1859251a9b5095f02c69319e
+      internalID: 431654100684714270
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: crystal_spire_29x40_20
+      rect:
+        serializedVersion: 2
+        x: 116
+        y: 8
+        width: 29
+        height: 40
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ded55e6d138f3657eb8ee782f3b14c88
+      internalID: 262726130271880094
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: crystal_spire_29x40_1
+      rect:
+        serializedVersion: 2
+        x: 29
+        y: 88
+        width: 29
+        height: 40
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8d7e22c807d124842f5e6cef6d30ce06
+      internalID: 1134144542222351592
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: crystal_spire_29x40_2
+      rect:
+        serializedVersion: 2
+        x: 58
+        y: 88
+        width: 29
+        height: 40
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2455ef0ad4d7aa99e85bba3ae9968ae3
+      internalID: 374592853557323422
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: crystal_spire_29x40_3
+      rect:
+        serializedVersion: 2
+        x: 87
+        y: 88
+        width: 29
+        height: 40
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d90fd65d037bf42f9be42b2d98bac3b5
+      internalID: 273796926784494761
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: crystal_spire_29x40_9
+      rect:
+        serializedVersion: 2
+        x: 29
+        y: 48
+        width: 29
+        height: 40
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c78254ff0f1cd760a114cb77e9587fca
+      internalID: 333790075345131130
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: crystal_spire_29x40_10
+      rect:
+        serializedVersion: 2
+        x: 58
+        y: 48
+        width: 29
+        height: 40
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d1467e40c6239f9a5eb8f1922b9b6af2
+      internalID: 413760592510726105
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: crystal_spire_29x40_11
+      rect:
+        serializedVersion: 2
+        x: 87
+        y: 48
+        width: 29
+        height: 40
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cc1820a683adb02d55069304c6feb3d6
+      internalID: 643314555415114292
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: crystal_spire_29x40_17
+      rect:
+        serializedVersion: 2
+        x: 29
+        y: 8
+        width: 29
+        height: 40
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ee23edb288ac1c22ac0b49930797d1ea
+      internalID: 1039030806473221518
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: crystal_spire_29x40_18
+      rect:
+        serializedVersion: 2
+        x: 58
+        y: 8
+        width: 29
+        height: 40
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 76080eaae7ce80c8009e6b46db170e33
+      internalID: 1029293958294427506
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: crystal_spire_29x40_19
+      rect:
+        serializedVersion: 2
+        x: 87
+        y: 8
+        width: 29
+        height: 40
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 323b57d1e5fcec1bb2d6e45bd03d4c09
+      internalID: 877030010505762255
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    nameFileIdTable:
+      crystal_spire_29x40_0: 158604983809970688
+      crystal_spire_29x40_1: 1134144542222351592
+      crystal_spire_29x40_10: 413760592510726105
+      crystal_spire_29x40_11: 643314555415114292
+      crystal_spire_29x40_12: 133823740567939360
+      crystal_spire_29x40_16: 431654100684714270
+      crystal_spire_29x40_17: 1039030806473221518
+      crystal_spire_29x40_18: 1029293958294427506
+      crystal_spire_29x40_19: 877030010505762255
+      crystal_spire_29x40_2: 374592853557323422
+      crystal_spire_29x40_20: 262726130271880094
+      crystal_spire_29x40_3: 273796926784494761
+      crystal_spire_29x40_4: 1148651149839808423
+      crystal_spire_29x40_8: 1102582284793880631
+      crystal_spire_29x40_9: 333790075345131130
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

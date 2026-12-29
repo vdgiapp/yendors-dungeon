@@ -1,0 +1,1640 @@
+fileFormatVersion: 2
+guid: 011a94327b576e6d8b764b445efe259b
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 209715067751722847
+    second: ring_accuracy
+  - first:
+      213: 244164594443181487
+    second: ring_arcana
+  - first:
+      213: 1130422725974243091
+    second: ring_elements
+  - first:
+      213: 479658334093581348
+    second: ring_energy
+  - first:
+      213: 457228717525392194
+    second: ring_evasion
+  - first:
+      213: 621398396920401029
+    second: ring_force
+  - first:
+      213: 450690885268984198
+    second: ring_furor
+  - first:
+      213: 1141012258411478048
+    second: ring_haste
+  - first:
+      213: 769442042876726702
+    second: ring_might
+  - first:
+      213: 88007512081688821
+    second: ring_sharpshoot
+  - first:
+      213: 12734939863748813
+    second: ring_tenacity
+  - first:
+      213: 935241111185933847
+    second: ring_wealth
+  - first:
+      213: 1062563651371905829
+    second: scroll_upgrade
+  - first:
+      213: 1077758008563992454
+    second: scroll_identify
+  - first:
+      213: 171192570994941455
+    second: scroll_remcurse
+  - first:
+      213: 1125865934747844590
+    second: scroll_mirrorimg
+  - first:
+      213: 580041380852587620
+    second: scroll_recharge
+  - first:
+      213: 672247855428169645
+    second: scroll_teleport
+  - first:
+      213: 705254426262347152
+    second: scroll_lullaby
+  - first:
+      213: 1044458781320598985
+    second: scroll_magicmap
+  - first:
+      213: 559948819426156588
+    second: scroll_rage
+  - first:
+      213: 697228011932440288
+    second: scroll_retrib
+  - first:
+      213: 733194684661819404
+    second: scroll_terror
+  - first:
+      213: 868877742349763953
+    second: scroll_transmute
+  - first:
+      213: 203547274502873375
+    second: scroll_enchant
+  - first:
+      213: 635088030420970889
+    second: scroll_divinate
+  - first:
+      213: 619684642321585873
+    second: scroll_antimagic
+  - first:
+      213: 1113245913192235736
+    second: scroll_prisimg
+  - first:
+      213: 214964722582237046
+    second: scroll_mystenrg
+  - first:
+      213: 444398515971843794
+    second: scroll_passage
+  - first:
+      213: 143085211144340892
+    second: scroll_siren
+  - first:
+      213: 1145083348113080600
+    second: scroll_foresight
+  - first:
+      213: 952455573273387220
+    second: scroll_challenge
+  - first:
+      213: 217506238444953331
+    second: scroll_psiblast
+  - first:
+      213: 226956519407692549
+    second: scroll_dread
+  - first:
+      213: 438140099229717361
+    second: scroll_metamorph
+  - first:
+      213: 337074116801057967
+    second: potion_strength
+  - first:
+      213: 1019896359463911042
+    second: potion_healing
+  - first:
+      213: 772744089316776649
+    second: potion_mindvis
+  - first:
+      213: 485413750431876787
+    second: potion_frost
+  - first:
+      213: 103705834030266252
+    second: potion_liqflame
+  - first:
+      213: 957254923419738151
+    second: potion_toxicgas
+  - first:
+      213: 266232446031558164
+    second: potion_haste
+  - first:
+      213: 437381116514030590
+    second: potion_invis
+  - first:
+      213: 802428210086733673
+    second: potion_levitate
+  - first:
+      213: 106876470961284125
+    second: potion_paragas
+  - first:
+      213: 894891963623485748
+    second: potion_purity
+  - first:
+      213: 474202492711700107
+    second: potion_exp
+  - first:
+      213: 219575366443625173
+    second: potion_mastery
+  - first:
+      213: 146229407350738494
+    second: potion_shielding
+  - first:
+      213: 207606379149484488
+    second: potion_magisight
+  - first:
+      213: 258171535916828811
+    second: potion_snapfreez
+  - first:
+      213: 335505890297544627
+    second: potion_drgbreath
+  - first:
+      213: 655507682415987333
+    second: potion_corrogas
+  - first:
+      213: 477129471811819032
+    second: potion_stamina
+  - first:
+      213: 1147235581092898745
+    second: potion_shroudfog
+  - first:
+      213: 1079350745764833342
+    second: potion_strmcloud
+  - first:
+      213: 6689807136080971
+    second: potion_eartharmr
+  - first:
+      213: 642603736332411843
+    second: potion_cleanse
+  - first:
+      213: 934811510283948927
+    second: potion_divine
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 4096
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 0
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 0
+  alignment: 7
+  spritePivot: {x: 0.5, y: 0}
+  spritePixelsToUnits: 16
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 3
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 4096
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 3
+    buildTarget: Standalone
+    maxTextureSize: 4096
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 3
+    buildTarget: WebGL
+    maxTextureSize: 4096
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 3
+    buildTarget: Android
+    maxTextureSize: 4096
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: ring_accuracy
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 57
+        width: 7
+        height: 7
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3d4ed6f5075dc98ff37c4a64d4468a1a
+      internalID: 209715067751722847
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ring_arcana
+      rect:
+        serializedVersion: 2
+        x: 8
+        y: 57
+        width: 7
+        height: 7
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2eef73ef9802221a3b59ece516f1fe5f
+      internalID: 244164594443181487
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ring_elements
+      rect:
+        serializedVersion: 2
+        x: 16
+        y: 57
+        width: 7
+        height: 7
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e2505931dabd10873ffb5072c9cfdf2f
+      internalID: 1130422725974243091
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ring_energy
+      rect:
+        serializedVersion: 2
+        x: 24
+        y: 59
+        width: 7
+        height: 5
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d880daef4beb5ccc30c22b6d4451af5e
+      internalID: 479658334093581348
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ring_evasion
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 57
+        width: 7
+        height: 7
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2d69b7bc88cb6d47c65de16d25b8556f
+      internalID: 457228717525392194
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ring_force
+      rect:
+        serializedVersion: 2
+        x: 40
+        y: 58
+        width: 5
+        height: 6
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b5fd3317e9f9abc62707242bc45dfea6
+      internalID: 621398396920401029
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ring_furor
+      rect:
+        serializedVersion: 2
+        x: 48
+        y: 58
+        width: 7
+        height: 6
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 41923104836226bf44341250bf9a017e
+      internalID: 450690885268984198
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ring_haste
+      rect:
+        serializedVersion: 2
+        x: 56
+        y: 58
+        width: 6
+        height: 6
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3358071dbabd627bb44a0a73f653eae8
+      internalID: 1141012258411478048
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ring_might
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 57
+        width: 7
+        height: 7
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e70e369d220d1aa23bc5ab0b154e77a3
+      internalID: 769442042876726702
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ring_sharpshoot
+      rect:
+        serializedVersion: 2
+        x: 72
+        y: 57
+        width: 7
+        height: 7
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 70b844abd4a67ea91f6c05f6d01d8d41
+      internalID: 88007512081688821
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ring_tenacity
+      rect:
+        serializedVersion: 2
+        x: 80
+        y: 58
+        width: 6
+        height: 6
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 877ef8d1f5b70ded23bbb5faf8c986f1
+      internalID: 12734939863748813
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ring_wealth
+      rect:
+        serializedVersion: 2
+        x: 88
+        y: 58
+        width: 7
+        height: 6
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0337e6042c46cfc33ba375b703fd5fa7
+      internalID: 935241111185933847
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: scroll_upgrade
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 41
+        width: 7
+        height: 7
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c67891bb54432387d322387b9dfc7d03
+      internalID: 1062563651371905829
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: scroll_identify
+      rect:
+        serializedVersion: 2
+        x: 8
+        y: 41
+        width: 4
+        height: 7
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 72c45693787e47aaf410683629efb5aa
+      internalID: 1077758008563992454
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: scroll_remcurse
+      rect:
+        serializedVersion: 2
+        x: 16
+        y: 41
+        width: 7
+        height: 7
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 04e1c8d62b2b782b06e98c742c0d0013
+      internalID: 171192570994941455
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: scroll_mirrorimg
+      rect:
+        serializedVersion: 2
+        x: 24
+        y: 43
+        width: 7
+        height: 5
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e278d2cfc027ef0078d4d8e6dd79fcdf
+      internalID: 1125865934747844590
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: scroll_recharge
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 43
+        width: 7
+        height: 5
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6b04750b6d6faa6e429b1aee1101c32e
+      internalID: 580041380852587620
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: scroll_teleport
+      rect:
+        serializedVersion: 2
+        x: 40
+        y: 41
+        width: 7
+        height: 7
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9f1b872657cd054d3a3f8c2596630d01
+      internalID: 672247855428169645
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: scroll_lullaby
+      rect:
+        serializedVersion: 2
+        x: 48
+        y: 42
+        width: 7
+        height: 6
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 811ed15c3e027d8ef4c1b6d0b25c0b85
+      internalID: 705254426262347152
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: scroll_magicmap
+      rect:
+        serializedVersion: 2
+        x: 56
+        y: 41
+        width: 7
+        height: 7
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6512b7c0cedcd6586b6fd7c4c773f23a
+      internalID: 1044458781320598985
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: scroll_rage
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 42
+        width: 6
+        height: 6
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6ba5bd760829f9e22ec48732c453a70c
+      internalID: 559948819426156588
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: scroll_retrib
+      rect:
+        serializedVersion: 2
+        x: 72
+        y: 42
+        width: 5
+        height: 6
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b1cbd63e4eca39afc074f2de46339fc4
+      internalID: 697228011932440288
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: scroll_terror
+      rect:
+        serializedVersion: 2
+        x: 80
+        y: 41
+        width: 5
+        height: 7
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 23b6962c8a25ae27d85cd8c3574b3d08
+      internalID: 733194684661819404
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: scroll_transmute
+      rect:
+        serializedVersion: 2
+        x: 88
+        y: 41
+        width: 7
+        height: 7
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 451bbb3a46453a1a08c80bfa37e30577
+      internalID: 868877742349763953
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: scroll_enchant
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 33
+        width: 7
+        height: 7
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0aba8b26b8737b9a7ecb6fd777b3c760
+      internalID: 203547274502873375
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: scroll_divinate
+      rect:
+        serializedVersion: 2
+        x: 8
+        y: 34
+        width: 7
+        height: 6
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f74653171af2c6bc93cc8fa07b625b98
+      internalID: 635088030420970889
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: scroll_antimagic
+      rect:
+        serializedVersion: 2
+        x: 16
+        y: 33
+        width: 7
+        height: 7
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f7871a6de7cf51d4be9a923a1dcb5a8a
+      internalID: 619684642321585873
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: scroll_prisimg
+      rect:
+        serializedVersion: 2
+        x: 24
+        y: 33
+        width: 5
+        height: 7
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fd68cd43068a585b36793d3bbc6a1d88
+      internalID: 1113245913192235736
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: scroll_mystenrg
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 35
+        width: 7
+        height: 5
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c6a0aec1a05f79094aab3c9b604b381e
+      internalID: 214964722582237046
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: scroll_passage
+      rect:
+        serializedVersion: 2
+        x: 40
+        y: 33
+        width: 5
+        height: 7
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d5e23f6597e7b5d15ffe178d5742c724
+      internalID: 444398515971843794
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: scroll_siren
+      rect:
+        serializedVersion: 2
+        x: 48
+        y: 34
+        width: 7
+        height: 6
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: af2f07b9d6844d689afe6566e032fb5c
+      internalID: 143085211144340892
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: scroll_foresight
+      rect:
+        serializedVersion: 2
+        x: 56
+        y: 35
+        width: 7
+        height: 5
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 80ca04736de6f976c8e3901f49a72186
+      internalID: 1145083348113080600
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: scroll_challenge
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 33
+        width: 7
+        height: 7
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4c36d6e5dcf42e5d197a384308e23083
+      internalID: 952455573273387220
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: scroll_psiblast
+      rect:
+        serializedVersion: 2
+        x: 72
+        y: 34
+        width: 5
+        height: 6
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e74200488984829bf0efe6f646f8aa60
+      internalID: 217506238444953331
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: scroll_dread
+      rect:
+        serializedVersion: 2
+        x: 80
+        y: 33
+        width: 5
+        height: 7
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5d20dbc77625e28dc314d064497f2dc8
+      internalID: 226956519407692549
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: scroll_metamorph
+      rect:
+        serializedVersion: 2
+        x: 88
+        y: 33
+        width: 7
+        height: 7
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 17ce09bc22e7754fb5a42e1a8ec14e4e
+      internalID: 438140099229717361
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: potion_strength
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 17
+        width: 7
+        height: 7
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0401fa18f178332ef7fd0486e92584c3
+      internalID: 337074116801057967
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: potion_healing
+      rect:
+        serializedVersion: 2
+        x: 8
+        y: 17
+        width: 6
+        height: 7
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c9605139d67a55066f42b0ad601be3c0
+      internalID: 1019896359463911042
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: potion_mindvis
+      rect:
+        serializedVersion: 2
+        x: 16
+        y: 19
+        width: 7
+        height: 5
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1ec2dd85e385642a7cfc56acbb194e4f
+      internalID: 772744089316776649
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: potion_frost
+      rect:
+        serializedVersion: 2
+        x: 24
+        y: 17
+        width: 7
+        height: 7
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1c2e36318f050c21b60c453e018ac657
+      internalID: 485413750431876787
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: potion_liqflame
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 17
+        width: 5
+        height: 7
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 67cf01aac9e55f3ecb5bc8152361a107
+      internalID: 103705834030266252
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: potion_toxicgas
+      rect:
+        serializedVersion: 2
+        x: 40
+        y: 17
+        width: 7
+        height: 7
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e0a4d35add25d496d44bf3fc6cc48006
+      internalID: 957254923419738151
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: potion_haste
+      rect:
+        serializedVersion: 2
+        x: 48
+        y: 18
+        width: 6
+        height: 6
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cd7d4849805c02d7c01bf5362901ed81
+      internalID: 266232446031558164
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: potion_invis
+      rect:
+        serializedVersion: 2
+        x: 56
+        y: 17
+        width: 5
+        height: 7
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8d6e73e24716b747bb0a16dea428506f
+      internalID: 437381116514030590
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: potion_levitate
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 17
+        width: 6
+        height: 7
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d8f22b8a52be4250a8703fb16612a0b1
+      internalID: 802428210086733673
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: potion_paragas
+      rect:
+        serializedVersion: 2
+        x: 72
+        y: 17
+        width: 7
+        height: 7
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ed4ec64b6ac9458531e40259d906befd
+      internalID: 106876470961284125
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: potion_purity
+      rect:
+        serializedVersion: 2
+        x: 80
+        y: 17
+        width: 5
+        height: 7
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8e813e7d7d895a03ce9ec0c7b181e4d7
+      internalID: 894891963623485748
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: potion_exp
+      rect:
+        serializedVersion: 2
+        x: 88
+        y: 17
+        width: 7
+        height: 7
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e093a6de1369db4e4d64c79de56a60e5
+      internalID: 474202492711700107
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: potion_mastery
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 9
+        width: 7
+        height: 7
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0888799a2a50e021d75b2c8cd9ef8b2b
+      internalID: 219575366443625173
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: potion_shielding
+      rect:
+        serializedVersion: 2
+        x: 8
+        y: 10
+        width: 6
+        height: 6
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 23d7de6d99c7f4261997e3b0d3753d57
+      internalID: 146229407350738494
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: potion_magisight
+      rect:
+        serializedVersion: 2
+        x: 16
+        y: 11
+        width: 7
+        height: 5
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b6e149330fb8710daed5cb0926707c2c
+      internalID: 207606379149484488
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: potion_snapfreez
+      rect:
+        serializedVersion: 2
+        x: 24
+        y: 9
+        width: 7
+        height: 7
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 925ac3dbd0316275761a159f996ca624
+      internalID: 258171535916828811
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: potion_drgbreath
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 9
+        width: 7
+        height: 7
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1da25b01268ff5bbf2f12e2844b5392d
+      internalID: 335505890297544627
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: potion_corrogas
+      rect:
+        serializedVersion: 2
+        x: 40
+        y: 9
+        width: 7
+        height: 7
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4edc097c4c3493efbe6410a01f957522
+      internalID: 655507682415987333
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: potion_stamina
+      rect:
+        serializedVersion: 2
+        x: 48
+        y: 10
+        width: 6
+        height: 6
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9f0bf1d93823f6b80fcbe578e0e9b5bc
+      internalID: 477129471811819032
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: potion_shroudfog
+      rect:
+        serializedVersion: 2
+        x: 56
+        y: 9
+        width: 7
+        height: 7
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0e0fcd26eca3f7fc9469e4ab3fdfeee5
+      internalID: 1147235581092898745
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: potion_strmcloud
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 9
+        width: 7
+        height: 7
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c19b65a6fa700699f6d4b232c329a03e
+      internalID: 1079350745764833342
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: potion_eartharmr
+      rect:
+        serializedVersion: 2
+        x: 72
+        y: 10
+        width: 6
+        height: 6
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0c8e405902f897022932dd3b53cbb288
+      internalID: 6689807136080971
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: potion_cleanse
+      rect:
+        serializedVersion: 2
+        x: 80
+        y: 9
+        width: 7
+        height: 7
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 714296aa6107407876129a71c4596ac8
+      internalID: 642603736332411843
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: potion_divine
+      rect:
+        serializedVersion: 2
+        x: 88
+        y: 9
+        width: 7
+        height: 7
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6a96b3d8e481f64429741d49e7366ba4
+      internalID: 934811510283948927
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    nameFileIdTable:
+      potion_cleanse: 642603736332411843
+      potion_corrogas: 655507682415987333
+      potion_divine: 934811510283948927
+      potion_drgbreath: 335505890297544627
+      potion_eartharmr: 6689807136080971
+      potion_exp: 474202492711700107
+      potion_frost: 485413750431876787
+      potion_haste: 266232446031558164
+      potion_healing: 1019896359463911042
+      potion_invis: 437381116514030590
+      potion_levitate: 802428210086733673
+      potion_liqflame: 103705834030266252
+      potion_magisight: 207606379149484488
+      potion_mastery: 219575366443625173
+      potion_mindvis: 772744089316776649
+      potion_paragas: 106876470961284125
+      potion_purity: 894891963623485748
+      potion_shielding: 146229407350738494
+      potion_shroudfog: 1147235581092898745
+      potion_snapfreez: 258171535916828811
+      potion_stamina: 477129471811819032
+      potion_strength: 337074116801057967
+      potion_strmcloud: 1079350745764833342
+      potion_toxicgas: 957254923419738151
+      ring_accuracy: 209715067751722847
+      ring_arcana: 244164594443181487
+      ring_elements: 1130422725974243091
+      ring_energy: 479658334093581348
+      ring_evasion: 457228717525392194
+      ring_force: 621398396920401029
+      ring_furor: 450690885268984198
+      ring_haste: 1141012258411478048
+      ring_might: 769442042876726702
+      ring_sharpshoot: 88007512081688821
+      ring_tenacity: 12734939863748813
+      ring_wealth: 935241111185933847
+      scroll_antimagic: 619684642321585873
+      scroll_challenge: 952455573273387220
+      scroll_divinate: 635088030420970889
+      scroll_dread: 226956519407692549
+      scroll_enchant: 203547274502873375
+      scroll_foresight: 1145083348113080600
+      scroll_identify: 1077758008563992454
+      scroll_lullaby: 705254426262347152
+      scroll_magicmap: 1044458781320598985
+      scroll_metamorph: 438140099229717361
+      scroll_mirrorimg: 1125865934747844590
+      scroll_mystenrg: 214964722582237046
+      scroll_passage: 444398515971843794
+      scroll_prisimg: 1113245913192235736
+      scroll_psiblast: 217506238444953331
+      scroll_rage: 559948819426156588
+      scroll_recharge: 580041380852587620
+      scroll_remcurse: 171192570994941455
+      scroll_retrib: 697228011932440288
+      scroll_siren: 143085211144340892
+      scroll_teleport: 672247855428169645
+      scroll_terror: 733194684661819404
+      scroll_transmute: 868877742349763953
+      scroll_upgrade: 1062563651371905829
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

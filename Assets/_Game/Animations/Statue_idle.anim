@@ -1,0 +1,48 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!74 &7400000
+AnimationClip:
+  m_Name: Statue_idle
+  serializedVersion: 6
+  m_SampleRate: 2
+  m_PPtrCurves:
+  - curve:
+    - time: 0.0
+      value: {fileID: 413718211489918139, guid: 2e02ebf55359841d48c6232602ca742a, type: 3}
+    - time: 0.5
+      value: {fileID: 413718211489918139, guid: 2e02ebf55359841d48c6232602ca742a, type: 3}
+    - time: 1.0
+      value: {fileID: 413718211489918139, guid: 2e02ebf55359841d48c6232602ca742a, type: 3}
+    - time: 1.5
+      value: {fileID: 413718211489918139, guid: 2e02ebf55359841d48c6232602ca742a, type: 3}
+    - time: 2.0
+      value: {fileID: 413718211489918139, guid: 2e02ebf55359841d48c6232602ca742a, type: 3}
+    - time: 2.5
+      value: {fileID: 1105841200877657168, guid: 2e02ebf55359841d48c6232602ca742a, type: 3}
+    - time: 3.0
+      value: {fileID: 1105841200877657168, guid: 2e02ebf55359841d48c6232602ca742a, type: 3}
+    attribute: m_Sprite
+    path: 
+    classID: 212
+    script: {fileID: 0}
+  m_ClipBindingConstant:
+    genericBindings:
+    - serializedVersion: 2
+      path: 0
+      attribute: 0
+      script: {fileID: 0}
+      typeID: 212
+      customType: 23
+      isPPtrCurve: 1
+    pptrCurveMapping:
+    - {fileID: 413718211489918139, guid: 2e02ebf55359841d48c6232602ca742a, type: 3}
+    - {fileID: 413718211489918139, guid: 2e02ebf55359841d48c6232602ca742a, type: 3}
+    - {fileID: 413718211489918139, guid: 2e02ebf55359841d48c6232602ca742a, type: 3}
+    - {fileID: 413718211489918139, guid: 2e02ebf55359841d48c6232602ca742a, type: 3}
+    - {fileID: 413718211489918139, guid: 2e02ebf55359841d48c6232602ca742a, type: 3}
+    - {fileID: 1105841200877657168, guid: 2e02ebf55359841d48c6232602ca742a, type: 3}
+    - {fileID: 1105841200877657168, guid: 2e02ebf55359841d48c6232602ca742a, type: 3}
+  m_AnimationClipSettings:
+    serializedVersion: 2
+    m_StopTime: 3.5
+    m_LoopTime: 1

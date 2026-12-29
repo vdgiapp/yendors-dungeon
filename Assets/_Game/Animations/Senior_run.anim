@@ -1,0 +1,45 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!74 &7400000
+AnimationClip:
+  m_Name: Senior_run
+  serializedVersion: 6
+  m_SampleRate: 15
+  m_PPtrCurves:
+  - curve:
+    - time: 0.0
+      value: {fileID: 219483989416748771, guid: f2b9477107d1be0fd3ccc80c5acfdf7a, type: 3}
+    - time: 0.06666666666666667
+      value: {fileID: 656333191433151535, guid: f2b9477107d1be0fd3ccc80c5acfdf7a, type: 3}
+    - time: 0.13333333333333333
+      value: {fileID: 123576988858305539, guid: f2b9477107d1be0fd3ccc80c5acfdf7a, type: 3}
+    - time: 0.2
+      value: {fileID: 445228593783199043, guid: f2b9477107d1be0fd3ccc80c5acfdf7a, type: 3}
+    - time: 0.26666666666666666
+      value: {fileID: 918989009612017086, guid: f2b9477107d1be0fd3ccc80c5acfdf7a, type: 3}
+    - time: 0.3333333333333333
+      value: {fileID: 1049267300188892445, guid: f2b9477107d1be0fd3ccc80c5acfdf7a, type: 3}
+    attribute: m_Sprite
+    path: 
+    classID: 212
+    script: {fileID: 0}
+  m_ClipBindingConstant:
+    genericBindings:
+    - serializedVersion: 2
+      path: 0
+      attribute: 0
+      script: {fileID: 0}
+      typeID: 212
+      customType: 23
+      isPPtrCurve: 1
+    pptrCurveMapping:
+    - {fileID: 219483989416748771, guid: f2b9477107d1be0fd3ccc80c5acfdf7a, type: 3}
+    - {fileID: 656333191433151535, guid: f2b9477107d1be0fd3ccc80c5acfdf7a, type: 3}
+    - {fileID: 123576988858305539, guid: f2b9477107d1be0fd3ccc80c5acfdf7a, type: 3}
+    - {fileID: 445228593783199043, guid: f2b9477107d1be0fd3ccc80c5acfdf7a, type: 3}
+    - {fileID: 918989009612017086, guid: f2b9477107d1be0fd3ccc80c5acfdf7a, type: 3}
+    - {fileID: 1049267300188892445, guid: f2b9477107d1be0fd3ccc80c5acfdf7a, type: 3}
+  m_AnimationClipSettings:
+    serializedVersion: 2
+    m_StopTime: 0.4
+    m_LoopTime: 1

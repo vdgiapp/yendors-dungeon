@@ -1,0 +1,42 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!74 &7400000
+AnimationClip:
+  m_Name: Bandit_die
+  serializedVersion: 6
+  m_SampleRate: 10
+  m_PPtrCurves:
+  - curve:
+    - time: 0.0
+      value: {fileID: 422803504928578643, guid: 3248044d26e5edf056254704dfbeebd9, type: 3}
+    - time: 0.1
+      value: {fileID: 139372477968210323, guid: 3248044d26e5edf056254704dfbeebd9, type: 3}
+    - time: 0.2
+      value: {fileID: 449465412100976217, guid: 3248044d26e5edf056254704dfbeebd9, type: 3}
+    - time: 0.3
+      value: {fileID: 474647904858903122, guid: 3248044d26e5edf056254704dfbeebd9, type: 3}
+    - time: 0.4
+      value: {fileID: 524969672919110619, guid: 3248044d26e5edf056254704dfbeebd9, type: 3}
+    attribute: m_Sprite
+    path: 
+    classID: 212
+    script: {fileID: 0}
+  m_ClipBindingConstant:
+    genericBindings:
+    - serializedVersion: 2
+      path: 0
+      attribute: 0
+      script: {fileID: 0}
+      typeID: 212
+      customType: 23
+      isPPtrCurve: 1
+    pptrCurveMapping:
+    - {fileID: 422803504928578643, guid: 3248044d26e5edf056254704dfbeebd9, type: 3}
+    - {fileID: 139372477968210323, guid: 3248044d26e5edf056254704dfbeebd9, type: 3}
+    - {fileID: 449465412100976217, guid: 3248044d26e5edf056254704dfbeebd9, type: 3}
+    - {fileID: 474647904858903122, guid: 3248044d26e5edf056254704dfbeebd9, type: 3}
+    - {fileID: 524969672919110619, guid: 3248044d26e5edf056254704dfbeebd9, type: 3}
+  m_AnimationClipSettings:
+    serializedVersion: 2
+    m_StopTime: 0.5
+    m_LoopTime: 0

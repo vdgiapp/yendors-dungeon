@@ -1,0 +1,42 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!74 &7400000
+AnimationClip:
+  m_Name: RatKing_Crown_run
+  serializedVersion: 6
+  m_SampleRate: 10
+  m_PPtrCurves:
+  - curve:
+    - time: 0.0
+      value: {fileID: 527551984886441558, guid: 004b4def383009220b813c00adbe74bc, type: 3}
+    - time: 0.1
+      value: {fileID: 960091270952832204, guid: 004b4def383009220b813c00adbe74bc, type: 3}
+    - time: 0.2
+      value: {fileID: 338760291013674097, guid: 004b4def383009220b813c00adbe74bc, type: 3}
+    - time: 0.3
+      value: {fileID: 848659199806477088, guid: 004b4def383009220b813c00adbe74bc, type: 3}
+    - time: 0.4
+      value: {fileID: 118840013896940146, guid: 004b4def383009220b813c00adbe74bc, type: 3}
+    attribute: m_Sprite
+    path: 
+    classID: 212
+    script: {fileID: 0}
+  m_ClipBindingConstant:
+    genericBindings:
+    - serializedVersion: 2
+      path: 0
+      attribute: 0
+      script: {fileID: 0}
+      typeID: 212
+      customType: 23
+      isPPtrCurve: 1
+    pptrCurveMapping:
+    - {fileID: 527551984886441558, guid: 004b4def383009220b813c00adbe74bc, type: 3}
+    - {fileID: 960091270952832204, guid: 004b4def383009220b813c00adbe74bc, type: 3}
+    - {fileID: 338760291013674097, guid: 004b4def383009220b813c00adbe74bc, type: 3}
+    - {fileID: 848659199806477088, guid: 004b4def383009220b813c00adbe74bc, type: 3}
+    - {fileID: 118840013896940146, guid: 004b4def383009220b813c00adbe74bc, type: 3}
+  m_AnimationClipSettings:
+    serializedVersion: 2
+    m_StopTime: 0.5
+    m_LoopTime: 1

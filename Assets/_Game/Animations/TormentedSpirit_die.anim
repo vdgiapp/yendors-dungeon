@@ -1,0 +1,42 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!74 &7400000
+AnimationClip:
+  m_Name: TormentedSpirit_die
+  serializedVersion: 6
+  m_SampleRate: 8
+  m_PPtrCurves:
+  - curve:
+    - time: 0.0
+      value: {fileID: 205618151214335521, guid: cf253d6000d184b2b313096c84f8a550, type: 3}
+    - time: 0.125
+      value: {fileID: 907875266443317622, guid: cf253d6000d184b2b313096c84f8a550, type: 3}
+    - time: 0.25
+      value: {fileID: 41583885361388873, guid: cf253d6000d184b2b313096c84f8a550, type: 3}
+    - time: 0.375
+      value: {fileID: 1112861208913173802, guid: cf253d6000d184b2b313096c84f8a550, type: 3}
+    - time: 0.5
+      value: {fileID: 525097153586829190, guid: cf253d6000d184b2b313096c84f8a550, type: 3}
+    attribute: m_Sprite
+    path: 
+    classID: 212
+    script: {fileID: 0}
+  m_ClipBindingConstant:
+    genericBindings:
+    - serializedVersion: 2
+      path: 0
+      attribute: 0
+      script: {fileID: 0}
+      typeID: 212
+      customType: 23
+      isPPtrCurve: 1
+    pptrCurveMapping:
+    - {fileID: 205618151214335521, guid: cf253d6000d184b2b313096c84f8a550, type: 3}
+    - {fileID: 907875266443317622, guid: cf253d6000d184b2b313096c84f8a550, type: 3}
+    - {fileID: 41583885361388873, guid: cf253d6000d184b2b313096c84f8a550, type: 3}
+    - {fileID: 1112861208913173802, guid: cf253d6000d184b2b313096c84f8a550, type: 3}
+    - {fileID: 525097153586829190, guid: cf253d6000d184b2b313096c84f8a550, type: 3}
+  m_AnimationClipSettings:
+    serializedVersion: 2
+    m_StopTime: 0.625
+    m_LoopTime: 0

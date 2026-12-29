@@ -1,0 +1,45 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!74 &7400000
+AnimationClip:
+  m_Name: Warlock_die
+  serializedVersion: 6
+  m_SampleRate: 15
+  m_PPtrCurves:
+  - curve:
+    - time: 0.0
+      value: {fileID: 27369336830777139, guid: a9d2d05c944cf32f359bcc8d9fba4ddf, type: 3}
+    - time: 0.06666666666666667
+      value: {fileID: 33611241271906773, guid: a9d2d05c944cf32f359bcc8d9fba4ddf, type: 3}
+    - time: 0.13333333333333333
+      value: {fileID: 357938033351268878, guid: a9d2d05c944cf32f359bcc8d9fba4ddf, type: 3}
+    - time: 0.2
+      value: {fileID: 357938033351268878, guid: a9d2d05c944cf32f359bcc8d9fba4ddf, type: 3}
+    - time: 0.26666666666666666
+      value: {fileID: 913607039863341682, guid: a9d2d05c944cf32f359bcc8d9fba4ddf, type: 3}
+    - time: 0.3333333333333333
+      value: {fileID: 608562262801118274, guid: a9d2d05c944cf32f359bcc8d9fba4ddf, type: 3}
+    attribute: m_Sprite
+    path: 
+    classID: 212
+    script: {fileID: 0}
+  m_ClipBindingConstant:
+    genericBindings:
+    - serializedVersion: 2
+      path: 0
+      attribute: 0
+      script: {fileID: 0}
+      typeID: 212
+      customType: 23
+      isPPtrCurve: 1
+    pptrCurveMapping:
+    - {fileID: 27369336830777139, guid: a9d2d05c944cf32f359bcc8d9fba4ddf, type: 3}
+    - {fileID: 33611241271906773, guid: a9d2d05c944cf32f359bcc8d9fba4ddf, type: 3}
+    - {fileID: 357938033351268878, guid: a9d2d05c944cf32f359bcc8d9fba4ddf, type: 3}
+    - {fileID: 357938033351268878, guid: a9d2d05c944cf32f359bcc8d9fba4ddf, type: 3}
+    - {fileID: 913607039863341682, guid: a9d2d05c944cf32f359bcc8d9fba4ddf, type: 3}
+    - {fileID: 608562262801118274, guid: a9d2d05c944cf32f359bcc8d9fba4ddf, type: 3}
+  m_AnimationClipSettings:
+    serializedVersion: 2
+    m_StopTime: 0.4
+    m_LoopTime: 0

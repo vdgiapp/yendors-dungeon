@@ -1,0 +1,30 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!74 &7400000
+AnimationClip:
+  m_Name: CrystalWisp_Green_idle
+  serializedVersion: 6
+  m_SampleRate: 1
+  m_PPtrCurves:
+  - curve:
+    - time: 0.0
+      value: {fileID: 582178621180287723, guid: 789af93eeaf08a4c04291e67f8a6356e, type: 3}
+    attribute: m_Sprite
+    path: 
+    classID: 212
+    script: {fileID: 0}
+  m_ClipBindingConstant:
+    genericBindings:
+    - serializedVersion: 2
+      path: 0
+      attribute: 0
+      script: {fileID: 0}
+      typeID: 212
+      customType: 23
+      isPPtrCurve: 1
+    pptrCurveMapping:
+    - {fileID: 582178621180287723, guid: 789af93eeaf08a4c04291e67f8a6356e, type: 3}
+  m_AnimationClipSettings:
+    serializedVersion: 2
+    m_StopTime: 1.0
+    m_LoopTime: 1

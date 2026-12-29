@@ -1,0 +1,990 @@
+fileFormatVersion: 2
+guid: 6c2c5c8dd34ee5927197111b8a4b502d
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 529765671341935672
+    second: dm200_21x18_0
+  - first:
+      213: 252536021016646239
+    second: dm200_21x18_1
+  - first:
+      213: 384930108386646102
+    second: dm200_21x18_2
+  - first:
+      213: 252765135649837935
+    second: dm200_21x18_3
+  - first:
+      213: 142170762318784839
+    second: dm200_21x18_4
+  - first:
+      213: 877979984360817022
+    second: dm200_21x18_5
+  - first:
+      213: 682425260754934916
+    second: dm200_21x18_6
+  - first:
+      213: 446402596343264665
+    second: dm200_21x18_7
+  - first:
+      213: 122273526178006377
+    second: dm200_21x18_8
+  - first:
+      213: 63946762614532953
+    second: dm200_21x18_9
+  - first:
+      213: 782485430198094420
+    second: dm200_21x18_10
+  - first:
+      213: 297140385069594903
+    second: dm200_21x18_11
+  - first:
+      213: 369458711348518096
+    second: dm200_21x18_24
+  - first:
+      213: 1125018440834931718
+    second: dm200_21x18_25
+  - first:
+      213: 862742117927485953
+    second: dm200_21x18_26
+  - first:
+      213: 705854962991570563
+    second: dm200_21x18_27
+  - first:
+      213: 360817982545337246
+    second: dm200_21x18_28
+  - first:
+      213: 298726602363227901
+    second: dm200_21x18_29
+  - first:
+      213: 235167569323316447
+    second: dm200_21x18_30
+  - first:
+      213: 824207580970347629
+    second: dm200_21x18_31
+  - first:
+      213: 358705656048299308
+    second: dm200_21x18_32
+  - first:
+      213: 1132011332976273455
+    second: dm200_21x18_33
+  - first:
+      213: 844905864280309486
+    second: dm200_21x18_34
+  - first:
+      213: 299275691152539217
+    second: dm200_21x18_35
+  - first:
+      213: 22149335677931278
+    second: dm200_21x18_12
+  - first:
+      213: 909723917981474751
+    second: dm200_21x18_13
+  - first:
+      213: 660090832126087695
+    second: dm200_21x18_16
+  - first:
+      213: 635167506169078010
+    second: dm200_21x18_17
+  - first:
+      213: 144942417326900928
+    second: dm200_21x18_18
+  - first:
+      213: 890412554044822453
+    second: dm200_21x18_19
+  - first:
+      213: 513025847004955041
+    second: dm200_21x18_20
+  - first:
+      213: 655117201403664401
+    second: dm200_21x18_21
+  - first:
+      213: 233511492707626176
+    second: dm200_21x18_22
+  - first:
+      213: 749889073410947861
+    second: dm200_21x18_23
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 4096
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 0
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 0
+  alignment: 7
+  spritePivot: {x: 0.5, y: 0}
+  spritePixelsToUnits: 16
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 3
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 4096
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 3
+    buildTarget: Standalone
+    maxTextureSize: 4096
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 3
+    buildTarget: WebGL
+    maxTextureSize: 4096
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 3
+    buildTarget: Android
+    maxTextureSize: 4096
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: dm200_21x18_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 46
+        width: 21
+        height: 18
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 32fab10aec152babb9acce3753173e66
+      internalID: 529765671341935672
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dm200_21x18_1
+      rect:
+        serializedVersion: 2
+        x: 21
+        y: 46
+        width: 21
+        height: 18
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 373bca8c91a7a94aa7fc9c8f14fcb452
+      internalID: 252536021016646239
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dm200_21x18_2
+      rect:
+        serializedVersion: 2
+        x: 42
+        y: 46
+        width: 21
+        height: 18
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ee80bce2bd01c5ff71e29f6a39fc0182
+      internalID: 384930108386646102
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dm200_21x18_3
+      rect:
+        serializedVersion: 2
+        x: 63
+        y: 46
+        width: 21
+        height: 18
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d214b44026adcb90544a44f4a22dd154
+      internalID: 252765135649837935
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dm200_21x18_4
+      rect:
+        serializedVersion: 2
+        x: 84
+        y: 46
+        width: 21
+        height: 18
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5d0a0722720f13fd544ae1ab71b298ca
+      internalID: 142170762318784839
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dm200_21x18_5
+      rect:
+        serializedVersion: 2
+        x: 105
+        y: 46
+        width: 21
+        height: 18
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7b442ba30483f416e546f12e735f424e
+      internalID: 877979984360817022
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dm200_21x18_6
+      rect:
+        serializedVersion: 2
+        x: 126
+        y: 46
+        width: 21
+        height: 18
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1210f740ea98105e6da7c269f67c56a7
+      internalID: 682425260754934916
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dm200_21x18_7
+      rect:
+        serializedVersion: 2
+        x: 147
+        y: 46
+        width: 21
+        height: 18
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7e94d29bb55b530d41b7157bfd97e56b
+      internalID: 446402596343264665
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dm200_21x18_8
+      rect:
+        serializedVersion: 2
+        x: 168
+        y: 46
+        width: 21
+        height: 18
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2fdba8be7d5373691deed05ee1197f22
+      internalID: 122273526178006377
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dm200_21x18_9
+      rect:
+        serializedVersion: 2
+        x: 189
+        y: 46
+        width: 21
+        height: 18
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e6e5c6457dfcb4d3c9975f8c632529dc
+      internalID: 63946762614532953
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dm200_21x18_10
+      rect:
+        serializedVersion: 2
+        x: 210
+        y: 46
+        width: 21
+        height: 18
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 66a8193bab48933f37735c3818c62334
+      internalID: 782485430198094420
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dm200_21x18_11
+      rect:
+        serializedVersion: 2
+        x: 231
+        y: 46
+        width: 21
+        height: 18
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3144c2b646d0c26c1ca11f3f5c6590ae
+      internalID: 297140385069594903
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dm200_21x18_24
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 10
+        width: 21
+        height: 18
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7dd111e97097791b16c73b97fa5bc3d9
+      internalID: 369458711348518096
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dm200_21x18_25
+      rect:
+        serializedVersion: 2
+        x: 21
+        y: 10
+        width: 21
+        height: 18
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fcb910563f0c3ace00e2a7a386bdc99c
+      internalID: 1125018440834931718
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dm200_21x18_26
+      rect:
+        serializedVersion: 2
+        x: 42
+        y: 10
+        width: 21
+        height: 18
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2df844644155d2d0c99aa4bf6141cb59
+      internalID: 862742117927485953
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dm200_21x18_27
+      rect:
+        serializedVersion: 2
+        x: 63
+        y: 10
+        width: 21
+        height: 18
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 81881c33b46a5005e8bd8900c8c89130
+      internalID: 705854962991570563
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dm200_21x18_28
+      rect:
+        serializedVersion: 2
+        x: 84
+        y: 10
+        width: 21
+        height: 18
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5861a94e0f77f67cb07339da1dd1b7bf
+      internalID: 360817982545337246
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dm200_21x18_29
+      rect:
+        serializedVersion: 2
+        x: 105
+        y: 10
+        width: 21
+        height: 18
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 69bb6663ecfdc94fe681b059ffd0fa22
+      internalID: 298726602363227901
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dm200_21x18_30
+      rect:
+        serializedVersion: 2
+        x: 126
+        y: 10
+        width: 21
+        height: 18
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0ad104959570aedff8031acd938ad697
+      internalID: 235167569323316447
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dm200_21x18_31
+      rect:
+        serializedVersion: 2
+        x: 147
+        y: 10
+        width: 21
+        height: 18
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4979a5b7f7ed39b5f8cc976536ff31cb
+      internalID: 824207580970347629
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dm200_21x18_32
+      rect:
+        serializedVersion: 2
+        x: 168
+        y: 10
+        width: 21
+        height: 18
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6260aceff6a05a0f13f30b2c9a77111d
+      internalID: 358705656048299308
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dm200_21x18_33
+      rect:
+        serializedVersion: 2
+        x: 189
+        y: 10
+        width: 21
+        height: 18
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1f00d0c1c095d8316be860614a0d0dfe
+      internalID: 1132011332976273455
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dm200_21x18_34
+      rect:
+        serializedVersion: 2
+        x: 210
+        y: 10
+        width: 21
+        height: 18
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0cae5aa4c5398c4a8e5282828f9086b8
+      internalID: 844905864280309486
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dm200_21x18_35
+      rect:
+        serializedVersion: 2
+        x: 231
+        y: 10
+        width: 21
+        height: 18
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f908c76f7a037609eb3518e3b36f71fa
+      internalID: 299275691152539217
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dm200_21x18_12
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 28
+        width: 21
+        height: 18
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cd44011e1e0bdee8deaa5b177c63dee0
+      internalID: 22149335677931278
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dm200_21x18_13
+      rect:
+        serializedVersion: 2
+        x: 21
+        y: 28
+        width: 21
+        height: 18
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eaeef234ae8042a07966d260630bf6eb
+      internalID: 909723917981474751
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dm200_21x18_16
+      rect:
+        serializedVersion: 2
+        x: 84
+        y: 28
+        width: 21
+        height: 18
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d81304e88aa8484b18a9a04c03486b26
+      internalID: 660090832126087695
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dm200_21x18_17
+      rect:
+        serializedVersion: 2
+        x: 105
+        y: 28
+        width: 21
+        height: 18
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aac070a15b916512d938bfa00ae09506
+      internalID: 635167506169078010
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dm200_21x18_18
+      rect:
+        serializedVersion: 2
+        x: 126
+        y: 28
+        width: 21
+        height: 18
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 98310d2f17fe0915cb94c2e31818b8d6
+      internalID: 144942417326900928
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dm200_21x18_19
+      rect:
+        serializedVersion: 2
+        x: 147
+        y: 28
+        width: 21
+        height: 18
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4c4f9c31d02ecb3dffdef30e302d00bb
+      internalID: 890412554044822453
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dm200_21x18_20
+      rect:
+        serializedVersion: 2
+        x: 168
+        y: 28
+        width: 21
+        height: 18
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ff0816060aa527d89d64706b581199ee
+      internalID: 513025847004955041
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dm200_21x18_21
+      rect:
+        serializedVersion: 2
+        x: 189
+        y: 28
+        width: 21
+        height: 18
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 51510cc2cf0be8568631c1f1289d72ba
+      internalID: 655117201403664401
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dm200_21x18_22
+      rect:
+        serializedVersion: 2
+        x: 210
+        y: 28
+        width: 21
+        height: 18
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 34f643d70a9b4b8515162584d73fd683
+      internalID: 233511492707626176
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dm200_21x18_23
+      rect:
+        serializedVersion: 2
+        x: 231
+        y: 28
+        width: 21
+        height: 18
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2d76b40f07dace185714b97aa2183c68
+      internalID: 749889073410947861
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    nameFileIdTable:
+      dm200_21x18_0: 529765671341935672
+      dm200_21x18_1: 252536021016646239
+      dm200_21x18_10: 782485430198094420
+      dm200_21x18_11: 297140385069594903
+      dm200_21x18_12: 22149335677931278
+      dm200_21x18_13: 909723917981474751
+      dm200_21x18_16: 660090832126087695
+      dm200_21x18_17: 635167506169078010
+      dm200_21x18_18: 144942417326900928
+      dm200_21x18_19: 890412554044822453
+      dm200_21x18_2: 384930108386646102
+      dm200_21x18_20: 513025847004955041
+      dm200_21x18_21: 655117201403664401
+      dm200_21x18_22: 233511492707626176
+      dm200_21x18_23: 749889073410947861
+      dm200_21x18_24: 369458711348518096
+      dm200_21x18_25: 1125018440834931718
+      dm200_21x18_26: 862742117927485953
+      dm200_21x18_27: 705854962991570563
+      dm200_21x18_28: 360817982545337246
+      dm200_21x18_29: 298726602363227901
+      dm200_21x18_3: 252765135649837935
+      dm200_21x18_30: 235167569323316447
+      dm200_21x18_31: 824207580970347629
+      dm200_21x18_32: 358705656048299308
+      dm200_21x18_33: 1132011332976273455
+      dm200_21x18_34: 844905864280309486
+      dm200_21x18_35: 299275691152539217
+      dm200_21x18_4: 142170762318784839
+      dm200_21x18_5: 877979984360817022
+      dm200_21x18_6: 682425260754934916
+      dm200_21x18_7: 446402596343264665
+      dm200_21x18_8: 122273526178006377
+      dm200_21x18_9: 63946762614532953
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

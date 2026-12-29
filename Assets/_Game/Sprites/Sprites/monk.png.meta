@@ -1,0 +1,990 @@
+fileFormatVersion: 2
+guid: f2b9477107d1be0fd3ccc80c5acfdf7a
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 524981780797001603
+    second: monk_15x14_1
+  - first:
+      213: 222747866381203669
+    second: monk_15x14_0
+  - first:
+      213: 360818536613948157
+    second: monk_15x14_2
+  - first:
+      213: 410065128190884235
+    second: monk_15x14_11
+  - first:
+      213: 247550479987862315
+    second: monk_15x14_12
+  - first:
+      213: 755503062925465889
+    second: monk_15x14_13
+  - first:
+      213: 526657670202153369
+    second: monk_15x14_14
+  - first:
+      213: 828360301603167545
+    second: monk_15x14_15
+  - first:
+      213: 216844323855015075
+    second: monk_15x14_16
+  - first:
+      213: 452345702753319155
+    second: monk_15x14_3
+  - first:
+      213: 197693893443674513
+    second: monk_15x14_4
+  - first:
+      213: 84672905173508150
+    second: monk_15x14_5
+  - first:
+      213: 147094571345747998
+    second: monk_15x14_6
+  - first:
+      213: 967202775326017277
+    second: monk_15x14_7
+  - first:
+      213: 940029916181475106
+    second: monk_15x14_8
+  - first:
+      213: 364823901108258656
+    second: monk_15x14_9
+  - first:
+      213: 318669604300979133
+    second: monk_15x14_10
+  - first:
+      213: 902537035915839633
+    second: monk_15x14_18
+  - first:
+      213: 473035351257921193
+    second: monk_15x14_17
+  - first:
+      213: 442313028589435270
+    second: monk_15x14_19
+  - first:
+      213: 219483989416748771
+    second: monk_15x14_28
+  - first:
+      213: 656333191433151535
+    second: monk_15x14_29
+  - first:
+      213: 123576988858305539
+    second: monk_15x14_30
+  - first:
+      213: 445228593783199043
+    second: monk_15x14_31
+  - first:
+      213: 918989009612017086
+    second: monk_15x14_32
+  - first:
+      213: 1049267300188892445
+    second: monk_15x14_33
+  - first:
+      213: 216100158718838521
+    second: monk_15x14_20
+  - first:
+      213: 559902228920831595
+    second: monk_15x14_21
+  - first:
+      213: 935392825487975520
+    second: monk_15x14_22
+  - first:
+      213: 830062214521936796
+    second: monk_15x14_23
+  - first:
+      213: 613205120455742546
+    second: monk_15x14_24
+  - first:
+      213: 285476097219830778
+    second: monk_15x14_25
+  - first:
+      213: 586815144441454721
+    second: monk_15x14_26
+  - first:
+      213: 21656361452641128
+    second: monk_15x14_27
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 4096
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 0
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 0
+  alignment: 7
+  spritePivot: {x: 0.5, y: 0}
+  spritePixelsToUnits: 16
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 3
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 4096
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 3
+    buildTarget: Standalone
+    maxTextureSize: 4096
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 3
+    buildTarget: WebGL
+    maxTextureSize: 4096
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 3
+    buildTarget: Android
+    maxTextureSize: 4096
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: monk_15x14_1
+      rect:
+        serializedVersion: 2
+        x: 15
+        y: 18
+        width: 15
+        height: 14
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d446bc818c11771a95d5c2ed1a301980
+      internalID: 524981780797001603
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: monk_15x14_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 18
+        width: 15
+        height: 14
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dc55d4fa1f61f4f9c08770ec638e51a2
+      internalID: 222747866381203669
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: monk_15x14_2
+      rect:
+        serializedVersion: 2
+        x: 30
+        y: 18
+        width: 15
+        height: 14
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3af28a48db4a92eae984a9254c9d4e88
+      internalID: 360818536613948157
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: monk_15x14_11
+      rect:
+        serializedVersion: 2
+        x: 165
+        y: 18
+        width: 15
+        height: 14
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3330aaf48d6b5dc8e7eba34b38719ba7
+      internalID: 410065128190884235
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: monk_15x14_12
+      rect:
+        serializedVersion: 2
+        x: 180
+        y: 18
+        width: 15
+        height: 14
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8ab3b5c38f3dd9afefffd06620b54f85
+      internalID: 247550479987862315
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: monk_15x14_13
+      rect:
+        serializedVersion: 2
+        x: 195
+        y: 18
+        width: 15
+        height: 14
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f3f24dbbafb9ea0f4ec75c191dd36473
+      internalID: 755503062925465889
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: monk_15x14_14
+      rect:
+        serializedVersion: 2
+        x: 210
+        y: 18
+        width: 15
+        height: 14
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6bb65ab7d2b706668d324da313269af9
+      internalID: 526657670202153369
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: monk_15x14_15
+      rect:
+        serializedVersion: 2
+        x: 225
+        y: 18
+        width: 15
+        height: 14
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 45005f99fbf5165567bd37fcaf58514d
+      internalID: 828360301603167545
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: monk_15x14_16
+      rect:
+        serializedVersion: 2
+        x: 240
+        y: 18
+        width: 15
+        height: 14
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 47fb62510d53b3189c0fd00dc7816158
+      internalID: 216844323855015075
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: monk_15x14_3
+      rect:
+        serializedVersion: 2
+        x: 45
+        y: 18
+        width: 15
+        height: 14
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 376847b1f0945c41af80545d949d10fe
+      internalID: 452345702753319155
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: monk_15x14_4
+      rect:
+        serializedVersion: 2
+        x: 60
+        y: 18
+        width: 15
+        height: 14
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: abaf61e37138373e4958bdd65e7a3637
+      internalID: 197693893443674513
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: monk_15x14_5
+      rect:
+        serializedVersion: 2
+        x: 75
+        y: 18
+        width: 15
+        height: 14
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fb8aaa2b66eab33d9317e807340746de
+      internalID: 84672905173508150
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: monk_15x14_6
+      rect:
+        serializedVersion: 2
+        x: 90
+        y: 18
+        width: 15
+        height: 14
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0b1245b077af941132052f686240b2f8
+      internalID: 147094571345747998
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: monk_15x14_7
+      rect:
+        serializedVersion: 2
+        x: 105
+        y: 18
+        width: 15
+        height: 14
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d4c17fbc1757cf0111c1999dd408df9a
+      internalID: 967202775326017277
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: monk_15x14_8
+      rect:
+        serializedVersion: 2
+        x: 120
+        y: 18
+        width: 15
+        height: 14
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5420108160183a7ae480042329b8c7e3
+      internalID: 940029916181475106
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: monk_15x14_9
+      rect:
+        serializedVersion: 2
+        x: 135
+        y: 18
+        width: 15
+        height: 14
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f7da28b761c0ff454a856a7747172938
+      internalID: 364823901108258656
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: monk_15x14_10
+      rect:
+        serializedVersion: 2
+        x: 150
+        y: 18
+        width: 15
+        height: 14
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 21f21809127c7d05e8378b85c6a55f68
+      internalID: 318669604300979133
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: monk_15x14_18
+      rect:
+        serializedVersion: 2
+        x: 15
+        y: 4
+        width: 15
+        height: 14
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e1eeeca07c8a494d11283dca94c83622
+      internalID: 902537035915839633
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: monk_15x14_17
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 4
+        width: 15
+        height: 14
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4f173a18091b48abfb003d6ad232e5bd
+      internalID: 473035351257921193
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: monk_15x14_19
+      rect:
+        serializedVersion: 2
+        x: 30
+        y: 4
+        width: 15
+        height: 14
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c318bf2445f6c655d658cd44340dc126
+      internalID: 442313028589435270
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: monk_15x14_28
+      rect:
+        serializedVersion: 2
+        x: 165
+        y: 4
+        width: 15
+        height: 14
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e5461560d5ae505f0663ff79ca01398d
+      internalID: 219483989416748771
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: monk_15x14_29
+      rect:
+        serializedVersion: 2
+        x: 180
+        y: 4
+        width: 15
+        height: 14
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 740701cb86f3d71feff536071d39df1f
+      internalID: 656333191433151535
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: monk_15x14_30
+      rect:
+        serializedVersion: 2
+        x: 195
+        y: 4
+        width: 15
+        height: 14
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cc149f0fbee1e37e28681d4d54963a6e
+      internalID: 123576988858305539
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: monk_15x14_31
+      rect:
+        serializedVersion: 2
+        x: 210
+        y: 4
+        width: 15
+        height: 14
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3bba1635c6d8469f0b379b65238e3768
+      internalID: 445228593783199043
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: monk_15x14_32
+      rect:
+        serializedVersion: 2
+        x: 225
+        y: 4
+        width: 15
+        height: 14
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b58bd2c69b9efcb0ff32f6197a277047
+      internalID: 918989009612017086
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: monk_15x14_33
+      rect:
+        serializedVersion: 2
+        x: 240
+        y: 4
+        width: 15
+        height: 14
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8daeb86b689eab288dc8ccc2ef779de6
+      internalID: 1049267300188892445
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: monk_15x14_20
+      rect:
+        serializedVersion: 2
+        x: 45
+        y: 4
+        width: 15
+        height: 14
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fd7c3ec05966adcf04699ee5bf7f2f7d
+      internalID: 216100158718838521
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: monk_15x14_21
+      rect:
+        serializedVersion: 2
+        x: 60
+        y: 4
+        width: 15
+        height: 14
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fb7d44ee4beb55db17072a27ebe28ce2
+      internalID: 559902228920831595
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: monk_15x14_22
+      rect:
+        serializedVersion: 2
+        x: 75
+        y: 4
+        width: 15
+        height: 14
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d063f17011b593115a3779c3e2fab476
+      internalID: 935392825487975520
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: monk_15x14_23
+      rect:
+        serializedVersion: 2
+        x: 90
+        y: 4
+        width: 15
+        height: 14
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 48f9cd51bb1171b1c1e6a07e36398985
+      internalID: 830062214521936796
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: monk_15x14_24
+      rect:
+        serializedVersion: 2
+        x: 105
+        y: 4
+        width: 15
+        height: 14
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c7bec04a239dc64818fa6cf6f3278db9
+      internalID: 613205120455742546
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: monk_15x14_25
+      rect:
+        serializedVersion: 2
+        x: 120
+        y: 4
+        width: 15
+        height: 14
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ed42dfcf13ffa410d7082d97595ee8b8
+      internalID: 285476097219830778
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: monk_15x14_26
+      rect:
+        serializedVersion: 2
+        x: 135
+        y: 4
+        width: 15
+        height: 14
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7df0c05bba0806faeb29cbf9d42afbf3
+      internalID: 586815144441454721
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: monk_15x14_27
+      rect:
+        serializedVersion: 2
+        x: 150
+        y: 4
+        width: 15
+        height: 14
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c65b0a8f7cf9af449a0965c74dee1f80
+      internalID: 21656361452641128
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    nameFileIdTable:
+      monk_15x14_0: 222747866381203669
+      monk_15x14_1: 524981780797001603
+      monk_15x14_10: 318669604300979133
+      monk_15x14_11: 410065128190884235
+      monk_15x14_12: 247550479987862315
+      monk_15x14_13: 755503062925465889
+      monk_15x14_14: 526657670202153369
+      monk_15x14_15: 828360301603167545
+      monk_15x14_16: 216844323855015075
+      monk_15x14_17: 473035351257921193
+      monk_15x14_18: 902537035915839633
+      monk_15x14_19: 442313028589435270
+      monk_15x14_2: 360818536613948157
+      monk_15x14_20: 216100158718838521
+      monk_15x14_21: 559902228920831595
+      monk_15x14_22: 935392825487975520
+      monk_15x14_23: 830062214521936796
+      monk_15x14_24: 613205120455742546
+      monk_15x14_25: 285476097219830778
+      monk_15x14_26: 586815144441454721
+      monk_15x14_27: 21656361452641128
+      monk_15x14_28: 219483989416748771
+      monk_15x14_29: 656333191433151535
+      monk_15x14_3: 452345702753319155
+      monk_15x14_30: 123576988858305539
+      monk_15x14_31: 445228593783199043
+      monk_15x14_32: 918989009612017086
+      monk_15x14_33: 1049267300188892445
+      monk_15x14_4: 197693893443674513
+      monk_15x14_5: 84672905173508150
+      monk_15x14_6: 147094571345747998
+      monk_15x14_7: 967202775326017277
+      monk_15x14_8: 940029916181475106
+      monk_15x14_9: 364823901108258656
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
