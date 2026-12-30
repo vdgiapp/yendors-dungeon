@@ -2147,7 +2147,7 @@ TextureImporter:
         width: 32
         height: 32
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       outline: []
       physicsShape: []
@@ -2168,7 +2168,7 @@ TextureImporter:
         width: 16
         height: 16
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       outline: []
       physicsShape: []
@@ -2176,6 +2176,27 @@ TextureImporter:
       bones: []
       spriteID: 577f75fa2c1c71d4d81cacc30f916d85
       internalID: -920602974
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ysd
+      rect:
+        serializedVersion: 2
+        x: 155
+        y: 112
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c877cca8c6f565c40a1d83dac03dc204
+      internalID: -362044708
       vertices: []
       indices: 
       edges: []
@@ -2277,6 +2298,7 @@ TextureImporter:
       wata: 1056620136403306215
       well_awareness: 400204690682479109
       well_health: 971137852794601534
+      ysd: -362044708
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 
